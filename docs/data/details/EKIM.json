@@ -7,25 +7,25 @@
     "industry": "KİRALAMA VE LEASING FAALİYETLERİ",
     "is_viop": false,
     "viop_source": "BIST_VIOP_UNDERLYINGS",
-    "viop_as_of": "2026-11-20",
+    "viop_as_of": "2026-11-28",
     "first_trade_date": "2026-07-09"
   },
   "snapshot": {
-    "as_of": "2026-11-20",
-    "observations": 94,
+    "as_of": "2026-11-27",
+    "observations": 99,
     "momentum_12_1": null,
     "fip_12_1": null,
     "momentum_252": null,
     "momentum_126": null,
-    "momentum_63": -0.24499226921301143,
-    "momentum_21": -0.04669261172059547,
+    "momentum_63": -0.22334219078363027,
+    "momentum_21": 0.030985929341194263,
     "fip_252": null,
     "fip_126": null,
-    "fip_63": -0.031746031746031744,
-    "fip_21": 0.047619047619047616,
-    "atr14_percent": 7.485854467024546,
-    "delta_momentum_21_63": 0.19829965749241596,
-    "delta_fip_21_63": 0.07936507936507936,
+    "fip_63": -0.047619047619047616,
+    "fip_21": -0.047619047619047616,
+    "atr14_percent": 6.3287975485669765,
+    "delta_momentum_21_63": 0.25432812012482453,
+    "delta_fip_21_63": 0.0,
     "completed_month": "2026-10",
     "completed_month_momentum": 0.19475987188280697,
     "completed_month_fip": -0.047619047619047616,
@@ -601,6 +601,36 @@
       "close": 14.7,
       "volume": 5451827.0,
       "return": -0.04109588563870992
+    },
+    {
+      "date": "2026-11-23",
+      "close": 14.869999885559082,
+      "volume": 5001812.0,
+      "return": 0.011564618065243781
+    },
+    {
+      "date": "2026-11-24",
+      "close": 14.829999923706055,
+      "volume": 3667144.0,
+      "return": -0.00268997728048892
+    },
+    {
+      "date": "2026-11-25",
+      "close": 14.59000015258789,
+      "volume": 3059435.0,
+      "return": -0.016183396652249438
+    },
+    {
+      "date": "2026-11-26",
+      "close": 14.729999542236328,
+      "volume": 2949361.0,
+      "return": 0.009595571499949829
+    },
+    {
+      "date": "2026-11-27",
+      "close": 14.64,
+      "volume": 5572865.0,
+      "return": -0.006109948746316318
     }
   ],
   "monthly_history": [
@@ -659,14 +689,14 @@
     {
       "month": "2026-11",
       "is_current": true,
-      "momentum": 0.07456137953727282,
-      "fip": -0.2,
-      "positive": 9,
-      "negative": 6,
+      "momentum": 0.07017541472283506,
+      "fip": -0.1,
+      "positive": 11,
+      "negative": 9,
       "flat": 0,
-      "classified_returns": 15,
-      "sessions": 15,
-      "expected_sessions": 15,
+      "classified_returns": 20,
+      "sessions": 20,
+      "expected_sessions": 20,
       "session_gap": 0
     }
   ],

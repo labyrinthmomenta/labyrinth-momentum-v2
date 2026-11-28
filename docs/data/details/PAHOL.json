@@ -7,25 +7,25 @@
     "industry": "HOLDİNGLER VE YATIRIM ŞİRKETLERİ",
     "is_viop": false,
     "viop_source": "BIST_VIOP_UNDERLYINGS",
-    "viop_as_of": "2026-11-20",
+    "viop_as_of": "2026-11-28",
     "first_trade_date": "2025-11-21"
   },
   "snapshot": {
-    "as_of": "2026-11-20",
-    "observations": 250,
-    "momentum_12_1": null,
-    "fip_12_1": null,
-    "momentum_252": null,
-    "momentum_126": -0.4797297364347083,
-    "momentum_63": -0.41666668984624955,
-    "momentum_21": -0.16304349344371594,
-    "fip_252": null,
-    "fip_126": -0.15873015873015872,
+    "as_of": "2026-11-27",
+    "observations": 252,
+    "momentum_12_1": -0.53614458047629,
+    "fip_12_1": -0.10822510822510822,
+    "momentum_252": -0.5542168585062546,
+    "momentum_126": -0.567251471642132,
+    "momentum_63": -0.43939396167042166,
+    "momentum_21": -0.03896101515537165,
+    "fip_252": -0.09523809523809523,
+    "fip_126": -0.18253968253968253,
     "fip_63": -0.15873015873015872,
-    "fip_21": -0.09523809523809523,
-    "atr14_percent": 7.975638130582801,
-    "delta_momentum_21_63": 0.2536231964025336,
-    "delta_fip_21_63": 0.06349206349206349,
+    "fip_21": 0.047619047619047616,
+    "atr14_percent": 7.540138158602631,
+    "delta_momentum_21_63": 0.40043294651505,
+    "delta_fip_21_63": 0.20634920634920634,
     "completed_month": "2026-10",
     "completed_month_momentum": -0.1566265034284522,
     "completed_month_fip": -0.19047619047619047,
@@ -1537,6 +1537,36 @@
       "close": 0.77,
       "volume": 91581162.0,
       "return": -0.012820476610983622
+    },
+    {
+      "date": "2026-11-23",
+      "close": 0.7400000095367432,
+      "volume": 135904342.0,
+      "return": -0.03896102657565825
+    },
+    {
+      "date": "2026-11-24",
+      "close": 0.7400000095367432,
+      "volume": 73378278.0,
+      "return": 0.0
+    },
+    {
+      "date": "2026-11-25",
+      "close": 0.7099999785423279,
+      "volume": 125515599.0,
+      "return": -0.04054058190241916
+    },
+    {
+      "date": "2026-11-26",
+      "close": 0.7200000286102295,
+      "volume": 59963030.0,
+      "return": 0.014084577986089863
+    },
+    {
+      "date": "2026-11-27",
+      "close": 0.74,
+      "volume": 95126478.0,
+      "return": 0.027777736937559805
     }
   ],
   "monthly_history": [
@@ -1699,14 +1729,14 @@
     {
       "month": "2026-11",
       "is_current": true,
-      "momentum": 0.10000001873288822,
-      "fip": -0.13333333333333333,
-      "positive": 8,
-      "negative": 6,
-      "flat": 1,
-      "classified_returns": 15,
-      "sessions": 15,
-      "expected_sessions": 15,
+      "momentum": 0.057142875145892225,
+      "fip": -0.1,
+      "positive": 10,
+      "negative": 8,
+      "flat": 2,
+      "classified_returns": 20,
+      "sessions": 20,
+      "expected_sessions": 20,
       "session_gap": 0
     }
   ],

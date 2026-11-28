@@ -7,25 +7,25 @@
     "industry": "TEKSTİL, GİYİM EŞYASI VE DERİ",
     "is_viop": false,
     "viop_source": "BIST_VIOP_UNDERLYINGS",
-    "viop_as_of": "2026-11-20",
+    "viop_as_of": "2026-11-28",
     "first_trade_date": "2026-07-06"
   },
   "snapshot": {
-    "as_of": "2026-11-20",
-    "observations": 97,
+    "as_of": "2026-11-27",
+    "observations": 102,
     "momentum_12_1": null,
     "fip_12_1": null,
     "momentum_252": null,
     "momentum_126": null,
-    "momentum_63": -0.36429216384141727,
-    "momentum_21": -0.026243063138774336,
+    "momentum_63": -0.5508474527870595,
+    "momentum_21": -0.31069364921819365,
     "fip_252": null,
     "fip_126": null,
-    "fip_63": -0.047619047619047616,
-    "fip_21": 0.047619047619047616,
-    "atr14_percent": 5.6464148788788995,
-    "delta_momentum_21_63": 0.33804910070264294,
-    "delta_fip_21_63": 0.09523809523809523,
+    "fip_63": -0.14285714285714285,
+    "fip_21": -0.14285714285714285,
+    "atr14_percent": 9.093315822117631,
+    "delta_momentum_21_63": 0.24015380356886584,
+    "delta_fip_21_63": 0.0,
     "completed_month": "2026-10",
     "completed_month_momentum": -0.03626223516251659,
     "completed_month_fip": -0.047619047619047616,
@@ -619,6 +619,36 @@
       "close": 7.05,
       "volume": 2225819.0,
       "return": -0.0649867326700364
+    },
+    {
+      "date": "2026-11-23",
+      "close": 6.71999979019165,
+      "volume": 2518968.0,
+      "return": -0.046808540398347476
+    },
+    {
+      "date": "2026-11-24",
+      "close": 6.53000020980835,
+      "volume": 3083822.0,
+      "return": -0.028273747963596607
+    },
+    {
+      "date": "2026-11-25",
+      "close": 5.880000114440918,
+      "volume": 7174922.0,
+      "return": -0.0995405933358322
+    },
+    {
+      "date": "2026-11-26",
+      "close": 5.300000190734863,
+      "volume": 22662690.0,
+      "return": -0.09863944088735821
+    },
+    {
+      "date": "2026-11-27",
+      "close": 4.77,
+      "volume": 47278913.0,
+      "return": -0.10000003238893795
     }
   ],
   "monthly_history": [
@@ -677,14 +707,14 @@
     {
       "month": "2026-11",
       "is_current": true,
-      "momentum": 0.020260514570101362,
-      "fip": -0.2,
+      "momentum": -0.30969607737597404,
+      "fip": -0.1,
       "positive": 9,
-      "negative": 6,
+      "negative": 11,
       "flat": 0,
-      "classified_returns": 15,
-      "sessions": 15,
-      "expected_sessions": 15,
+      "classified_returns": 20,
+      "sessions": 20,
+      "expected_sessions": 20,
       "session_gap": 0
     }
   ],

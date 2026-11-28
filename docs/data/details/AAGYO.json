@@ -7,24 +7,24 @@
     "industry": "GAYRİMENKUL YATIRIM ORTAKLIKLARI",
     "is_viop": false,
     "viop_source": "BIST_VIOP_UNDERLYINGS",
-    "viop_as_of": "2026-11-20",
+    "viop_as_of": "2026-11-28",
     "first_trade_date": "2026-04-09"
   },
   "snapshot": {
-    "as_of": "2026-11-20",
-    "observations": 153,
+    "as_of": "2026-11-27",
+    "observations": 158,
     "momentum_12_1": null,
     "fip_12_1": null,
     "momentum_252": null,
-    "momentum_126": -0.5621653638412302,
-    "momentum_63": -0.43902438535071897,
-    "momentum_21": -0.014725541269235531,
+    "momentum_126": -0.6061111111111109,
+    "momentum_63": -0.43279999999999974,
+    "momentum_21": -0.03799184394937605,
     "fip_252": null,
-    "fip_126": -0.23015873015873015,
+    "fip_126": -0.2619047619047619,
     "fip_63": -0.2698412698412698,
     "fip_21": -0.047619047619047616,
-    "atr14_percent": 5.134941026569819,
-    "delta_momentum_21_63": 0.42429884408148344,
+    "atr14_percent": 4.750252299815101,
+    "delta_momentum_21_63": 0.3948081560506237,
     "delta_fip_21_63": 0.2222222222222222,
     "completed_month": "2026-10",
     "completed_month_momentum": -0.17981435434754345,
@@ -955,6 +955,36 @@
       "close": 7.36,
       "volume": 4634007.0,
       "return": -0.025165587541047474
+    },
+    {
+      "date": "2026-11-23",
+      "close": 7.239999771118164,
+      "volume": 3909286.0,
+      "return": -0.016304378924162588
+    },
+    {
+      "date": "2026-11-24",
+      "close": 7.110000133514404,
+      "volume": 2102472.0,
+      "return": -0.017955751617887428
+    },
+    {
+      "date": "2026-11-25",
+      "close": 6.980000019073486,
+      "volume": 2701969.0,
+      "return": -0.01828412264412438
+    },
+    {
+      "date": "2026-11-26",
+      "close": 7.0,
+      "volume": 4001078.0,
+      "return": 0.002865326772472976
+    },
+    {
+      "date": "2026-11-27",
+      "close": 7.09,
+      "volume": 3782165.0,
+      "return": 0.0128571428571429
     }
   ],
   "monthly_history": [
@@ -1052,14 +1082,14 @@
     {
       "month": "2026-11",
       "is_current": true,
-      "momentum": 0.04101836227685407,
-      "fip": -0.06666666666666667,
-      "positive": 8,
-      "negative": 7,
+      "momentum": 0.00282882996506717,
+      "fip": 0.0,
+      "positive": 10,
+      "negative": 10,
       "flat": 0,
-      "classified_returns": 15,
-      "sessions": 15,
-      "expected_sessions": 15,
+      "classified_returns": 20,
+      "sessions": 20,
+      "expected_sessions": 20,
       "session_gap": 0
     }
   ],

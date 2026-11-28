@@ -7,25 +7,25 @@
     "industry": "KİMYA İLAÇ PETROL LASTİK VE PLASTİK ÜRÜNLER",
     "is_viop": false,
     "viop_source": "BIST_VIOP_UNDERLYINGS",
-    "viop_as_of": "2026-11-20",
+    "viop_as_of": "2026-11-28",
     "first_trade_date": "2020-06-04"
   },
   "snapshot": {
-    "as_of": "2026-11-20",
+    "as_of": "2026-11-27",
     "observations": 252,
-    "momentum_12_1": -0.33140178112745344,
+    "momentum_12_1": -0.4867194272891139,
     "fip_12_1": -0.12554112554112554,
-    "momentum_252": -0.3895407586286759,
-    "momentum_126": -0.46470587234321126,
-    "momentum_63": -0.3767123450524229,
-    "momentum_21": -0.08695652465132464,
-    "fip_252": -0.12698412698412698,
+    "momentum_252": -0.514414417222178,
+    "momentum_126": -0.5009487647972211,
+    "momentum_63": -0.38117647058823556,
+    "momentum_21": -0.05395682479621855,
+    "fip_252": -0.1349206349206349,
     "fip_126": -0.16666666666666666,
     "fip_63": -0.23809523809523808,
-    "fip_21": -0.14285714285714285,
-    "atr14_percent": 6.359213318720293,
-    "delta_momentum_21_63": 0.28975582040109826,
-    "delta_fip_21_63": 0.09523809523809523,
+    "fip_21": -0.23809523809523808,
+    "atr14_percent": 6.52872098541499,
+    "delta_momentum_21_63": 0.327219645792017,
+    "delta_fip_21_63": 0.0,
     "completed_month": "2026-10",
     "completed_month_momentum": 0.08921933250244374,
     "completed_month_fip": -0.047619047619047616,
@@ -1789,6 +1789,36 @@
       "close": 2.73,
       "volume": 2761665.0,
       "return": -0.03191487069976784
+    },
+    {
+      "date": "2026-11-23",
+      "close": 2.6600000858306885,
+      "volume": 4094873.0,
+      "return": -0.02564099420121302
+    },
+    {
+      "date": "2026-11-24",
+      "close": 2.569999933242798,
+      "volume": 2264928.0,
+      "return": -0.033834642738285736
+    },
+    {
+      "date": "2026-11-25",
+      "close": 2.5399999618530273,
+      "volume": 6629418.0,
+      "return": -0.01167314092180416
+    },
+    {
+      "date": "2026-11-26",
+      "close": 2.5999999046325684,
+      "volume": 5816964.0,
+      "return": 0.023622025071121877
+    },
+    {
+      "date": "2026-11-27",
+      "close": 2.63,
+      "volume": 4844367.0,
+      "return": 0.011538498641472605
     }
   ],
   "monthly_history": [
@@ -1951,14 +1981,14 @@
     {
       "month": "2026-11",
       "is_current": true,
-      "momentum": -0.06825940689433285,
-      "fip": -0.3333333333333333,
-      "positive": 5,
-      "negative": 10,
+      "momentum": -0.10238909894948556,
+      "fip": -0.3,
+      "positive": 7,
+      "negative": 13,
       "flat": 0,
-      "classified_returns": 15,
-      "sessions": 15,
-      "expected_sessions": 15,
+      "classified_returns": 20,
+      "sessions": 20,
+      "expected_sessions": 20,
       "session_gap": 0
     }
   ],

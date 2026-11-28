@@ -7,25 +7,25 @@
     "industry": "TAŞ VE TOPRAĞA DAYALI",
     "is_viop": false,
     "viop_source": "BIST_VIOP_UNDERLYINGS",
-    "viop_as_of": "2026-11-20",
+    "viop_as_of": "2026-11-28",
     "first_trade_date": "2026-07-29"
   },
   "snapshot": {
-    "as_of": "2026-11-20",
-    "observations": 81,
+    "as_of": "2026-11-27",
+    "observations": 86,
     "momentum_12_1": null,
     "fip_12_1": null,
     "momentum_252": null,
     "momentum_126": null,
-    "momentum_63": -0.42329546704518883,
-    "momentum_21": 0.06617641932176088,
+    "momentum_63": -0.39011630612234516,
+    "momentum_21": 0.03758658320742647,
     "fip_252": null,
     "fip_126": null,
-    "fip_63": -0.36507936507936506,
+    "fip_63": -0.3333333333333333,
     "fip_21": 0.14285714285714285,
-    "atr14_percent": 5.683759954660914,
-    "delta_momentum_21_63": 0.4894718863669497,
-    "delta_fip_21_63": 0.5079365079365079,
+    "atr14_percent": 5.381434774701009,
+    "delta_momentum_21_63": 0.42770288932977163,
+    "delta_fip_21_63": 0.47619047619047616,
     "completed_month": "2026-10",
     "completed_month_momentum": -0.08576813165487873,
     "completed_month_fip": -0.3333333333333333,
@@ -523,6 +523,36 @@
       "close": 20.3,
       "volume": 1080336.0,
       "return": -0.03973507161309364
+    },
+    {
+      "date": "2026-11-23",
+      "close": 20.299999237060547,
+      "volume": 1462862.0,
+      "return": -3.758322431046679e-08
+    },
+    {
+      "date": "2026-11-24",
+      "close": 20.719999313354492,
+      "volume": 1658262.0,
+      "return": 0.020689659708320374
+    },
+    {
+      "date": "2026-11-25",
+      "close": 19.600000381469727,
+      "volume": 1684630.0,
+      "return": -0.05405400429540086
+    },
+    {
+      "date": "2026-11-26",
+      "close": 20.299999237060547,
+      "volume": 1587107.0,
+      "return": 0.03571422663096557
+    },
+    {
+      "date": "2026-11-27",
+      "close": 20.98,
+      "volume": 2169033.0,
+      "return": 0.03349757578798407
     }
   ],
   "monthly_history": [
@@ -581,14 +611,14 @@
     {
       "month": "2026-11",
       "is_current": true,
-      "momentum": 0.04639177315292686,
-      "fip": 0.2,
-      "positive": 6,
-      "negative": 9,
+      "momentum": 0.08144332023391199,
+      "fip": 0.1,
+      "positive": 9,
+      "negative": 11,
       "flat": 0,
-      "classified_returns": 15,
-      "sessions": 15,
-      "expected_sessions": 15,
+      "classified_returns": 20,
+      "sessions": 20,
+      "expected_sessions": 20,
       "session_gap": 0
     }
   ],
