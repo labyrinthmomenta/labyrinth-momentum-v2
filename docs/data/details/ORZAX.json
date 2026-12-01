@@ -7,28 +7,28 @@
     "industry": "KİMYA İLAÇ PETROL LASTİK VE PLASTİK ÜRÜNLER",
     "is_viop": false,
     "viop_source": "BIST_VIOP_UNDERLYINGS",
-    "viop_as_of": "2026-11-28",
+    "viop_as_of": "2026-12-01",
     "first_trade_date": "2026-07-07"
   },
   "snapshot": {
-    "as_of": "2026-11-27",
-    "observations": 101,
+    "as_of": "2026-12-01",
+    "observations": 103,
     "momentum_12_1": null,
     "fip_12_1": null,
     "momentum_252": null,
     "momentum_126": null,
-    "momentum_63": -0.26253521126760593,
-    "momentum_21": 0.09083333333333377,
+    "momentum_63": -0.26342860630580356,
+    "momentum_21": 0.13668423423317377,
     "fip_252": null,
     "fip_126": null,
-    "fip_63": -0.1111111111111111,
-    "fip_21": -0.047619047619047616,
-    "atr14_percent": 6.508070575142229,
-    "delta_momentum_21_63": 0.3533685446009397,
-    "delta_fip_21_63": 0.06349206349206349,
-    "completed_month": "2026-10",
-    "completed_month_momentum": -0.21917808219178092,
-    "completed_month_fip": -0.23809523809523808,
+    "fip_63": -0.09523809523809523,
+    "fip_21": -0.14285714285714285,
+    "atr14_percent": 6.162116927261487,
+    "delta_momentum_21_63": 0.40011284053897733,
+    "delta_fip_21_63": -0.047619047619047616,
+    "completed_month": "2026-11",
+    "completed_month_momentum": 0.12631578947368438,
+    "completed_month_fip": -0.047619047619047616,
     "completed_month_observations": 21
   },
   "daily": [
@@ -643,6 +643,18 @@
       "close": 65.45,
       "volume": 1478902.0,
       "return": 0.014728682170542573
+    },
+    {
+      "date": "2026-11-30",
+      "close": 64.2,
+      "volume": 1367833.0,
+      "return": -0.01909854851031323
+    },
+    {
+      "date": "2026-12-01",
+      "close": 64.44999694824219,
+      "volume": 142522.0,
+      "return": 0.003894033461716351
     }
   ],
   "monthly_history": [
@@ -700,15 +712,28 @@
     },
     {
       "month": "2026-11",
-      "is_current": true,
-      "momentum": 0.14824561403508785,
-      "fip": -0.1,
+      "is_current": false,
+      "momentum": 0.12631578947368438,
+      "fip": -0.047619047619047616,
       "positive": 11,
-      "negative": 9,
+      "negative": 10,
       "flat": 0,
-      "classified_returns": 20,
-      "sessions": 20,
-      "expected_sessions": 20,
+      "classified_returns": 21,
+      "sessions": 21,
+      "expected_sessions": 21,
+      "session_gap": 0
+    },
+    {
+      "month": "2026-12",
+      "is_current": true,
+      "momentum": 0.003894033461716351,
+      "fip": -1.0,
+      "positive": 1,
+      "negative": 0,
+      "flat": 0,
+      "classified_returns": 1,
+      "sessions": 1,
+      "expected_sessions": 1,
       "session_gap": 0
     }
   ],

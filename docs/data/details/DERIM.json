@@ -7,28 +7,28 @@
     "industry": "TEKSTİL, GİYİM EŞYASI VE DERİ",
     "is_viop": false,
     "viop_source": "BIST_VIOP_UNDERLYINGS",
-    "viop_as_of": "2026-11-28",
+    "viop_as_of": "2026-12-01",
     "first_trade_date": "1991-06-10"
   },
   "snapshot": {
-    "as_of": "2026-11-27",
+    "as_of": "2026-12-01",
     "observations": 252,
-    "momentum_12_1": -0.4360000065394817,
+    "momentum_12_1": -0.4308357473843766,
     "fip_12_1": -0.12121212121212122,
-    "momentum_252": -0.41428571428571503,
-    "momentum_126": -0.44080741720332783,
-    "momentum_63": -0.42801339529236193,
-    "momentum_21": 0.038500518626843894,
+    "momentum_252": -0.42536022779128924,
+    "momentum_126": -0.46684492725862203,
+    "momentum_63": -0.4408300443247286,
+    "momentum_21": 0.009620280205449028,
     "fip_252": -0.09523809523809523,
     "fip_126": -0.10317460317460317,
     "fip_63": -0.23809523809523808,
     "fip_21": -0.19047619047619047,
-    "atr14_percent": 5.869645117285349,
-    "delta_momentum_21_63": 0.4665139139192058,
+    "atr14_percent": 5.667867010814566,
+    "delta_momentum_21_63": 0.45045032453017764,
     "delta_fip_21_63": 0.047619047619047616,
-    "completed_month": "2026-10",
-    "completed_month_momentum": -0.2876922900860127,
-    "completed_month_fip": -0.42857142857142855,
+    "completed_month": "2026-11",
+    "completed_month_momentum": 0.06749457404642367,
+    "completed_month_fip": -0.19047619047619047,
     "completed_month_observations": 21
   },
   "daily": [
@@ -1819,22 +1819,21 @@
       "close": 20.5,
       "volume": 122497.0,
       "return": 0.026026049533405926
+    },
+    {
+      "date": "2026-11-30",
+      "close": 19.77,
+      "volume": 166491.0,
+      "return": -0.03560975609756101
+    },
+    {
+      "date": "2026-12-01",
+      "close": 19.940000534057617,
+      "volume": 2603.0,
+      "return": 0.008598914216369158
     }
   ],
   "monthly_history": [
-    {
-      "month": "2025-11",
-      "is_current": false,
-      "momentum": -0.15939918146648502,
-      "fip": -0.6,
-      "positive": 4,
-      "negative": 16,
-      "flat": 0,
-      "classified_returns": 20,
-      "sessions": 20,
-      "expected_sessions": 20,
-      "session_gap": 0
-    },
     {
       "month": "2025-12",
       "is_current": false,
@@ -1980,15 +1979,28 @@
     },
     {
       "month": "2026-11",
-      "is_current": true,
-      "momentum": 0.10691141972441498,
-      "fip": -0.25,
+      "is_current": false,
+      "momentum": 0.06749457404642367,
+      "fip": -0.19047619047619047,
       "positive": 12,
-      "negative": 7,
+      "negative": 8,
       "flat": 1,
-      "classified_returns": 20,
-      "sessions": 20,
-      "expected_sessions": 20,
+      "classified_returns": 21,
+      "sessions": 21,
+      "expected_sessions": 21,
+      "session_gap": 0
+    },
+    {
+      "month": "2026-12",
+      "is_current": true,
+      "momentum": 0.008598914216369158,
+      "fip": -1.0,
+      "positive": 1,
+      "negative": 0,
+      "flat": 0,
+      "classified_returns": 1,
+      "sessions": 1,
+      "expected_sessions": 1,
       "session_gap": 0
     }
   ],

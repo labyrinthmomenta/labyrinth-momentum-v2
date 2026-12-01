@@ -7,28 +7,28 @@
     "industry": "ANA METAL SANAYİ",
     "is_viop": false,
     "viop_source": "BIST_VIOP_UNDERLYINGS",
-    "viop_as_of": "2026-11-28",
+    "viop_as_of": "2026-12-01",
     "first_trade_date": "2016-02-18"
   },
   "snapshot": {
-    "as_of": "2026-11-27",
+    "as_of": "2026-12-01",
     "observations": 252,
-    "momentum_12_1": -0.2447619211106079,
-    "fip_12_1": -0.05627705627705628,
-    "momentum_252": -0.25238095238095315,
-    "momentum_126": -0.3867187591386029,
-    "momentum_63": -0.34583333333333377,
-    "momentum_21": -0.010088250954651268,
-    "fip_252": -0.051587301587301584,
+    "momentum_12_1": -0.2929293327353829,
+    "fip_12_1": -0.06493506493506493,
+    "momentum_252": -0.2851240034913771,
+    "momentum_126": -0.4358695840715384,
+    "momentum_63": -0.3539419316027963,
+    "momentum_21": 0.011038966266556871,
+    "fip_252": -0.05952380952380952,
     "fip_126": -0.06349206349206349,
     "fip_63": -0.06349206349206349,
     "fip_21": 0.0,
-    "atr14_percent": 8.188059776571157,
-    "delta_momentum_21_63": 0.3357450823786825,
+    "atr14_percent": 7.406767074881077,
+    "delta_momentum_21_63": 0.36498089786935317,
     "delta_fip_21_63": 0.06349206349206349,
-    "completed_month": "2026-10",
-    "completed_month_momentum": -0.1476698057063891,
-    "completed_month_fip": 0.047619047619047616,
+    "completed_month": "2026-11",
+    "completed_month_momentum": 0.022397871409020498,
+    "completed_month_fip": 0.0,
     "completed_month_observations": 21
   },
   "daily": [
@@ -1819,22 +1819,21 @@
       "close": 15.7,
       "volume": 1058240.0,
       "return": -0.030864243172339823
+    },
+    {
+      "date": "2026-11-30",
+      "close": 15.52,
+      "volume": 586406.0,
+      "return": -0.01146496815286624
+    },
+    {
+      "date": "2026-12-01",
+      "close": 15.569999694824219,
+      "volume": 24614.0,
+      "return": 0.003221629821148042
     }
   ],
   "monthly_history": [
-    {
-      "month": "2025-11",
-      "is_current": false,
-      "momentum": -0.12740378663737195,
-      "fip": -0.15,
-      "positive": 8,
-      "negative": 11,
-      "flat": 1,
-      "classified_returns": 20,
-      "sessions": 20,
-      "expected_sessions": 20,
-      "session_gap": 0
-    },
     {
       "month": "2025-12",
       "is_current": false,
@@ -1980,15 +1979,28 @@
     },
     {
       "month": "2026-11",
-      "is_current": true,
-      "momentum": 0.03425557868051676,
-      "fip": -0.05,
+      "is_current": false,
+      "momentum": 0.022397871409020498,
+      "fip": 0.0,
       "positive": 10,
-      "negative": 9,
+      "negative": 10,
       "flat": 1,
-      "classified_returns": 20,
-      "sessions": 20,
-      "expected_sessions": 20,
+      "classified_returns": 21,
+      "sessions": 21,
+      "expected_sessions": 21,
+      "session_gap": 0
+    },
+    {
+      "month": "2026-12",
+      "is_current": true,
+      "momentum": 0.003221629821148042,
+      "fip": -1.0,
+      "positive": 1,
+      "negative": 0,
+      "flat": 0,
+      "classified_returns": 1,
+      "sessions": 1,
+      "expected_sessions": 1,
       "session_gap": 0
     }
   ],

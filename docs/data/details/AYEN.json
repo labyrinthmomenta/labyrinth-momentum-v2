@@ -7,28 +7,28 @@
     "industry": "ELEKTRİK GAZ VE BUHAR",
     "is_viop": false,
     "viop_source": "BIST_VIOP_UNDERLYINGS",
-    "viop_as_of": "2026-11-28",
+    "viop_as_of": "2026-12-01",
     "first_trade_date": "2000-07-05"
   },
   "snapshot": {
-    "as_of": "2026-11-27",
+    "as_of": "2026-12-01",
     "observations": 252,
-    "momentum_12_1": -0.07017544793603603,
+    "momentum_12_1": -0.05887093263659926,
     "fip_12_1": -0.05627705627705628,
-    "momentum_252": -0.12759170388518826,
-    "momentum_126": -0.3657971014492758,
-    "momentum_63": -0.2886866112746007,
-    "momentum_21": -0.06174955890517575,
+    "momentum_252": -0.11290319851608477,
+    "momentum_126": -0.3820224454225023,
+    "momentum_63": -0.27440632515060637,
+    "momentum_21": -0.057412174114288006,
     "fip_252": -0.05555555555555555,
     "fip_126": -0.15873015873015872,
     "fip_63": -0.09523809523809523,
     "fip_21": -0.047619047619047616,
-    "atr14_percent": 4.258693708447893,
-    "delta_momentum_21_63": 0.22693705236942496,
+    "atr14_percent": 4.254048301665985,
+    "delta_momentum_21_63": 0.21699415103631836,
     "delta_fip_21_63": 0.047619047619047616,
-    "completed_month": "2026-10",
-    "completed_month_momentum": -0.10078738206258708,
-    "completed_month_fip": 0.047619047619047616,
+    "completed_month": "2026-11",
+    "completed_month_momentum": -0.044658500252782174,
+    "completed_month_fip": -0.047619047619047616,
     "completed_month_observations": 21
   },
   "daily": [
@@ -1819,22 +1819,21 @@
       "close": 21.88,
       "volume": 316355.0,
       "return": 0.007366514350998665
+    },
+    {
+      "date": "2026-11-30",
+      "close": 21.82,
+      "volume": 224543.0,
+      "return": -0.002742230347349106
+    },
+    {
+      "date": "2026-12-01",
+      "close": 22.0,
+      "volume": 15833.0,
+      "return": 0.008249312557286892
     }
   ],
   "monthly_history": [
-    {
-      "month": "2025-11",
-      "is_current": false,
-      "momentum": -0.10983493561568858,
-      "fip": -0.3,
-      "positive": 7,
-      "negative": 13,
-      "flat": 0,
-      "classified_returns": 20,
-      "sessions": 20,
-      "expected_sessions": 20,
-      "session_gap": 0
-    },
     {
       "month": "2025-12",
       "is_current": false,
@@ -1980,15 +1979,28 @@
     },
     {
       "month": "2026-11",
-      "is_current": true,
-      "momentum": -0.04203153004266158,
-      "fip": 0.0,
+      "is_current": false,
+      "momentum": -0.044658500252782174,
+      "fip": -0.047619047619047616,
       "positive": 10,
-      "negative": 10,
+      "negative": 11,
       "flat": 0,
-      "classified_returns": 20,
-      "sessions": 20,
-      "expected_sessions": 20,
+      "classified_returns": 21,
+      "sessions": 21,
+      "expected_sessions": 21,
+      "session_gap": 0
+    },
+    {
+      "month": "2026-12",
+      "is_current": true,
+      "momentum": 0.008249312557286892,
+      "fip": -1.0,
+      "positive": 1,
+      "negative": 0,
+      "flat": 0,
+      "classified_returns": 1,
+      "sessions": 1,
+      "expected_sessions": 1,
       "session_gap": 0
     }
   ],
