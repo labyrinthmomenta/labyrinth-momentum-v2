@@ -7,25 +7,25 @@
     "industry": "HOLDİNGLER VE YATIRIM ŞİRKETLERİ",
     "is_viop": false,
     "viop_source": "BIST_VIOP_UNDERLYINGS",
-    "viop_as_of": "2026-12-01",
+    "viop_as_of": "2026-12-03",
     "first_trade_date": "2013-11-19"
   },
   "snapshot": {
-    "as_of": "2026-12-01",
+    "as_of": "2026-12-03",
     "observations": 252,
-    "momentum_12_1": 1.4552429667519169,
+    "momentum_12_1": 1.0993657505285421,
     "fip_12_1": -0.2510822510822511,
-    "momentum_252": 1.222506393861892,
-    "momentum_126": -0.26418289585097343,
-    "momentum_63": -0.379285714285714,
-    "momentum_21": -0.09479166666666661,
+    "momentum_252": 0.9492600422832997,
+    "momentum_126": -0.2329450915141421,
+    "momentum_63": -0.2558514931396285,
+    "momentum_21": -0.07150050352467252,
     "fip_252": -0.21825396825396826,
-    "fip_126": 0.18253968253968253,
-    "fip_63": -0.047619047619047616,
+    "fip_126": 0.19047619047619047,
+    "fip_63": 0.015873015873015872,
     "fip_21": -0.14285714285714285,
-    "atr14_percent": 6.654898580268828,
-    "delta_momentum_21_63": 0.2844940476190474,
-    "delta_fip_21_63": -0.09523809523809523,
+    "atr14_percent": 6.161157312708602,
+    "delta_momentum_21_63": 0.184350989614956,
+    "delta_fip_21_63": -0.15873015873015872,
     "completed_month": "2026-11",
     "completed_month_momentum": -0.08337787279529618,
     "completed_month_fip": -0.14285714285714285,
@@ -1831,6 +1831,18 @@
       "close": 434.5,
       "volume": 5050.0,
       "return": 0.013411078717201264
+    },
+    {
+      "date": "2026-12-02",
+      "close": 457.0,
+      "volume": 16757.0,
+      "return": 0.05178365937859608
+    },
+    {
+      "date": "2026-12-03",
+      "close": 461.0,
+      "volume": 15314.0,
+      "return": 0.00875273522975939
     }
   ],
   "monthly_history": [
@@ -1993,14 +2005,14 @@
     {
       "month": "2026-12",
       "is_current": true,
-      "momentum": 0.013411078717201264,
+      "momentum": 0.07521865889212842,
       "fip": -1.0,
-      "positive": 1,
+      "positive": 3,
       "negative": 0,
       "flat": 0,
-      "classified_returns": 1,
-      "sessions": 1,
-      "expected_sessions": 1,
+      "classified_returns": 3,
+      "sessions": 3,
+      "expected_sessions": 3,
       "session_gap": 0
     }
   ],

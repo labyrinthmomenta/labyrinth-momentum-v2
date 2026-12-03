@@ -7,25 +7,25 @@
     "industry": "KİMYA İLAÇ PETROL LASTİK VE PLASTİK ÜRÜNLER",
     "is_viop": false,
     "viop_source": "BIST_VIOP_UNDERLYINGS",
-    "viop_as_of": "2026-12-01",
+    "viop_as_of": "2026-12-03",
     "first_trade_date": "2026-03-06"
   },
   "snapshot": {
-    "as_of": "2026-12-01",
-    "observations": 183,
+    "as_of": "2026-12-03",
+    "observations": 185,
     "momentum_12_1": null,
     "fip_12_1": null,
     "momentum_252": null,
-    "momentum_126": -0.646470970237618,
-    "momentum_63": -0.4060860434413175,
-    "momentum_21": -0.017361176648623244,
+    "momentum_126": -0.6797687742098228,
+    "momentum_63": -0.5031389998752953,
+    "momentum_21": -0.12063495331310181,
     "fip_252": null,
-    "fip_126": -0.21428571428571427,
-    "fip_63": -0.23809523809523808,
-    "fip_21": -0.19047619047619047,
-    "atr14_percent": 6.035862506372861,
-    "delta_momentum_21_63": 0.38872486679269425,
-    "delta_fip_21_63": 0.047619047619047616,
+    "fip_126": -0.24603174603174602,
+    "fip_63": -0.30158730158730157,
+    "fip_21": -0.38095238095238093,
+    "atr14_percent": 5.751808455070608,
+    "delta_momentum_21_63": 0.3825040465621935,
+    "delta_fip_21_63": -0.07936507936507936,
     "completed_month": "2026-11",
     "completed_month_momentum": 0.017953289992232557,
     "completed_month_fip": 0.09523809523809523,
@@ -1135,6 +1135,18 @@
       "close": 5.659999847412109,
       "volume": 175104.0,
       "return": -0.0017636953417796697
+    },
+    {
+      "date": "2026-12-02",
+      "close": 5.599999904632568,
+      "volume": 1891388.0,
+      "return": -0.01060069688994325
+    },
+    {
+      "date": "2026-12-03",
+      "close": 5.539999961853027,
+      "volume": 1835395.0,
+      "return": -0.01071427567880967
     }
   ],
   "monthly_history": [
@@ -1258,14 +1270,14 @@
     {
       "month": "2026-12",
       "is_current": true,
-      "momentum": -0.0017636953417796697,
+      "momentum": -0.022927696322217472,
       "fip": -1.0,
       "positive": 0,
-      "negative": 1,
+      "negative": 3,
       "flat": 0,
-      "classified_returns": 1,
-      "sessions": 1,
-      "expected_sessions": 1,
+      "classified_returns": 3,
+      "sessions": 3,
+      "expected_sessions": 3,
       "session_gap": 0
     }
   ],

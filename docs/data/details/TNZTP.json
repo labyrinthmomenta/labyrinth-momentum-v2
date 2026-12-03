@@ -7,25 +7,25 @@
     "industry": "İNSAN SAĞLIĞI VE SOSYAL HİZMETLER",
     "is_viop": false,
     "viop_source": "BIST_VIOP_UNDERLYINGS",
-    "viop_as_of": "2026-12-01",
+    "viop_as_of": "2026-12-03",
     "first_trade_date": "2023-01-11"
   },
   "snapshot": {
-    "as_of": "2026-12-01",
+    "as_of": "2026-12-03",
     "observations": 252,
-    "momentum_12_1": -0.01906575916386577,
-    "fip_12_1": 0.03896103896103896,
-    "momentum_252": -0.01715913779112388,
-    "momentum_126": -0.18044511270717212,
-    "momentum_63": -0.3361235932459222,
-    "momentum_21": 0.0019436790901670165,
-    "fip_252": 0.027777777777777776,
-    "fip_126": -0.07142857142857142,
+    "momentum_12_1": 0.05975726807126014,
+    "fip_12_1": -0.03896103896103896,
+    "momentum_252": -0.08543416980335872,
+    "momentum_126": -0.21451484630739526,
+    "momentum_63": -0.32448275335903753,
+    "momentum_21": -0.13700442756940456,
+    "fip_252": 0.011904761904761904,
+    "fip_126": -0.0873015873015873,
     "fip_63": -0.20634920634920634,
-    "fip_21": 0.09523809523809523,
-    "atr14_percent": 4.896404823245,
-    "delta_momentum_21_63": 0.33806727233608924,
-    "delta_fip_21_63": 0.30158730158730157,
+    "fip_21": -0.2857142857142857,
+    "atr14_percent": 4.887149516541453,
+    "delta_momentum_21_63": 0.18747832578963297,
+    "delta_fip_21_63": -0.07936507936507936,
     "completed_month": "2026-11",
     "completed_month_momentum": -0.02259885952404095,
     "completed_month_fip": -0.09523809523809523,
@@ -1831,6 +1831,18 @@
       "close": 20.6200008392334,
       "volume": 143933.0,
       "return": -0.006743697532110016
+    },
+    {
+      "date": "2026-12-02",
+      "close": 19.969999313354492,
+      "volume": 740186.0,
+      "return": -0.03152286612142896
+    },
+    {
+      "date": "2026-12-03",
+      "close": 19.59000015258789,
+      "volume": 908233.0,
+      "return": -0.019028501443787538
     }
   ],
   "monthly_history": [
@@ -1993,14 +2005,14 @@
     {
       "month": "2026-12",
       "is_current": true,
-      "momentum": -0.006743697532110016,
+      "momentum": -0.05635837415279921,
       "fip": -1.0,
       "positive": 0,
-      "negative": 1,
+      "negative": 3,
       "flat": 0,
-      "classified_returns": 1,
-      "sessions": 1,
-      "expected_sessions": 1,
+      "classified_returns": 3,
+      "sessions": 3,
+      "expected_sessions": 3,
       "session_gap": 0
     }
   ],

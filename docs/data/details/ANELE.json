@@ -7,25 +7,25 @@
     "industry": "İNŞAAT VE BAYINDIRLIK İŞLERİ",
     "is_viop": false,
     "viop_source": "BIST_VIOP_UNDERLYINGS",
-    "viop_as_of": "2026-12-01",
+    "viop_as_of": "2026-12-03",
     "first_trade_date": "2010-06-16"
   },
   "snapshot": {
-    "as_of": "2026-12-01",
+    "as_of": "2026-12-03",
     "observations": 252,
-    "momentum_12_1": -0.5851852176720322,
-    "fip_12_1": 0.06060606060606061,
-    "momentum_252": -0.466666670591253,
-    "momentum_126": -0.9036789226614117,
-    "momentum_63": -0.9554639157560683,
-    "momentum_21": 0.28571437694588764,
+    "momentum_12_1": -0.6500615020217777,
+    "fip_12_1": 0.04329004329004329,
+    "momentum_252": -0.38314885659377795,
+    "momentum_126": -0.8890486773929986,
+    "momentum_63": -0.950833334642298,
+    "momentum_21": 0.762741587364905,
     "fip_252": 0.05952380952380952,
-    "fip_126": -0.031746031746031744,
+    "fip_126": -0.015873015873015872,
     "fip_63": -0.42857142857142855,
-    "fip_21": -0.047619047619047616,
-    "atr14_percent": 20.481404107049908,
-    "delta_momentum_21_63": 1.241178292701956,
-    "delta_fip_21_63": 0.38095238095238093,
+    "fip_21": -0.23809523809523808,
+    "atr14_percent": 16.594669261202313,
+    "delta_momentum_21_63": 1.713574922007203,
+    "delta_fip_21_63": 0.19047619047619047,
     "completed_month": "2026-11",
     "completed_month_momentum": 0.13136728643991447,
     "completed_month_fip": 0.047619047619047616,
@@ -1831,6 +1831,18 @@
       "close": 8.640000343322754,
       "volume": 2057013.0,
       "return": 0.02369672314250648
+    },
+    {
+      "date": "2026-12-02",
+      "close": 9.119999885559082,
+      "volume": 22583437.0,
+      "return": 0.05555550036607193
+    },
+    {
+      "date": "2026-12-03",
+      "close": 10.029999732971191,
+      "volume": 16157516.0,
+      "return": 0.09978068627534031
     }
   ],
   "monthly_history": [
@@ -1993,14 +2005,14 @@
     {
       "month": "2026-12",
       "is_current": true,
-      "momentum": 0.02369672314250648,
+      "momentum": 0.18838859395393293,
       "fip": -1.0,
-      "positive": 1,
+      "positive": 3,
       "negative": 0,
       "flat": 0,
-      "classified_returns": 1,
-      "sessions": 1,
-      "expected_sessions": 1,
+      "classified_returns": 3,
+      "sessions": 3,
+      "expected_sessions": 3,
       "session_gap": 0
     }
   ],

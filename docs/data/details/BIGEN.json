@@ -7,25 +7,25 @@
     "industry": "ELEKTRİK GAZ VE BUHAR",
     "is_viop": false,
     "viop_source": "BIST_VIOP_UNDERLYINGS",
-    "viop_as_of": "2026-12-01",
+    "viop_as_of": "2026-12-03",
     "first_trade_date": "2025-02-05"
   },
   "snapshot": {
-    "as_of": "2026-12-01",
+    "as_of": "2026-12-03",
     "observations": 252,
-    "momentum_12_1": -0.42574260697833577,
-    "fip_12_1": 0.030303030303030304,
-    "momentum_252": 0.8778877236833116,
-    "momentum_126": -0.6572289165394012,
-    "momentum_63": -0.9087165791720629,
-    "momentum_21": 2.270115015502233,
+    "momentum_12_1": -0.4446854948726554,
+    "fip_12_1": 0.021645021645021644,
+    "momentum_252": 1.2386115826328288,
+    "momentum_126": -0.6545606796711553,
+    "momentum_63": -0.8637623802663468,
+    "momentum_21": 3.0312499708961695,
     "fip_252": -0.07936507936507936,
     "fip_126": 0.06349206349206349,
-    "fip_63": -0.30158730158730157,
-    "fip_21": -0.6190476190476191,
-    "atr14_percent": 10.782944839266271,
-    "delta_momentum_21_63": 3.1788315946742958,
-    "delta_fip_21_63": -0.3174603174603175,
+    "fip_63": -0.23809523809523808,
+    "fip_21": -0.7142857142857143,
+    "atr14_percent": 8.882831724020347,
+    "delta_momentum_21_63": 3.8950123511625163,
+    "delta_fip_21_63": -0.4761904761904762,
     "completed_month": "2026-11",
     "completed_month_momentum": 1.68512100979917,
     "completed_month_fip": -0.5238095238095238,
@@ -1831,6 +1831,18 @@
       "close": 17.06999969482422,
       "volume": 1130460.0,
       "return": 0.09987111435723062
+    },
+    {
+      "date": "2026-12-02",
+      "close": 18.770000457763672,
+      "volume": 2870569.0,
+      "return": 0.09958997031821326
+    },
+    {
+      "date": "2026-12-03",
+      "close": 20.639999389648438,
+      "volume": 2162137.0,
+      "return": 0.09962700512941614
     }
   ],
   "monthly_history": [
@@ -1993,14 +2005,14 @@
     {
       "month": "2026-12",
       "is_current": true,
-      "momentum": 0.09987111435723062,
+      "momentum": 0.32989686788971895,
       "fip": -1.0,
-      "positive": 1,
+      "positive": 3,
       "negative": 0,
       "flat": 0,
-      "classified_returns": 1,
-      "sessions": 1,
-      "expected_sessions": 1,
+      "classified_returns": 3,
+      "sessions": 3,
+      "expected_sessions": 3,
       "session_gap": 0
     }
   ],

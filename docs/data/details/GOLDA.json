@@ -7,25 +7,25 @@
     "industry": "GIDA, İÇECEK VE TÜTÜN",
     "is_viop": false,
     "viop_source": "BIST_VIOP_UNDERLYINGS",
-    "viop_as_of": "2026-12-01",
+    "viop_as_of": "2026-12-03",
     "first_trade_date": "2026-07-08"
   },
   "snapshot": {
-    "as_of": "2026-12-01",
-    "observations": 102,
+    "as_of": "2026-12-03",
+    "observations": 104,
     "momentum_12_1": null,
     "fip_12_1": null,
     "momentum_252": null,
     "momentum_126": null,
-    "momentum_63": -0.5897637703627305,
-    "momentum_21": -0.016981160254527006,
+    "momentum_63": -0.5450819444669182,
+    "momentum_21": -0.05772490381287598,
     "fip_252": null,
     "fip_126": null,
     "fip_63": -0.2857142857142857,
-    "fip_21": -0.09523809523809523,
-    "atr14_percent": 7.457723411799294,
-    "delta_momentum_21_63": 0.5727826101082035,
-    "delta_fip_21_63": 0.19047619047619047,
+    "fip_21": -0.19047619047619047,
+    "atr14_percent": 7.062373850142823,
+    "delta_momentum_21_63": 0.4873570406540422,
+    "delta_fip_21_63": 0.09523809523809523,
     "completed_month": "2026-11",
     "completed_month_momentum": -0.03738316041078571,
     "completed_month_fip": -0.19047619047619047,
@@ -649,6 +649,18 @@
       "close": 5.210000038146973,
       "volume": 1371911.0,
       "return": 0.01165049284407238
+    },
+    {
+      "date": "2026-12-02",
+      "close": 5.050000190734863,
+      "volume": 4599558.0,
+      "return": -0.030710143232362874
+    },
+    {
+      "date": "2026-12-03",
+      "close": 5.550000190734863,
+      "volume": 8363612.0,
+      "return": 0.09900989725056641
     }
   ],
   "monthly_history": [
@@ -720,14 +732,14 @@
     {
       "month": "2026-12",
       "is_current": true,
-      "momentum": 0.01165049284407238,
-      "fip": -1.0,
-      "positive": 1,
-      "negative": 0,
+      "momentum": 0.07766993994851701,
+      "fip": -0.3333333333333333,
+      "positive": 2,
+      "negative": 1,
       "flat": 0,
-      "classified_returns": 1,
-      "sessions": 1,
-      "expected_sessions": 1,
+      "classified_returns": 3,
+      "sessions": 3,
+      "expected_sessions": 3,
       "session_gap": 0
     }
   ],

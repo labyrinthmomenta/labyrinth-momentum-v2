@@ -7,25 +7,25 @@
     "industry": "TAŞ VE TOPRAĞA DAYALI",
     "is_viop": false,
     "viop_source": "BIST_VIOP_UNDERLYINGS",
-    "viop_as_of": "2026-12-01",
+    "viop_as_of": "2026-12-03",
     "first_trade_date": "2026-07-10"
   },
   "snapshot": {
-    "as_of": "2026-12-01",
-    "observations": 100,
+    "as_of": "2026-12-03",
+    "observations": 102,
     "momentum_12_1": null,
     "fip_12_1": null,
     "momentum_252": null,
     "momentum_126": null,
-    "momentum_63": -0.7419819874806448,
-    "momentum_21": 0.6029850860990011,
+    "momentum_63": -0.744861339172441,
+    "momentum_21": 0.7772726835954944,
     "fip_252": null,
     "fip_126": null,
     "fip_63": -0.14285714285714285,
-    "fip_21": -0.23809523809523808,
-    "atr14_percent": 13.100193516579651,
-    "delta_momentum_21_63": 1.344967073579646,
-    "delta_fip_21_63": -0.09523809523809523,
+    "fip_21": -0.3333333333333333,
+    "atr14_percent": 11.820658269800017,
+    "delta_momentum_21_63": 1.5221340227679354,
+    "delta_fip_21_63": -0.19047619047619047,
     "completed_month": "2026-11",
     "completed_month_momentum": 0.5433186620131278,
     "completed_month_fip": -0.14285714285714285,
@@ -637,6 +637,18 @@
       "close": 21.479999542236328,
       "volume": 1338570.0,
       "return": 0.0218838982985885
+    },
+    {
+      "date": "2026-12-02",
+      "close": 22.760000228881836,
+      "volume": 14380380.0,
+      "return": 0.059590349810233034
+    },
+    {
+      "date": "2026-12-03",
+      "close": 23.459999084472656,
+      "volume": 14232050.0,
+      "return": 0.030755661184156846
     }
   ],
   "monthly_history": [
@@ -708,14 +720,14 @@
     {
       "month": "2026-12",
       "is_current": true,
-      "momentum": 0.0218838982985885,
+      "momentum": 0.11607988032695826,
       "fip": -1.0,
-      "positive": 1,
+      "positive": 3,
       "negative": 0,
       "flat": 0,
-      "classified_returns": 1,
-      "sessions": 1,
-      "expected_sessions": 1,
+      "classified_returns": 3,
+      "sessions": 3,
+      "expected_sessions": 3,
       "session_gap": 0
     }
   ],

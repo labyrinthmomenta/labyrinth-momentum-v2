@@ -7,25 +7,25 @@
     "industry": "TARIM VE HAYVANCILIK AVCILIK VE İLGİLİ HİZMET FAALİYETLERİ",
     "is_viop": false,
     "viop_source": "BIST_VIOP_UNDERLYINGS",
-    "viop_as_of": "2026-12-01",
+    "viop_as_of": "2026-12-03",
     "first_trade_date": "1996-06-10"
   },
   "snapshot": {
-    "as_of": "2026-12-01",
+    "as_of": "2026-12-03",
     "observations": 252,
-    "momentum_12_1": -0.45934258017896945,
+    "momentum_12_1": -0.43106312904187793,
     "fip_12_1": -0.10822510822510822,
-    "momentum_252": -0.3961937918939177,
-    "momentum_126": -0.5712530881648438,
-    "momentum_63": -0.43390104928926165,
-    "momentum_21": 0.11680000305175775,
+    "momentum_252": -0.3023255791848697,
+    "momentum_126": -0.42505132119144673,
+    "momentum_63": -0.2923336073305828,
+    "momentum_21": 0.22627738933531671,
     "fip_252": -0.07936507936507936,
-    "fip_126": -0.16666666666666666,
-    "fip_63": -0.12698412698412698,
+    "fip_126": -0.1349206349206349,
+    "fip_63": -0.09523809523809523,
     "fip_21": -0.23809523809523808,
-    "atr14_percent": 6.643013629035717,
-    "delta_momentum_21_63": 0.5507010523410194,
-    "delta_fip_21_63": -0.1111111111111111,
+    "atr14_percent": 6.059421452240621,
+    "delta_momentum_21_63": 0.5186109966658995,
+    "delta_fip_21_63": -0.14285714285714285,
     "completed_month": "2026-11",
     "completed_month_momentum": 0.14003291668869533,
     "completed_month_fip": -0.23809523809523808,
@@ -1831,6 +1831,18 @@
       "close": 6.980000019073486,
       "volume": 51755.0,
       "return": 0.00867052298749793
+    },
+    {
+      "date": "2026-12-02",
+      "close": 7.639999866485596,
+      "volume": 2305220.0,
+      "return": 0.09455585180638959
+    },
+    {
+      "date": "2026-12-03",
+      "close": 8.4,
+      "volume": 10440985.0,
+      "return": 0.09947645900470481
     }
   ],
   "monthly_history": [
@@ -1993,14 +2005,14 @@
     {
       "month": "2026-12",
       "is_current": true,
-      "momentum": 0.00867052298749793,
+      "momentum": 0.21387283236994215,
       "fip": -1.0,
-      "positive": 1,
+      "positive": 3,
       "negative": 0,
       "flat": 0,
-      "classified_returns": 1,
-      "sessions": 1,
-      "expected_sessions": 1,
+      "classified_returns": 3,
+      "sessions": 3,
+      "expected_sessions": 3,
       "session_gap": 0
     }
   ],

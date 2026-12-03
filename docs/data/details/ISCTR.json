@@ -7,25 +7,25 @@
     "industry": "BANKALAR",
     "is_viop": true,
     "viop_source": "BIST_VIOP_UNDERLYINGS",
-    "viop_as_of": "2026-12-01",
+    "viop_as_of": "2026-12-03",
     "first_trade_date": "1987-11-25"
   },
   "snapshot": {
-    "as_of": "2026-12-01",
+    "as_of": "2026-12-03",
     "observations": 252,
-    "momentum_12_1": -0.09211496154099241,
+    "momentum_12_1": -0.07343415641123596,
     "fip_12_1": -0.09523809523809523,
-    "momentum_252": -0.11938098172374945,
-    "momentum_126": -0.1290087772095201,
-    "momentum_63": -0.06494522230424904,
-    "momentum_21": -0.030032458987358956,
+    "momentum_252": -0.1389489026257359,
+    "momentum_126": -0.13521329688178196,
+    "momentum_63": -0.08070716158819802,
+    "momentum_21": -0.07070705947971145,
     "fip_252": -0.11507936507936507,
     "fip_126": -0.15079365079365079,
-    "fip_63": -0.1746031746031746,
+    "fip_63": -0.20634920634920634,
     "fip_21": -0.3333333333333333,
-    "atr14_percent": 3.379917644440404,
-    "delta_momentum_21_63": 0.03491276331689008,
-    "delta_fip_21_63": -0.15873015873015872,
+    "atr14_percent": 3.262538428123649,
+    "delta_momentum_21_63": 0.010000102108486564,
+    "delta_fip_21_63": -0.12698412698412698,
     "completed_month": "2026-11",
     "completed_month_momentum": 0.011158831392831248,
     "completed_month_fip": 0.3333333333333333,
@@ -1831,6 +1831,18 @@
       "close": 11.949999809265137,
       "volume": 59464941.0,
       "return": 0.014431223197379994
+    },
+    {
+      "date": "2026-12-02",
+      "close": 12.039999961853027,
+      "volume": 353308986.0,
+      "return": 0.007531393642208339
+    },
+    {
+      "date": "2026-12-03",
+      "close": 11.960000038146973,
+      "volume": 285079925.0,
+      "return": -0.00664451195677096
     }
   ],
   "monthly_history": [
@@ -1993,14 +2005,14 @@
     {
       "month": "2026-12",
       "is_current": true,
-      "momentum": 0.014431223197379994,
-      "fip": -1.0,
-      "positive": 1,
-      "negative": 0,
+      "momentum": 0.01528013906171255,
+      "fip": -0.3333333333333333,
+      "positive": 2,
+      "negative": 1,
       "flat": 0,
-      "classified_returns": 1,
-      "sessions": 1,
-      "expected_sessions": 1,
+      "classified_returns": 3,
+      "sessions": 3,
+      "expected_sessions": 3,
       "session_gap": 0
     }
   ],

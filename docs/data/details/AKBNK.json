@@ -7,25 +7,25 @@
     "industry": "BANKALAR",
     "is_viop": true,
     "viop_source": "BIST_VIOP_UNDERLYINGS",
-    "viop_as_of": "2026-12-01",
+    "viop_as_of": "2026-12-03",
     "first_trade_date": "1990-07-26"
   },
   "snapshot": {
-    "as_of": "2026-12-01",
+    "as_of": "2026-12-03",
     "observations": 252,
-    "momentum_12_1": -0.022393834176669736,
-    "fip_12_1": -0.021645021645021644,
-    "momentum_252": -0.0733590733590721,
-    "momentum_126": -0.1064780545555668,
-    "momentum_63": -0.1608391608391604,
-    "momentum_21": -0.052132689997387516,
+    "momentum_12_1": 0.0022709143005923416,
+    "fip_12_1": 0.021645021645021644,
+    "momentum_252": -0.10370934098898632,
+    "momentum_126": -0.11509716871920883,
+    "momentum_63": -0.17606121057522228,
+    "momentum_21": -0.10574012851957748,
     "fip_252": -0.04365079365079365,
     "fip_126": -0.0873015873015873,
-    "fip_63": -0.15873015873015872,
+    "fip_63": -0.19047619047619047,
     "fip_21": -0.2857142857142857,
-    "atr14_percent": 3.497932266785566,
-    "delta_momentum_21_63": 0.10870647084177287,
-    "delta_fip_21_63": -0.12698412698412698,
+    "atr14_percent": 3.505414943939389,
+    "delta_momentum_21_63": 0.0703210820556448,
+    "delta_fip_21_63": -0.09523809523809523,
     "completed_month": "2026-11",
     "completed_month_momentum": -0.023809548268447167,
     "completed_month_fip": -0.2857142857142857,
@@ -1831,6 +1831,18 @@
       "close": 60.0,
       "volume": 21387440.0,
       "return": 0.00925147182506314
+    },
+    {
+      "date": "2026-12-02",
+      "close": 60.70000076293945,
+      "volume": 130396830.0,
+      "return": 0.01166667938232413
+    },
+    {
+      "date": "2026-12-03",
+      "close": 59.20000076293945,
+      "volume": 122248417.0,
+      "return": -0.024711696559249985
     }
   ],
   "monthly_history": [
@@ -1993,14 +2005,14 @@
     {
       "month": "2026-12",
       "is_current": true,
-      "momentum": 0.00925147182506314,
-      "fip": -1.0,
-      "positive": 1,
-      "negative": 0,
+      "momentum": -0.0042052016326417085,
+      "fip": 0.3333333333333333,
+      "positive": 2,
+      "negative": 1,
       "flat": 0,
-      "classified_returns": 1,
-      "sessions": 1,
-      "expected_sessions": 1,
+      "classified_returns": 3,
+      "sessions": 3,
+      "expected_sessions": 3,
       "session_gap": 0
     }
   ],

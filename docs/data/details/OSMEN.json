@@ -7,25 +7,25 @@
     "industry": "ARACI KURUMLAR",
     "is_viop": false,
     "viop_source": "BIST_VIOP_UNDERLYINGS",
-    "viop_as_of": "2026-12-01",
+    "viop_as_of": "2026-12-03",
     "first_trade_date": "2012-02-27"
   },
   "snapshot": {
-    "as_of": "2026-12-01",
+    "as_of": "2026-12-03",
     "observations": 252,
-    "momentum_12_1": -0.5111633683282856,
-    "fip_12_1": -0.12121212121212122,
-    "momentum_252": -0.4935370356216954,
-    "momentum_126": -0.42989418314798067,
-    "momentum_63": -0.3851640795927579,
-    "momentum_21": 0.03605771655514456,
+    "momentum_12_1": -0.489017309685736,
+    "fip_12_1": -0.11255411255411256,
+    "momentum_252": -0.5202311816896276,
+    "momentum_126": -0.44518715444047874,
+    "momentum_63": -0.3950437296505751,
+    "momentum_21": -0.06108596748100115,
     "fip_252": -0.12301587301587301,
     "fip_126": -0.14285714285714285,
     "fip_63": -0.23809523809523808,
-    "fip_21": 0.14285714285714285,
-    "atr14_percent": 6.425292211665804,
-    "delta_momentum_21_63": 0.42122179614790245,
-    "delta_fip_21_63": 0.38095238095238093,
+    "fip_21": -0.23809523809523808,
+    "atr14_percent": 6.7397572946706505,
+    "delta_momentum_21_63": 0.33395776216957396,
+    "delta_fip_21_63": 0.0,
     "completed_month": "2026-11",
     "completed_month_momentum": -0.0337837962358859,
     "completed_month_fip": -0.23809523809523808,
@@ -1831,6 +1831,18 @@
       "close": 4.309999942779541,
       "volume": 71327.0,
       "return": 0.004661991323902326
+    },
+    {
+      "date": "2026-12-02",
+      "close": 4.360000133514404,
+      "volume": 850099.0,
+      "return": 0.011600972482291416
+    },
+    {
+      "date": "2026-12-03",
+      "close": 4.150000095367432,
+      "volume": 1609410.0,
+      "return": -0.048165144889044
     }
   ],
   "monthly_history": [
@@ -1993,14 +2005,14 @@
     {
       "month": "2026-12",
       "is_current": true,
-      "momentum": 0.004661991323902326,
-      "fip": -1.0,
-      "positive": 1,
-      "negative": 0,
+      "momentum": -0.032634010403862046,
+      "fip": 0.3333333333333333,
+      "positive": 2,
+      "negative": 1,
       "flat": 0,
-      "classified_returns": 1,
-      "sessions": 1,
-      "expected_sessions": 1,
+      "classified_returns": 3,
+      "sessions": 3,
+      "expected_sessions": 3,
       "session_gap": 0
     }
   ],

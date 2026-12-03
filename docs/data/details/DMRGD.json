@@ -7,25 +7,25 @@
     "industry": "GIDA, İÇECEK VE TÜTÜN",
     "is_viop": false,
     "viop_source": "BIST_VIOP_UNDERLYINGS",
-    "viop_as_of": "2026-12-01",
+    "viop_as_of": "2026-12-03",
     "first_trade_date": "2023-09-29"
   },
   "snapshot": {
-    "as_of": "2026-12-01",
+    "as_of": "2026-12-03",
     "observations": 252,
-    "momentum_12_1": 1.3834710118484184,
+    "momentum_12_1": 1.5042016968351013,
     "fip_12_1": -0.09090909090909091,
-    "momentum_252": 1.4099172667852597,
-    "momentum_126": -0.3250000154530557,
-    "momentum_63": -0.3577092760494658,
-    "momentum_21": 0.011095689775698858,
-    "fip_252": -0.09126984126984126,
-    "fip_126": 0.07142857142857142,
+    "momentum_252": 1.0168067873403999,
+    "momentum_126": -0.44751379468866603,
+    "momentum_63": -0.4392523264528848,
+    "momentum_21": -0.1946308518641644,
+    "fip_252": -0.08333333333333333,
+    "fip_126": 0.05555555555555555,
     "fip_63": 0.031746031746031744,
-    "fip_21": -0.09523809523809523,
-    "atr14_percent": 5.989008268035867,
-    "delta_momentum_21_63": 0.36880496582516464,
-    "delta_fip_21_63": -0.12698412698412698,
+    "fip_21": 0.0,
+    "atr14_percent": 7.942617190175204,
+    "delta_momentum_21_63": 0.2446214745887204,
+    "delta_fip_21_63": -0.031746031746031744,
     "completed_month": "2026-11",
     "completed_month_momentum": 0.06791906337055553,
     "completed_month_fip": -0.19047619047619047,
@@ -1831,6 +1831,18 @@
       "close": 7.289999961853027,
       "volume": 1341401.0,
       "return": -0.013531804891335875
+    },
+    {
+      "date": "2026-12-02",
+      "close": 6.610000133514404,
+      "volume": 19545161.0,
+      "return": -0.09327844058942569
+    },
+    {
+      "date": "2026-12-03",
+      "close": 6.0,
+      "volume": 15622089.0,
+      "return": -0.09228443588397928
     }
   ],
   "monthly_history": [
@@ -1993,14 +2005,14 @@
     {
       "month": "2026-12",
       "is_current": true,
-      "momentum": -0.013531804891335875,
+      "momentum": -0.18809201623815963,
       "fip": -1.0,
       "positive": 0,
-      "negative": 1,
+      "negative": 3,
       "flat": 0,
-      "classified_returns": 1,
-      "sessions": 1,
-      "expected_sessions": 1,
+      "classified_returns": 3,
+      "sessions": 3,
+      "expected_sessions": 3,
       "session_gap": 0
     }
   ],

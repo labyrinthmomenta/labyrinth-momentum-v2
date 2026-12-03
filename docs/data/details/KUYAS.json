@@ -7,25 +7,25 @@
     "industry": "İNŞAAT VE BAYINDIRLIK İŞLERİ",
     "is_viop": false,
     "viop_source": "BIST_VIOP_UNDERLYINGS",
-    "viop_as_of": "2026-12-01",
+    "viop_as_of": "2026-12-03",
     "first_trade_date": "2012-09-18"
   },
   "snapshot": {
-    "as_of": "2026-12-01",
+    "as_of": "2026-12-03",
     "observations": 252,
-    "momentum_12_1": -0.783223371654983,
+    "momentum_12_1": -0.7988281260913938,
     "fip_12_1": 0.030303030303030304,
-    "momentum_252": -0.7589538201398948,
-    "momentum_126": -0.8652174000451331,
-    "momentum_63": -0.851846501229432,
-    "momentum_21": 0.11195649503534755,
+    "momentum_252": -0.7573242235703221,
+    "momentum_126": -0.8638356221865302,
+    "momentum_63": -0.8553129545570143,
+    "momentum_21": 0.20631066219489025,
     "fip_252": 0.05555555555555555,
     "fip_126": -0.05555555555555555,
-    "fip_63": -0.14285714285714285,
+    "fip_63": -0.1746031746031746,
     "fip_21": -0.3333333333333333,
-    "atr14_percent": 10.572662335101992,
-    "delta_momentum_21_63": 0.9638029962647795,
-    "delta_fip_21_63": -0.19047619047619047,
+    "atr14_percent": 10.630496834059867,
+    "delta_momentum_21_63": 1.0616236167519046,
+    "delta_fip_21_63": -0.15873015873015872,
     "completed_month": "2026-11",
     "completed_month_momentum": 0.11868127178647847,
     "completed_month_fip": -0.3333333333333333,
@@ -1831,6 +1831,18 @@
       "close": 10.229999542236328,
       "volume": 2160265.0,
       "return": 0.004911546388637333
+    },
+    {
+      "date": "2026-12-02",
+      "close": 10.050000190734863,
+      "volume": 17938285.0,
+      "return": -0.017595245313385077
+    },
+    {
+      "date": "2026-12-03",
+      "close": 9.9399995803833,
+      "volume": 17410129.0,
+      "return": -0.010945334155612496
     }
   ],
   "monthly_history": [
@@ -1993,14 +2005,14 @@
     {
       "month": "2026-12",
       "is_current": true,
-      "momentum": 0.004911546388637333,
-      "fip": -1.0,
+      "momentum": -0.02357567972659136,
+      "fip": -0.3333333333333333,
       "positive": 1,
-      "negative": 0,
+      "negative": 2,
       "flat": 0,
-      "classified_returns": 1,
-      "sessions": 1,
-      "expected_sessions": 1,
+      "classified_returns": 3,
+      "sessions": 3,
+      "expected_sessions": 3,
       "session_gap": 0
     }
   ],

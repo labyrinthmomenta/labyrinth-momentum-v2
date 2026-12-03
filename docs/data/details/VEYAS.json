@@ -7,25 +7,25 @@
     "industry": "ELEKTRİK GAZ VE BUHAR",
     "is_viop": false,
     "viop_source": "BIST_VIOP_UNDERLYINGS",
-    "viop_as_of": "2026-12-01",
+    "viop_as_of": "2026-12-03",
     "first_trade_date": "2026-08-20"
   },
   "snapshot": {
-    "as_of": "2026-12-01",
-    "observations": 72,
+    "as_of": "2026-12-03",
+    "observations": 74,
     "momentum_12_1": null,
     "fip_12_1": null,
     "momentum_252": null,
     "momentum_126": null,
-    "momentum_63": -0.5110294117647058,
-    "momentum_21": 0.36718751715594244,
+    "momentum_63": -0.37192983794630663,
+    "momentum_21": 0.3149678139739256,
     "fip_252": null,
     "fip_126": null,
-    "fip_63": -0.2698412698412698,
-    "fip_21": -0.14285714285714285,
-    "atr14_percent": 8.22928610194369,
-    "delta_momentum_21_63": 0.8782169289206483,
-    "delta_fip_21_63": 0.12698412698412698,
+    "fip_63": -0.23809523809523808,
+    "fip_21": -0.047619047619047616,
+    "atr14_percent": 7.609226009890733,
+    "delta_momentum_21_63": 0.6868976519202322,
+    "delta_fip_21_63": 0.19047619047619047,
     "completed_month": "2026-11",
     "completed_month_momentum": 0.3433588770714213,
     "completed_month_fip": -0.14285714285714285,
@@ -469,6 +469,18 @@
       "close": 66.5,
       "volume": 101025.0,
       "return": -0.0007513148009015147
+    },
+    {
+      "date": "2026-12-02",
+      "close": 72.0,
+      "volume": 1377270.0,
+      "return": 0.08270676691729317
+    },
+    {
+      "date": "2026-12-03",
+      "close": 71.5999984741211,
+      "volume": 1001103.0,
+      "return": -0.005555576748318192
     }
   ],
   "monthly_history": [
@@ -527,14 +539,14 @@
     {
       "month": "2026-12",
       "is_current": true,
-      "momentum": -0.0007513148009015147,
-      "fip": -1.0,
-      "positive": 0,
-      "negative": 1,
+      "momentum": 0.07588277196275128,
+      "fip": 0.3333333333333333,
+      "positive": 1,
+      "negative": 2,
       "flat": 0,
-      "classified_returns": 1,
-      "sessions": 1,
-      "expected_sessions": 1,
+      "classified_returns": 3,
+      "sessions": 3,
+      "expected_sessions": 3,
       "session_gap": 0
     }
   ],

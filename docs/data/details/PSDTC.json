@@ -7,25 +7,25 @@
     "industry": "TOPTAN TİCARET",
     "is_viop": false,
     "viop_source": "BIST_VIOP_UNDERLYINGS",
-    "viop_as_of": "2026-12-01",
+    "viop_as_of": "2026-12-03",
     "first_trade_date": "2014-11-12"
   },
   "snapshot": {
-    "as_of": "2026-12-01",
+    "as_of": "2026-12-03",
     "observations": 252,
-    "momentum_12_1": -0.6298076973461235,
-    "fip_12_1": -0.2683982683982684,
-    "momentum_252": -0.5254121182866307,
-    "momentum_126": -0.43267654562571967,
-    "momentum_63": -0.5763335629168215,
-    "momentum_21": 0.2820036459728905,
+    "momentum_12_1": -0.5744755351460061,
+    "fip_12_1": -0.2510822510822511,
+    "momentum_252": -0.5545454492102133,
+    "momentum_126": -0.4726821262111509,
+    "momentum_63": -0.5758987879015072,
+    "momentum_21": 0.046836521943882437,
     "fip_252": -0.23412698412698413,
-    "fip_126": -0.1984126984126984,
+    "fip_126": -0.21428571428571427,
     "fip_63": -0.23809523809523808,
-    "fip_21": -0.14285714285714285,
-    "atr14_percent": 7.560390444684652,
-    "delta_momentum_21_63": 0.858337208889712,
-    "delta_fip_21_63": 0.09523809523809523,
+    "fip_21": 0.047619047619047616,
+    "atr14_percent": 7.956578538539029,
+    "delta_momentum_21_63": 0.6227353098453896,
+    "delta_fip_21_63": 0.2857142857142857,
     "completed_month": "2026-11",
     "completed_month_momentum": 0.2508928571428568,
     "completed_month_fip": -0.14285714285714285,
@@ -1831,6 +1831,18 @@
       "close": 69.0999984741211,
       "volume": 94144.0,
       "return": -0.013561763395844473
+    },
+    {
+      "date": "2026-12-02",
+      "close": 64.80000305175781,
+      "volume": 304672.0,
+      "return": -0.06222858925204877
+    },
+    {
+      "date": "2026-12-03",
+      "close": 63.70000076293945,
+      "volume": 158699.0,
+      "return": -0.01697534316379201
     }
   ],
   "monthly_history": [
@@ -1993,14 +2005,14 @@
     {
       "month": "2026-12",
       "is_current": true,
-      "momentum": -0.013561763395844473,
+      "momentum": -0.09064952515432612,
       "fip": -1.0,
       "positive": 0,
-      "negative": 1,
+      "negative": 3,
       "flat": 0,
-      "classified_returns": 1,
-      "sessions": 1,
-      "expected_sessions": 1,
+      "classified_returns": 3,
+      "sessions": 3,
+      "expected_sessions": 3,
       "session_gap": 0
     }
   ],
