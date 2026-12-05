@@ -7,23 +7,23 @@
     "industry": "KİMYA İLAÇ PETROL LASTİK VE PLASTİK ÜRÜNLER",
     "is_viop": false,
     "viop_source": "BIST_VIOP_UNDERLYINGS",
-    "viop_as_of": "2026-12-03",
+    "viop_as_of": "2026-12-04",
     "first_trade_date": "2026-09-17"
   },
   "snapshot": {
-    "as_of": "2026-12-03",
-    "observations": 54,
+    "as_of": "2026-12-04",
+    "observations": 55,
     "momentum_12_1": null,
     "fip_12_1": null,
     "momentum_252": null,
     "momentum_126": null,
     "momentum_63": null,
-    "momentum_21": 0.3815790065327742,
+    "momentum_21": 0.25813449517479037,
     "fip_252": null,
     "fip_126": null,
     "fip_63": null,
-    "fip_21": -0.42857142857142855,
-    "atr14_percent": 8.437356774009515,
+    "fip_21": -0.3333333333333333,
+    "atr14_percent": 9.285954770445468,
     "delta_momentum_21_63": null,
     "delta_fip_21_63": null,
     "completed_month": "2026-11",
@@ -361,6 +361,12 @@
       "close": 12.600000381469727,
       "volume": 6438976.0,
       "return": -0.003164553858114205
+    },
+    {
+      "date": "2026-12-04",
+      "close": 11.600000381469727,
+      "volume": 9357314.0,
+      "return": -0.07936507696227191
     }
   ],
   "monthly_history": [
@@ -406,14 +412,14 @@
     {
       "month": "2026-12",
       "is_current": true,
-      "momentum": -0.027777748343385422,
-      "fip": -0.3333333333333333,
+      "momentum": -0.10493824217054593,
+      "fip": -0.5,
       "positive": 1,
-      "negative": 2,
+      "negative": 3,
       "flat": 0,
-      "classified_returns": 3,
-      "sessions": 3,
-      "expected_sessions": 3,
+      "classified_returns": 4,
+      "sessions": 4,
+      "expected_sessions": 4,
       "session_gap": 0
     }
   ],

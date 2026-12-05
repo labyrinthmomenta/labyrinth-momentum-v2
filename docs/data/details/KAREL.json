@@ -7,24 +7,24 @@
     "industry": "BİLİŞİM",
     "is_viop": false,
     "viop_source": "BIST_VIOP_UNDERLYINGS",
-    "viop_as_of": "2026-12-03",
+    "viop_as_of": "2026-12-04",
     "first_trade_date": "2006-10-20"
   },
   "snapshot": {
-    "as_of": "2026-12-03",
+    "as_of": "2026-12-04",
     "observations": 252,
-    "momentum_12_1": -0.48074810660504996,
+    "momentum_12_1": -0.5088888804117838,
     "fip_12_1": -0.09090909090909091,
-    "momentum_252": -0.5621562208730665,
-    "momentum_126": -0.6542137324127462,
-    "momentum_63": -0.5086419960944093,
-    "momentum_21": -0.1567796194940333,
+    "momentum_252": -0.5655555460188123,
+    "momentum_126": -0.6402943765413311,
+    "momentum_63": -0.5148883520757143,
+    "momentum_21": -0.11538461123531862,
     "fip_252": -0.07936507936507936,
     "fip_126": -0.15873015873015872,
     "fip_63": -0.20634920634920634,
     "fip_21": 0.047619047619047616,
-    "atr14_percent": 6.059986502955282,
-    "delta_momentum_21_63": 0.351862376600376,
+    "atr14_percent": 6.001894511061819,
+    "delta_momentum_21_63": 0.39950374084039564,
     "delta_fip_21_63": 0.25396825396825395,
     "completed_month": "2026-11",
     "completed_month_momentum": -0.12093027155098646,
@@ -1843,6 +1843,12 @@
       "close": 3.9800000190734863,
       "volume": 8381968.0,
       "return": 0.02051280044866699
+    },
+    {
+      "date": "2026-12-04",
+      "close": 3.9100000858306885,
+      "volume": 4501854.0,
+      "return": -0.01758792284103894
     }
   ],
   "monthly_history": [
@@ -2005,14 +2011,14 @@
     {
       "month": "2026-12",
       "is_current": true,
-      "momentum": 0.0529100579559485,
-      "fip": -1.0,
+      "momentum": 0.03439155709806552,
+      "fip": -0.5,
       "positive": 3,
-      "negative": 0,
+      "negative": 1,
       "flat": 0,
-      "classified_returns": 3,
-      "sessions": 3,
-      "expected_sessions": 3,
+      "classified_returns": 4,
+      "sessions": 4,
+      "expected_sessions": 4,
       "session_gap": 0
     }
   ],

@@ -7,24 +7,24 @@
     "industry": "BİLİŞİM",
     "is_viop": false,
     "viop_source": "BIST_VIOP_UNDERLYINGS",
-    "viop_as_of": "2026-12-03",
+    "viop_as_of": "2026-12-04",
     "first_trade_date": "2022-03-03"
   },
   "snapshot": {
-    "as_of": "2026-12-03",
+    "as_of": "2026-12-04",
     "observations": 252,
-    "momentum_12_1": -0.3463203406012674,
+    "momentum_12_1": -0.3243243475450279,
     "fip_12_1": -0.12987012987012986,
-    "momentum_252": -0.42467533582752903,
-    "momentum_126": -0.3520234123089734,
-    "momentum_63": -0.27058175287020947,
-    "momentum_21": -0.1198675744298573,
+    "momentum_252": -0.4112612952408905,
+    "momentum_126": -0.3577395847753664,
+    "momentum_63": -0.2686066546718243,
+    "momentum_21": -0.12866668701171868,
     "fip_252": -0.13095238095238096,
     "fip_126": -0.20634920634920634,
     "fip_63": -0.1746031746031746,
     "fip_21": -0.14285714285714285,
-    "atr14_percent": 3.942690535938864,
-    "delta_momentum_21_63": 0.15071417844035218,
+    "atr14_percent": 3.864786754076416,
+    "delta_momentum_21_63": 0.13993996766010564,
     "delta_fip_21_63": 0.031746031746031744,
     "completed_month": "2026-11",
     "completed_month_momentum": -0.10116200292985955,
@@ -1843,6 +1843,12 @@
       "close": 26.579999923706055,
       "volume": 201771.0,
       "return": -0.0030007473429831677
+    },
+    {
+      "date": "2026-12-04",
+      "close": 26.139999389648438,
+      "volume": 209122.0,
+      "return": -0.01655381998948735
     }
   ],
   "monthly_history": [
@@ -2005,14 +2011,14 @@
     {
       "month": "2026-12",
       "is_current": true,
-      "momentum": 0.010646384931789266,
-      "fip": -0.3333333333333333,
+      "momentum": -0.006083673397397682,
+      "fip": 0.0,
       "positive": 2,
-      "negative": 1,
+      "negative": 2,
       "flat": 0,
-      "classified_returns": 3,
-      "sessions": 3,
-      "expected_sessions": 3,
+      "classified_returns": 4,
+      "sessions": 4,
+      "expected_sessions": 4,
       "session_gap": 0
     }
   ],

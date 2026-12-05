@@ -7,24 +7,24 @@
     "industry": "TAŞ VE TOPRAĞA DAYALI",
     "is_viop": false,
     "viop_source": "BIST_VIOP_UNDERLYINGS",
-    "viop_as_of": "2026-12-03",
+    "viop_as_of": "2026-12-04",
     "first_trade_date": "1990-10-26"
   },
   "snapshot": {
-    "as_of": "2026-12-03",
+    "as_of": "2026-12-04",
     "observations": 252,
-    "momentum_12_1": -0.3387349712493467,
+    "momentum_12_1": -0.3459516298633021,
     "fip_12_1": -0.22510822510822512,
-    "momentum_252": -0.4171458442237327,
-    "momentum_126": -0.2693315858453479,
-    "momentum_63": -0.280645161290323,
-    "momentum_21": -0.11857707509881443,
+    "momentum_252": -0.4185068349106206,
+    "momentum_126": -0.26657824933687,
+    "momentum_63": -0.27900912646675435,
+    "momentum_21": -0.1109324758842446,
     "fip_252": -0.21825396825396826,
     "fip_126": -0.20634920634920634,
     "fip_63": -0.2698412698412698,
     "fip_21": -0.14285714285714285,
-    "atr14_percent": 4.026443810912914,
-    "delta_momentum_21_63": 0.1620680861915086,
+    "atr14_percent": 3.911347394980349,
+    "delta_momentum_21_63": 0.16807665058250976,
     "delta_fip_21_63": 0.12698412698412698,
     "completed_month": "2026-11",
     "completed_month_momentum": 0.009140767824496798,
@@ -1843,6 +1843,12 @@
       "close": 2787.5,
       "volume": 8470.0,
       "return": -0.009769094138543544
+    },
+    {
+      "date": "2026-12-04",
+      "close": 2765.0,
+      "volume": 5105.0,
+      "return": -0.008071748878923812
     }
   ],
   "monthly_history": [
@@ -2005,14 +2011,14 @@
     {
       "month": "2026-12",
       "is_current": true,
-      "momentum": 0.009963768115941907,
-      "fip": -0.3333333333333333,
+      "momentum": 0.0018115942028984477,
+      "fip": 0.0,
       "positive": 2,
-      "negative": 1,
+      "negative": 2,
       "flat": 0,
-      "classified_returns": 3,
-      "sessions": 3,
-      "expected_sessions": 3,
+      "classified_returns": 4,
+      "sessions": 4,
+      "expected_sessions": 4,
       "session_gap": 0
     }
   ],

@@ -7,25 +7,25 @@
     "industry": "GAYRİMENKUL YATIRIM ORTAKLIKLARI",
     "is_viop": false,
     "viop_source": "BIST_VIOP_UNDERLYINGS",
-    "viop_as_of": "2026-12-03",
+    "viop_as_of": "2026-12-04",
     "first_trade_date": "2026-09-02"
   },
   "snapshot": {
-    "as_of": "2026-12-03",
-    "observations": 65,
+    "as_of": "2026-12-04",
+    "observations": 66,
     "momentum_12_1": null,
     "fip_12_1": null,
     "momentum_252": null,
     "momentum_126": null,
-    "momentum_63": -0.6162669438786044,
-    "momentum_21": -0.09803918245800236,
+    "momentum_63": -0.5984427155723033,
+    "momentum_21": -0.1216545552739523,
     "fip_252": null,
     "fip_126": null,
     "fip_63": -0.3492063492063492,
-    "fip_21": -0.047619047619047616,
-    "atr14_percent": 6.226614837060084,
-    "delta_momentum_21_63": 0.518227761420602,
-    "delta_fip_21_63": 0.30158730158730157,
+    "fip_21": -0.14285714285714285,
+    "atr14_percent": 6.170979002021377,
+    "delta_momentum_21_63": 0.476788160298351,
+    "delta_fip_21_63": 0.20634920634920634,
     "completed_month": "2026-11",
     "completed_month_momentum": -0.01861701878744748,
     "completed_month_fip": -0.047619047619047616,
@@ -427,6 +427,12 @@
       "close": 3.680000066757202,
       "volume": 6526009.0,
       "return": 0.0027247929851148545
+    },
+    {
+      "date": "2026-12-04",
+      "close": 3.609999895095825,
+      "volume": 2996483.0,
+      "return": -0.019021785432482563
     }
   ],
   "monthly_history": [
@@ -472,14 +478,14 @@
     {
       "month": "2026-12",
       "is_current": true,
-      "momentum": -0.0027100090088884032,
-      "fip": 0.3333333333333333,
+      "momentum": -0.02168024523148382,
+      "fip": 0.0,
       "positive": 2,
-      "negative": 1,
+      "negative": 2,
       "flat": 0,
-      "classified_returns": 3,
-      "sessions": 3,
-      "expected_sessions": 3,
+      "classified_returns": 4,
+      "sessions": 4,
+      "expected_sessions": 4,
       "session_gap": 0
     }
   ],

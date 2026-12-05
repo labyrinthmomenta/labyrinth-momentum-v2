@@ -7,25 +7,25 @@
     "industry": "TAŞ VE TOPRAĞA DAYALI",
     "is_viop": false,
     "viop_source": "BIST_VIOP_UNDERLYINGS",
-    "viop_as_of": "2026-12-03",
+    "viop_as_of": "2026-12-04",
     "first_trade_date": "2026-07-10"
   },
   "snapshot": {
-    "as_of": "2026-12-03",
-    "observations": 102,
+    "as_of": "2026-12-04",
+    "observations": 103,
     "momentum_12_1": null,
     "fip_12_1": null,
     "momentum_252": null,
     "momentum_126": null,
-    "momentum_63": -0.744861339172441,
-    "momentum_21": 0.7772726835954944,
+    "momentum_63": -0.7396135426170776,
+    "momentum_21": 0.48484840125569817,
     "fip_252": null,
     "fip_126": null,
     "fip_63": -0.14285714285714285,
-    "fip_21": -0.3333333333333333,
-    "atr14_percent": 11.820658269800017,
-    "delta_momentum_21_63": 1.5221340227679354,
-    "delta_fip_21_63": -0.19047619047619047,
+    "fip_21": -0.23809523809523808,
+    "atr14_percent": 12.725497561231844,
+    "delta_momentum_21_63": 1.2244619438727757,
+    "delta_fip_21_63": -0.09523809523809523,
     "completed_month": "2026-11",
     "completed_month_momentum": 0.5433186620131278,
     "completed_month_fip": -0.14285714285714285,
@@ -649,6 +649,12 @@
       "close": 23.459999084472656,
       "volume": 14232050.0,
       "return": 0.030755661184156846
+    },
+    {
+      "date": "2026-12-04",
+      "close": 21.559999465942383,
+      "volume": 11214328.0,
+      "return": -0.08098890420621607
     }
   ],
   "monthly_history": [
@@ -720,14 +726,14 @@
     {
       "month": "2026-12",
       "is_current": true,
-      "momentum": 0.11607988032695826,
-      "fip": -1.0,
+      "momentum": 0.025689793812673223,
+      "fip": -0.5,
       "positive": 3,
-      "negative": 0,
+      "negative": 1,
       "flat": 0,
-      "classified_returns": 3,
-      "sessions": 3,
-      "expected_sessions": 3,
+      "classified_returns": 4,
+      "sessions": 4,
+      "expected_sessions": 4,
       "session_gap": 0
     }
   ],

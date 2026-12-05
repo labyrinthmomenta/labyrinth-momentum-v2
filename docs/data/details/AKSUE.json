@@ -7,24 +7,24 @@
     "industry": "ELEKTRİK GAZ VE BUHAR",
     "is_viop": false,
     "viop_source": "BIST_VIOP_UNDERLYINGS",
-    "viop_as_of": "2026-12-03",
+    "viop_as_of": "2026-12-04",
     "first_trade_date": "2000-01-04"
   },
   "snapshot": {
-    "as_of": "2026-12-03",
+    "as_of": "2026-12-04",
     "observations": 252,
-    "momentum_12_1": -0.20685354485216623,
+    "momentum_12_1": -0.13312691450861602,
     "fip_12_1": 0.04329004329004329,
-    "momentum_252": -0.27601243377459383,
-    "momentum_126": -0.6871297771534752,
-    "momentum_63": -0.6087542226578369,
-    "momentum_21": -0.08719560993251507,
+    "momentum_252": -0.276780149779426,
+    "momentum_126": -0.6843243160763299,
+    "momentum_63": -0.6275510179256707,
+    "momentum_21": -0.1657142639160154,
     "fip_252": 0.01984126984126984,
-    "fip_126": -0.0873015873015873,
+    "fip_126": -0.07142857142857142,
     "fip_63": -0.19047619047619047,
     "fip_21": -0.23809523809523808,
-    "atr14_percent": 8.127671201613492,
-    "delta_momentum_21_63": 0.5215586127253218,
+    "atr14_percent": 7.87528133890799,
+    "delta_momentum_21_63": 0.4618367540096553,
     "delta_fip_21_63": -0.047619047619047616,
     "completed_month": "2026-11",
     "completed_month_momentum": 0.16600000000000015,
@@ -1843,6 +1843,12 @@
       "close": 11.619999885559082,
       "volume": 790021.0,
       "return": -0.020236068976869026
+    },
+    {
+      "date": "2026-12-04",
+      "close": 11.680000305175781,
+      "volume": 449027.0,
+      "return": 0.00516354735005331
     }
   ],
   "monthly_history": [
@@ -2005,14 +2011,14 @@
     {
       "month": "2026-12",
       "is_current": true,
-      "momentum": -0.0034305415472485334,
-      "fip": 0.3333333333333333,
-      "positive": 2,
+      "momentum": 0.0017152920390892668,
+      "fip": -0.5,
+      "positive": 3,
       "negative": 1,
       "flat": 0,
-      "classified_returns": 3,
-      "sessions": 3,
-      "expected_sessions": 3,
+      "classified_returns": 4,
+      "sessions": 4,
+      "expected_sessions": 4,
       "session_gap": 0
     }
   ],

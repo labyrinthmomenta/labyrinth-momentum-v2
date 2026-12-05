@@ -7,24 +7,24 @@
     "industry": "TAŞ VE TOPRAĞA DAYALI",
     "is_viop": false,
     "viop_source": "BIST_VIOP_UNDERLYINGS",
-    "viop_as_of": "2026-12-03",
+    "viop_as_of": "2026-12-04",
     "first_trade_date": "1995-03-06"
   },
   "snapshot": {
-    "as_of": "2026-12-03",
+    "as_of": "2026-12-04",
     "observations": 252,
-    "momentum_12_1": -0.2937303979568726,
+    "momentum_12_1": -0.2953125000000002,
     "fip_12_1": -0.06493506493506493,
-    "momentum_252": -0.3457680346450096,
-    "momentum_126": -0.3742129027039216,
-    "momentum_63": -0.28466153573867314,
-    "momentum_21": -0.07367956448585644,
+    "momentum_252": -0.33906250000000027,
+    "momentum_126": -0.3522205206738135,
+    "momentum_63": -0.2878787878787883,
+    "momentum_21": -0.06208425720620858,
     "fip_252": -0.05555555555555555,
-    "fip_126": -0.1746031746031746,
+    "fip_126": -0.15873015873015872,
     "fip_63": -0.1111111111111111,
     "fip_21": 0.047619047619047616,
-    "atr14_percent": 3.715970790252517,
-    "delta_momentum_21_63": 0.2109819712528167,
+    "atr14_percent": 3.560216419540812,
+    "delta_momentum_21_63": 0.2257945306725797,
     "delta_fip_21_63": 0.15873015873015872,
     "completed_month": "2026-11",
     "completed_month_momentum": 0.0631374768765236,
@@ -1843,6 +1843,12 @@
       "close": 208.6999969482422,
       "volume": 51065.0,
       "return": -0.025676937807468714
+    },
+    {
+      "date": "2026-12-04",
+      "close": 211.5,
+      "volume": 75174.0,
+      "return": 0.013416401977486503
     }
   ],
   "monthly_history": [
@@ -2005,14 +2011,14 @@
     {
       "month": "2026-12",
       "is_current": true,
-      "momentum": -0.04659663340227427,
-      "fip": -0.3333333333333333,
-      "positive": 1,
+      "momentum": -0.0338053905893102,
+      "fip": 0.0,
+      "positive": 2,
       "negative": 2,
       "flat": 0,
-      "classified_returns": 3,
-      "sessions": 3,
-      "expected_sessions": 3,
+      "classified_returns": 4,
+      "sessions": 4,
+      "expected_sessions": 4,
       "session_gap": 0
     }
   ],
