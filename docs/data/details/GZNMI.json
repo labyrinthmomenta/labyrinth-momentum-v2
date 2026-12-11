@@ -7,25 +7,25 @@
     "industry": "SEYAHAT ACENTESİ, TUR OPERATÖRÜ VE DİĞER REZERVASYON HİZMETLERİ İLE İLGİLİ FAALİYETLER",
     "is_viop": false,
     "viop_source": "BIST_VIOP_UNDERLYINGS",
-    "viop_as_of": "2026-12-04",
+    "viop_as_of": "2026-12-11",
     "first_trade_date": "2022-03-08"
   },
   "snapshot": {
-    "as_of": "2026-12-04",
+    "as_of": "2026-12-11",
     "observations": 252,
-    "momentum_12_1": -0.7636583948198119,
-    "fip_12_1": -0.22510822510822512,
-    "momentum_252": -0.7313143611724735,
-    "momentum_126": -0.6592933821036431,
-    "momentum_63": -0.5697381060438497,
-    "momentum_21": 0.1368528982558075,
-    "fip_252": -0.21031746031746032,
-    "fip_126": -0.25396825396825395,
-    "fip_63": -0.30158730158730157,
-    "fip_21": 0.047619047619047616,
-    "atr14_percent": 8.788878338706422,
-    "delta_momentum_21_63": 0.7065910042996572,
-    "delta_fip_21_63": 0.3492063492063492,
+    "momentum_12_1": -0.8000000037994989,
+    "fip_12_1": -0.24242424242424243,
+    "momentum_252": -0.8048804795332752,
+    "momentum_126": -0.7185344743955431,
+    "momentum_63": -0.5987300230428969,
+    "momentum_21": -0.024402379132466234,
+    "fip_252": -0.23412698412698413,
+    "fip_126": -0.2698412698412698,
+    "fip_63": -0.2698412698412698,
+    "fip_21": -0.14285714285714285,
+    "atr14_percent": 10.076517026233317,
+    "delta_momentum_21_63": 0.5743276439104307,
+    "delta_fip_21_63": 0.12698412698412698,
     "completed_month": "2026-11",
     "completed_month_momentum": 0.42993199134271287,
     "completed_month_fip": -0.047619047619047616,
@@ -1849,6 +1849,36 @@
       "close": 22.18000030517578,
       "volume": 3334379.0,
       "return": -0.08195362395453054
+    },
+    {
+      "date": "2026-12-07",
+      "close": 21.200000762939453,
+      "volume": 1840350.0,
+      "return": -0.04418392825755024
+    },
+    {
+      "date": "2026-12-08",
+      "close": 23.31999969482422,
+      "volume": 496091.0,
+      "return": 0.09999994601843687
+    },
+    {
+      "date": "2026-12-09",
+      "close": 21.0,
+      "volume": 8693167.0,
+      "return": -0.09948540845560705
+    },
+    {
+      "date": "2026-12-10",
+      "close": 19.86,
+      "volume": 5885256.0,
+      "return": -0.05428571428571427
+    },
+    {
+      "date": "2026-12-11",
+      "close": 19.59000015258789,
+      "volume": 655313.0,
+      "return": -0.013595158479965175
     }
   ],
   "monthly_history": [
@@ -2011,14 +2041,14 @@
     {
       "month": "2026-12",
       "is_current": true,
-      "momentum": 0.055185552101606916,
-      "fip": 0.0,
-      "positive": 2,
-      "negative": 2,
+      "momentum": -0.06803043993397306,
+      "fip": -0.3333333333333333,
+      "positive": 3,
+      "negative": 6,
       "flat": 0,
-      "classified_returns": 4,
-      "sessions": 4,
-      "expected_sessions": 4,
+      "classified_returns": 9,
+      "sessions": 9,
+      "expected_sessions": 9,
       "session_gap": 0
     }
   ],

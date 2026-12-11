@@ -7,24 +7,24 @@
     "industry": "GAYRİMENKUL YATIRIM ORTAKLIKLARI",
     "is_viop": false,
     "viop_source": "BIST_VIOP_UNDERLYINGS",
-    "viop_as_of": "2026-12-04",
+    "viop_as_of": "2026-12-11",
     "first_trade_date": "2013-05-23"
   },
   "snapshot": {
-    "as_of": "2026-12-04",
+    "as_of": "2026-12-11",
     "observations": 252,
-    "momentum_12_1": 0.31894481999340485,
-    "fip_12_1": -0.03896103896103896,
-    "momentum_252": 0.2350119678120064,
-    "momentum_126": -0.26846592494648325,
-    "momentum_63": -0.2509090909090911,
-    "momentum_21": -0.06363636363636349,
-    "fip_252": -0.031746031746031744,
-    "fip_126": -0.09523809523809523,
+    "momentum_12_1": 0.28138004804022,
+    "fip_12_1": -0.021645021645021644,
+    "momentum_252": 0.18262936248400252,
+    "momentum_126": -0.29999998925437454,
+    "momentum_63": -0.24810889697073768,
+    "momentum_21": -0.07706588354270827,
+    "fip_252": -0.015873015873015872,
+    "fip_126": -0.1111111111111111,
     "fip_63": -0.09523809523809523,
     "fip_21": -0.047619047619047616,
-    "atr14_percent": 4.669544869147415,
-    "delta_momentum_21_63": 0.1872727272727276,
+    "atr14_percent": 4.0985841880833975,
+    "delta_momentum_21_63": 0.1710430134280294,
     "delta_fip_21_63": 0.047619047619047616,
     "completed_month": "2026-11",
     "completed_month_momentum": -0.07964601769911495,
@@ -1849,6 +1849,36 @@
       "close": 103.0,
       "volume": 46509.0,
       "return": 0.012782724589651906
+    },
+    {
+      "date": "2026-12-07",
+      "close": 100.30000305175781,
+      "volume": 36920.0,
+      "return": -0.026213562604293084
+    },
+    {
+      "date": "2026-12-08",
+      "close": 101.0,
+      "volume": 65575.0,
+      "return": 0.006979032172919952
+    },
+    {
+      "date": "2026-12-09",
+      "close": 100.0,
+      "volume": 24996.0,
+      "return": -0.00990099009900991
+    },
+    {
+      "date": "2026-12-10",
+      "close": 100.7,
+      "volume": 12276.0,
+      "return": 0.007000000000000117
+    },
+    {
+      "date": "2026-12-11",
+      "close": 99.4000015258789,
+      "volume": 2328.0,
+      "return": -0.012909617419275987
     }
   ],
   "monthly_history": [
@@ -2011,14 +2041,14 @@
     {
       "month": "2026-12",
       "is_current": true,
-      "momentum": -0.009615384615384692,
-      "fip": 0.0,
-      "positive": 2,
-      "negative": 2,
+      "momentum": -0.04423075455885661,
+      "fip": -0.1111111111111111,
+      "positive": 4,
+      "negative": 5,
       "flat": 0,
-      "classified_returns": 4,
-      "sessions": 4,
-      "expected_sessions": 4,
+      "classified_returns": 9,
+      "sessions": 9,
+      "expected_sessions": 9,
       "session_gap": 0
     }
   ],

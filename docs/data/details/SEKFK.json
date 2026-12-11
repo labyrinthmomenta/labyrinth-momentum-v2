@@ -7,25 +7,25 @@
     "industry": "FİNANSAL KİRALAMA VE FAKTORİNG ŞİRKETLERİ",
     "is_viop": false,
     "viop_source": "BIST_VIOP_UNDERLYINGS",
-    "viop_as_of": "2026-12-04",
+    "viop_as_of": "2026-12-11",
     "first_trade_date": "2004-07-23"
   },
   "snapshot": {
-    "as_of": "2026-12-04",
+    "as_of": "2026-12-11",
     "observations": 252,
-    "momentum_12_1": -0.6740654409946912,
-    "fip_12_1": -0.1038961038961039,
-    "momentum_252": -0.695093485145799,
-    "momentum_126": -0.7443682776352352,
-    "momentum_63": -0.40950229637003954,
-    "momentum_21": -0.06451615384168341,
+    "momentum_12_1": -0.6515513083034421,
+    "fip_12_1": -0.08658008658008658,
+    "momentum_252": -0.6992840159293199,
+    "momentum_126": -0.7567567505369253,
+    "momentum_63": -0.4139535188030188,
+    "momentum_21": -0.13698633045075448,
     "fip_252": -0.10714285714285714,
     "fip_126": -0.2698412698412698,
     "fip_63": -0.19047619047619047,
-    "fip_21": -0.14285714285714285,
-    "atr14_percent": 7.296753190479446,
-    "delta_momentum_21_63": 0.34498614252835613,
-    "delta_fip_21_63": 0.047619047619047616,
+    "fip_21": -0.3333333333333333,
+    "atr14_percent": 6.4603462925969035,
+    "delta_momentum_21_63": 0.2769671883522643,
+    "delta_fip_21_63": -0.14285714285714285,
     "completed_month": "2026-11",
     "completed_month_momentum": 0.17499995330969687,
     "completed_month_fip": -0.23809523809523808,
@@ -1849,6 +1849,36 @@
       "close": 2.609999895095825,
       "volume": 1507869.0,
       "return": -0.01509441465361916
+    },
+    {
+      "date": "2026-12-07",
+      "close": 2.5,
+      "volume": 2008243.0,
+      "return": -0.04214555537052489
+    },
+    {
+      "date": "2026-12-08",
+      "close": 2.549999952316284,
+      "volume": 3021643.0,
+      "return": 0.019999980926513672
+    },
+    {
+      "date": "2026-12-09",
+      "close": 2.5999999046325684,
+      "volume": 2212768.0,
+      "return": 0.01960782480441492
+    },
+    {
+      "date": "2026-12-10",
+      "close": 2.57,
+      "volume": 942747.0,
+      "return": -0.011538425281907072
+    },
+    {
+      "date": "2026-12-11",
+      "close": 2.5199999809265137,
+      "volume": 310730.0,
+      "return": -0.019455260339877878
     }
   ],
   "monthly_history": [
@@ -2011,14 +2041,14 @@
     {
       "month": "2026-12",
       "is_current": true,
-      "momentum": -0.07446812230644495,
-      "fip": -1.0,
-      "positive": 0,
-      "negative": 4,
+      "momentum": -0.10638298548705205,
+      "fip": -0.5555555555555556,
+      "positive": 2,
+      "negative": 7,
       "flat": 0,
-      "classified_returns": 4,
-      "sessions": 4,
-      "expected_sessions": 4,
+      "classified_returns": 9,
+      "sessions": 9,
+      "expected_sessions": 9,
       "session_gap": 0
     }
   ],

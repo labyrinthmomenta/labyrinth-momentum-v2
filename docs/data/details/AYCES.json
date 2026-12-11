@@ -7,25 +7,25 @@
     "industry": "KONAKLAMA",
     "is_viop": false,
     "viop_source": "BIST_VIOP_UNDERLYINGS",
-    "viop_as_of": "2026-12-04",
+    "viop_as_of": "2026-12-11",
     "first_trade_date": "1987-08-28"
   },
   "snapshot": {
-    "as_of": "2026-12-04",
+    "as_of": "2026-12-11",
     "observations": 252,
-    "momentum_12_1": -0.16104868913857606,
+    "momentum_12_1": -0.28444936358605266,
     "fip_12_1": -0.0735930735930736,
-    "momentum_252": -0.2815230961298374,
-    "momentum_126": -0.5799270072992695,
-    "momentum_63": -0.3452787258248011,
-    "momentum_21": -0.14360119047619047,
+    "momentum_252": -0.4001106806862189,
+    "momentum_126": -0.5430016863406408,
+    "momentum_63": -0.3616018845700828,
+    "momentum_21": -0.16163959783449344,
     "fip_252": -0.09523809523809523,
-    "fip_126": -0.31746031746031744,
-    "fip_63": -0.30158730158730157,
+    "fip_126": -0.30158730158730157,
+    "fip_63": -0.2698412698412698,
     "fip_21": -0.3333333333333333,
-    "atr14_percent": 5.201763806419802,
-    "delta_momentum_21_63": 0.20167753534861066,
-    "delta_fip_21_63": -0.031746031746031744,
+    "atr14_percent": 5.060240081008581,
+    "delta_momentum_21_63": 0.19996228673558936,
+    "delta_fip_21_63": -0.06349206349206349,
     "completed_month": "2026-11",
     "completed_month_momentum": 0.03808680248007068,
     "completed_month_fip": 0.047619047619047616,
@@ -1849,6 +1849,36 @@
       "close": 287.75,
       "volume": 32616.0,
       "return": -0.0034632034632035014
+    },
+    {
+      "date": "2026-12-07",
+      "close": 276.0,
+      "volume": 27799.0,
+      "return": -0.04083405734144219
+    },
+    {
+      "date": "2026-12-08",
+      "close": 277.5,
+      "volume": 34653.0,
+      "return": 0.005434782608695565
+    },
+    {
+      "date": "2026-12-09",
+      "close": 283.0,
+      "volume": 41815.0,
+      "return": 0.01981981981981984
+    },
+    {
+      "date": "2026-12-10",
+      "close": 275.0,
+      "volume": 25621.0,
+      "return": -0.028268551236749095
+    },
+    {
+      "date": "2026-12-11",
+      "close": 271.0,
+      "volume": 11653.0,
+      "return": -0.014545454545454528
     }
   ],
   "monthly_history": [
@@ -2011,14 +2041,14 @@
     {
       "month": "2026-12",
       "is_current": true,
-      "momentum": -0.017918088737201465,
-      "fip": -0.5,
-      "positive": 1,
-      "negative": 3,
+      "momentum": -0.07508532423208192,
+      "fip": -0.3333333333333333,
+      "positive": 3,
+      "negative": 6,
       "flat": 0,
-      "classified_returns": 4,
-      "sessions": 4,
-      "expected_sessions": 4,
+      "classified_returns": 9,
+      "sessions": 9,
+      "expected_sessions": 9,
       "session_gap": 0
     }
   ],
