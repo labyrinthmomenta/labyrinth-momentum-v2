@@ -7,25 +7,25 @@
     "industry": "ELEKTRİK GAZ VE BUHAR",
     "is_viop": false,
     "viop_source": "BIST_VIOP_UNDERLYINGS",
-    "viop_as_of": "2026-12-16",
+    "viop_as_of": "2026-12-17",
     "first_trade_date": "2026-07-30"
   },
   "snapshot": {
-    "as_of": "2026-12-16",
-    "observations": 98,
+    "as_of": "2026-12-17",
+    "observations": 99,
     "momentum_12_1": null,
     "fip_12_1": null,
     "momentum_252": null,
     "momentum_126": null,
-    "momentum_63": -0.2091577400992266,
-    "momentum_21": -0.17657445556209506,
+    "momentum_63": -0.2191780821917808,
+    "momentum_21": -0.11655296085441635,
     "fip_252": null,
     "fip_126": null,
     "fip_63": -0.23809523809523808,
-    "fip_21": -0.5238095238095238,
-    "atr14_percent": 5.312339621823968,
-    "delta_momentum_21_63": 0.03258328453713155,
-    "delta_fip_21_63": -0.28571428571428575,
+    "fip_21": -0.42857142857142855,
+    "atr14_percent": 5.128597853989867,
+    "delta_momentum_21_63": 0.10262512133736446,
+    "delta_fip_21_63": -0.19047619047619047,
     "completed_month": "2026-11",
     "completed_month_momentum": -0.05193159998949093,
     "completed_month_fip": -0.23809523809523808,
@@ -625,6 +625,12 @@
       "close": 27.98,
       "volume": 1083256.0,
       "return": -0.025087133930295713
+    },
+    {
+      "date": "2026-12-17",
+      "close": 28.5,
+      "volume": 1716501.0,
+      "return": 0.018584703359542543
     }
   ],
   "monthly_history": [
@@ -696,14 +702,14 @@
     {
       "month": "2026-12",
       "is_current": true,
-      "momentum": -0.06546426185704768,
-      "fip": -0.5,
-      "positive": 3,
+      "momentum": -0.04809619238476981,
+      "fip": -0.38461538461538464,
+      "positive": 4,
       "negative": 9,
       "flat": 0,
-      "classified_returns": 12,
-      "sessions": 12,
-      "expected_sessions": 12,
+      "classified_returns": 13,
+      "sessions": 13,
+      "expected_sessions": 13,
       "session_gap": 0
     }
   ],

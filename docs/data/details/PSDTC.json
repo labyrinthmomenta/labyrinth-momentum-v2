@@ -7,24 +7,24 @@
     "industry": "TOPTAN TİCARET",
     "is_viop": false,
     "viop_source": "BIST_VIOP_UNDERLYINGS",
-    "viop_as_of": "2026-12-16",
+    "viop_as_of": "2026-12-17",
     "first_trade_date": "2014-11-12"
   },
   "snapshot": {
-    "as_of": "2026-12-16",
+    "as_of": "2026-12-17",
     "observations": 252,
-    "momentum_12_1": -0.5173564851329177,
+    "momentum_12_1": -0.5302926966176591,
     "fip_12_1": -0.24242424242424243,
-    "momentum_252": -0.7810413929786957,
-    "momentum_126": -0.7241379345747024,
-    "momentum_63": -0.7125328620627513,
-    "momentum_21": -0.5463347164591977,
+    "momentum_252": -0.7779441777589792,
+    "momentum_126": -0.7504208133623566,
+    "momentum_63": -0.6823758529581622,
+    "momentum_21": -0.5272463922915249,
     "fip_252": -0.2261904761904762,
-    "fip_126": -0.16666666666666666,
+    "fip_126": -0.18253968253968253,
     "fip_63": -0.1111111111111111,
     "fip_21": -0.047619047619047616,
-    "atr14_percent": 15.138160938354067,
-    "delta_momentum_21_63": 0.16619814560355362,
+    "atr14_percent": 14.65558369027101,
+    "delta_momentum_21_63": 0.15512946066663724,
     "delta_fip_21_63": 0.06349206349206349,
     "completed_month": "2026-11",
     "completed_month_momentum": 0.2508928571428568,
@@ -1897,6 +1897,12 @@
       "close": 32.8,
       "volume": 1303517.0,
       "return": 0.014223866581376532
+    },
+    {
+      "date": "2026-12-17",
+      "close": 32.619998931884766,
+      "volume": 1143303.0,
+      "return": -0.0054878374425375576
     }
   ],
   "monthly_history": [
@@ -2059,14 +2065,14 @@
     {
       "month": "2026-12",
       "is_current": true,
-      "momentum": -0.5317630264097073,
-      "fip": 0.0,
+      "momentum": -0.5343326348053566,
+      "fip": -0.07692307692307693,
       "positive": 6,
-      "negative": 6,
+      "negative": 7,
       "flat": 0,
-      "classified_returns": 12,
-      "sessions": 12,
-      "expected_sessions": 12,
+      "classified_returns": 13,
+      "sessions": 13,
+      "expected_sessions": 13,
       "session_gap": 0
     }
   ],

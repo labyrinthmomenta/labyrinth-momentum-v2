@@ -7,24 +7,24 @@
     "industry": "PERAKENDE TİCARET",
     "is_viop": false,
     "viop_source": "BIST_VIOP_UNDERLYINGS",
-    "viop_as_of": "2026-12-16",
+    "viop_as_of": "2026-12-17",
     "first_trade_date": "2022-04-21"
   },
   "snapshot": {
-    "as_of": "2026-12-16",
+    "as_of": "2026-12-17",
     "observations": 252,
-    "momentum_12_1": -0.4498510260285856,
+    "momentum_12_1": -0.48241204079502487,
     "fip_12_1": -0.19480519480519481,
-    "momentum_252": -0.5968222320714907,
-    "momentum_126": -0.4720416164122254,
-    "momentum_63": -0.3344262191026127,
-    "momentum_21": -0.26714801444043323,
+    "momentum_252": -0.599999990415333,
+    "momentum_126": -0.4749340291381471,
+    "momentum_63": -0.32542373648459644,
+    "momentum_21": -0.22718447662678554,
     "fip_252": -0.21825396825396826,
     "fip_126": -0.16666666666666666,
     "fip_63": -0.14285714285714285,
     "fip_21": -0.47619047619047616,
-    "atr14_percent": 5.522831427529389,
-    "delta_momentum_21_63": 0.06727820466217949,
+    "atr14_percent": 5.572416493337144,
+    "delta_momentum_21_63": 0.0982392598578109,
     "delta_fip_21_63": -0.3333333333333333,
     "completed_month": "2026-11",
     "completed_month_momentum": 0.032634041816285375,
@@ -1897,6 +1897,12 @@
       "close": 4.06,
       "volume": 686889.0,
       "return": -0.01216548221171232
+    },
+    {
+      "date": "2026-12-17",
+      "close": 3.9800000190734863,
+      "volume": 1178154.0,
+      "return": -0.019704428799633855
     }
   ],
   "monthly_history": [
@@ -2059,14 +2065,14 @@
     {
       "month": "2026-12",
       "is_current": true,
-      "momentum": -0.08352144469525946,
-      "fip": -0.25,
+      "momentum": -0.10158013113465303,
+      "fip": -0.3076923076923077,
       "positive": 4,
-      "negative": 7,
+      "negative": 8,
       "flat": 1,
-      "classified_returns": 12,
-      "sessions": 12,
-      "expected_sessions": 12,
+      "classified_returns": 13,
+      "sessions": 13,
+      "expected_sessions": 13,
       "session_gap": 0
     }
   ],

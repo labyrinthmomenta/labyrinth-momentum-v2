@@ -7,25 +7,25 @@
     "industry": "KİMYA İLAÇ PETROL LASTİK VE PLASTİK ÜRÜNLER",
     "is_viop": false,
     "viop_source": "BIST_VIOP_UNDERLYINGS",
-    "viop_as_of": "2026-12-16",
+    "viop_as_of": "2026-12-17",
     "first_trade_date": "2026-09-17"
   },
   "snapshot": {
-    "as_of": "2026-12-16",
-    "observations": 63,
+    "as_of": "2026-12-17",
+    "observations": 64,
     "momentum_12_1": null,
     "fip_12_1": null,
     "momentum_252": null,
     "momentum_126": null,
-    "momentum_63": -0.43442622950819654,
-    "momentum_21": 0.3159203980099503,
+    "momentum_63": -0.4406999388362871,
+    "momentum_21": 0.450420233796071,
     "fip_252": null,
     "fip_126": null,
     "fip_63": -0.047619047619047616,
-    "fip_21": -0.23809523809523808,
-    "atr14_percent": 8.166114677133788,
-    "delta_momentum_21_63": 0.7503466275181468,
-    "delta_fip_21_63": -0.19047619047619047,
+    "fip_21": -0.3333333333333333,
+    "atr14_percent": 7.9032904060362394,
+    "delta_momentum_21_63": 0.8911201726323581,
+    "delta_fip_21_63": -0.2857142857142857,
     "completed_month": "2026-11",
     "completed_month_momentum": 0.5301062091402073,
     "completed_month_fip": -0.5238095238095238,
@@ -415,6 +415,12 @@
       "close": 15.87,
       "volume": 51248089.0,
       "return": -0.09982979265723757
+    },
+    {
+      "date": "2026-12-17",
+      "close": 17.260000228881836,
+      "volume": 30054387.0,
+      "return": 0.0875866558841738
     }
   ],
   "monthly_history": [
@@ -460,14 +466,14 @@
     {
       "month": "2026-12",
       "is_current": true,
-      "momentum": 0.22453703703703676,
-      "fip": -0.16666666666666666,
-      "positive": 7,
+      "momentum": 0.33179014111742555,
+      "fip": -0.23076923076923078,
+      "positive": 8,
       "negative": 5,
       "flat": 0,
-      "classified_returns": 12,
-      "sessions": 12,
-      "expected_sessions": 12,
+      "classified_returns": 13,
+      "sessions": 13,
+      "expected_sessions": 13,
       "session_gap": 0
     }
   ],

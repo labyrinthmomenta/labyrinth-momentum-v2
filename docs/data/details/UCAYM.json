@@ -7,24 +7,24 @@
     "industry": "İNŞAAT VE BAYINDIRLIK İŞLERİ",
     "is_viop": false,
     "viop_source": "BIST_VIOP_UNDERLYINGS",
-    "viop_as_of": "2026-12-16",
+    "viop_as_of": "2026-12-17",
     "first_trade_date": "2026-01-22"
   },
   "snapshot": {
-    "as_of": "2026-12-16",
-    "observations": 225,
+    "as_of": "2026-12-17",
+    "observations": 226,
     "momentum_12_1": null,
     "fip_12_1": null,
     "momentum_252": null,
-    "momentum_126": -0.7044307334520392,
-    "momentum_63": -0.4363636593593795,
-    "momentum_21": -0.16149562450278465,
+    "momentum_126": -0.716223690390205,
+    "momentum_63": -0.44714134337417577,
+    "momentum_21": -0.12393160964984773,
     "fip_252": null,
-    "fip_126": -0.20634920634920634,
+    "fip_126": -0.2222222222222222,
     "fip_63": -0.1746031746031746,
     "fip_21": -0.047619047619047616,
-    "atr14_percent": 5.748710303473013,
-    "delta_momentum_21_63": 0.27486803485659483,
+    "atr14_percent": 5.719082077717614,
+    "delta_momentum_21_63": 0.32320973372432804,
     "delta_fip_21_63": 0.12698412698412698,
     "completed_month": "2026-11",
     "completed_month_momentum": -0.010721269632352093,
@@ -1387,6 +1387,12 @@
       "close": 10.54,
       "volume": 2280959.0,
       "return": 0.005725234769510923
+    },
+    {
+      "date": "2026-12-17",
+      "close": 10.25,
+      "volume": 2650586.0,
+      "return": -0.02751423149905119
     }
   ],
   "monthly_history": [
@@ -1536,14 +1542,14 @@
     {
       "month": "2026-12",
       "is_current": true,
-      "momentum": 0.03842364532019693,
-      "fip": -0.16666666666666666,
+      "momentum": 0.009852216748768461,
+      "fip": -0.07692307692307693,
       "positive": 7,
-      "negative": 5,
+      "negative": 6,
       "flat": 0,
-      "classified_returns": 12,
-      "sessions": 12,
-      "expected_sessions": 12,
+      "classified_returns": 13,
+      "sessions": 13,
+      "expected_sessions": 13,
       "session_gap": 0
     }
   ],

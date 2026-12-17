@@ -7,24 +7,24 @@
     "industry": "BİLİŞİM",
     "is_viop": false,
     "viop_source": "BIST_VIOP_UNDERLYINGS",
-    "viop_as_of": "2026-12-16",
+    "viop_as_of": "2026-12-17",
     "first_trade_date": "2022-08-03"
   },
   "snapshot": {
-    "as_of": "2026-12-16",
+    "as_of": "2026-12-17",
     "observations": 252,
-    "momentum_12_1": -0.42445386750824476,
+    "momentum_12_1": -0.44137301298526643,
     "fip_12_1": -0.09523809523809523,
-    "momentum_252": -0.5024271706449771,
-    "momentum_126": -0.5942602488141592,
-    "momentum_63": -0.5072115203861647,
-    "momentum_21": -0.1354770690564049,
+    "momentum_252": -0.5133656941428393,
+    "momentum_126": -0.6008968435137786,
+    "momentum_63": -0.4891581586106327,
+    "momentum_21": -0.1288743344504305,
     "fip_252": -0.11507936507936507,
     "fip_126": -0.23015873015873015,
     "fip_63": -0.23809523809523808,
     "fip_21": -0.3333333333333333,
-    "atr14_percent": 6.172524450056915,
-    "delta_momentum_21_63": 0.3717344513297598,
+    "atr14_percent": 6.242117833180768,
+    "delta_momentum_21_63": 0.3602838241602022,
     "delta_fip_21_63": -0.09523809523809523,
     "completed_month": "2026-11",
     "completed_month_momentum": -0.039952321972268945,
@@ -1897,6 +1897,12 @@
       "close": 16.4,
       "volume": 235514.0,
       "return": -0.0060606060606061
+    },
+    {
+      "date": "2026-12-17",
+      "close": 16.020000457763672,
+      "volume": 158361.0,
+      "return": -0.02317070379489794
     }
   ],
   "monthly_history": [
@@ -2059,14 +2065,14 @@
     {
       "month": "2026-12",
       "is_current": true,
-      "momentum": 0.01863354037267051,
-      "fip": 0.16666666666666666,
+      "momentum": -0.004968915666852869,
+      "fip": -0.23076923076923078,
       "positive": 5,
-      "negative": 7,
+      "negative": 8,
       "flat": 0,
-      "classified_returns": 12,
-      "sessions": 12,
-      "expected_sessions": 12,
+      "classified_returns": 13,
+      "sessions": 13,
+      "expected_sessions": 13,
       "session_gap": 0
     }
   ],
