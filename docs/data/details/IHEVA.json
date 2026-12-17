@@ -7,25 +7,25 @@
     "industry": "METAL EŞYA MAKİNE ELEKTRİKLİ CİHAZLAR VE ULAŞIM ARAÇLARI",
     "is_viop": false,
     "viop_source": "BIST_VIOP_UNDERLYINGS",
-    "viop_as_of": "2026-12-12",
+    "viop_as_of": "2026-12-16",
     "first_trade_date": "1996-10-07"
   },
   "snapshot": {
-    "as_of": "2026-12-11",
+    "as_of": "2026-12-16",
     "observations": 252,
-    "momentum_12_1": -0.3928571390558272,
-    "fip_12_1": -0.15584415584415584,
-    "momentum_252": -0.24107141051517555,
-    "momentum_126": -0.18660281459418382,
-    "momentum_63": -0.18660281459418393,
-    "momentum_21": 0.25000002191347215,
-    "fip_252": -0.12698412698412698,
-    "fip_126": -0.12698412698412698,
-    "fip_63": -0.20634920634920634,
-    "fip_21": -0.19047619047619047,
-    "atr14_percent": 7.763538740769965,
-    "delta_momentum_21_63": 0.4366028365076561,
-    "delta_fip_21_63": 0.015873015873015872,
+    "momentum_12_1": -0.3640350797389892,
+    "fip_12_1": -0.15151515151515152,
+    "momentum_252": -0.22368420078483497,
+    "momentum_126": -0.15714281886613168,
+    "momentum_63": -0.03278690792802452,
+    "momentum_21": 0.220689655172414,
+    "fip_252": -0.1349206349206349,
+    "fip_126": -0.14285714285714285,
+    "fip_63": -0.1746031746031746,
+    "fip_21": -0.047619047619047616,
+    "atr14_percent": 9.04593916890644,
+    "delta_momentum_21_63": 0.25347656310043853,
+    "delta_fip_21_63": 0.12698412698412698,
     "completed_month": "2026-11",
     "completed_month_momentum": 0.2753623232473925,
     "completed_month_fip": -0.14285714285714285,
@@ -1879,6 +1879,24 @@
       "close": 1.7000000476837158,
       "volume": 622739.0,
       "return": 0.03030305920225196
+    },
+    {
+      "date": "2026-12-14",
+      "close": 1.9900000095367432,
+      "volume": 3603610.0,
+      "return": 0.17058820806985153
+    },
+    {
+      "date": "2026-12-15",
+      "close": 1.7999999523162842,
+      "volume": 4378305.0,
+      "return": -0.0954774152311133
+    },
+    {
+      "date": "2026-12-16",
+      "close": 1.77,
+      "volume": 3460536.0,
+      "return": -0.016666640617228667
     }
   ],
   "monthly_history": [
@@ -2041,14 +2059,14 @@
     {
       "month": "2026-12",
       "is_current": true,
-      "momentum": -0.03409088199788879,
-      "fip": 0.1111111111111111,
-      "positive": 5,
-      "negative": 4,
+      "momentum": 0.005681818181817899,
+      "fip": 0.0,
+      "positive": 6,
+      "negative": 6,
       "flat": 0,
-      "classified_returns": 9,
-      "sessions": 9,
-      "expected_sessions": 9,
+      "classified_returns": 12,
+      "sessions": 12,
+      "expected_sessions": 12,
       "session_gap": 0
     }
   ],

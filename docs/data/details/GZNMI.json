@@ -7,25 +7,25 @@
     "industry": "SEYAHAT ACENTESİ, TUR OPERATÖRÜ VE DİĞER REZERVASYON HİZMETLERİ İLE İLGİLİ FAALİYETLER",
     "is_viop": false,
     "viop_source": "BIST_VIOP_UNDERLYINGS",
-    "viop_as_of": "2026-12-12",
+    "viop_as_of": "2026-12-16",
     "first_trade_date": "2022-03-08"
   },
   "snapshot": {
-    "as_of": "2026-12-11",
+    "as_of": "2026-12-16",
     "observations": 252,
-    "momentum_12_1": -0.8000000037994989,
-    "fip_12_1": -0.24242424242424243,
-    "momentum_252": -0.8048804795332752,
-    "momentum_126": -0.7185344743955431,
-    "momentum_63": -0.5987300230428969,
-    "momentum_21": -0.024402379132466234,
+    "momentum_12_1": -0.7646383426046678,
+    "fip_12_1": -0.22510822510822512,
+    "momentum_252": -0.7932261731858569,
+    "momentum_126": -0.7321933085501859,
+    "momentum_63": -0.5495247572233315,
+    "momentum_21": -0.12146341463414623,
     "fip_252": -0.23412698412698413,
-    "fip_126": -0.2698412698412698,
+    "fip_126": -0.2857142857142857,
     "fip_63": -0.2698412698412698,
-    "fip_21": -0.14285714285714285,
-    "atr14_percent": 10.076517026233317,
-    "delta_momentum_21_63": 0.5743276439104307,
-    "delta_fip_21_63": 0.12698412698412698,
+    "fip_21": -0.3333333333333333,
+    "atr14_percent": 9.961596170616664,
+    "delta_momentum_21_63": 0.42806134258918527,
+    "delta_fip_21_63": -0.06349206349206349,
     "completed_month": "2026-11",
     "completed_month_momentum": 0.42993199134271287,
     "completed_month_fip": -0.047619047619047616,
@@ -1879,6 +1879,24 @@
       "close": 19.59000015258789,
       "volume": 655313.0,
       "return": -0.013595158479965175
+    },
+    {
+      "date": "2026-12-14",
+      "close": 19.549999237060547,
+      "volume": 1994395.0,
+      "return": -0.0020419048093810455
+    },
+    {
+      "date": "2026-12-15",
+      "close": 18.56999969482422,
+      "volume": 1178941.0,
+      "return": -0.05012785577907142
+    },
+    {
+      "date": "2026-12-16",
+      "close": 18.01,
+      "volume": 1654418.0,
+      "return": -0.03015614992068627
     }
   ],
   "monthly_history": [
@@ -2041,14 +2059,14 @@
     {
       "month": "2026-12",
       "is_current": true,
-      "momentum": -0.06803043993397306,
-      "fip": -0.3333333333333333,
+      "momentum": -0.1431969552806852,
+      "fip": -0.5,
       "positive": 3,
-      "negative": 6,
+      "negative": 9,
       "flat": 0,
-      "classified_returns": 9,
-      "sessions": 9,
-      "expected_sessions": 9,
+      "classified_returns": 12,
+      "sessions": 12,
+      "expected_sessions": 12,
       "session_gap": 0
     }
   ],

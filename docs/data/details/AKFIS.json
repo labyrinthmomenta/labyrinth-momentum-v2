@@ -7,25 +7,25 @@
     "industry": "İNŞAAT VE BAYINDIRLIK İŞLERİ",
     "is_viop": false,
     "viop_source": "BIST_VIOP_UNDERLYINGS",
-    "viop_as_of": "2026-12-12",
+    "viop_as_of": "2026-12-16",
     "first_trade_date": "2025-01-23"
   },
   "snapshot": {
-    "as_of": "2026-12-11",
+    "as_of": "2026-12-16",
     "observations": 252,
-    "momentum_12_1": 3.0865477004963546,
-    "fip_12_1": -0.15151515151515152,
-    "momentum_252": 3.1288808850816023,
-    "momentum_126": 0.3219880836659694,
-    "momentum_63": -0.04503913799792081,
-    "momentum_21": 0.010359155866480174,
+    "momentum_12_1": 2.8961042511208697,
+    "fip_12_1": -0.14285714285714285,
+    "momentum_252": 2.8877554562970387,
+    "momentum_126": 0.20691146697192986,
+    "momentum_63": 0.0014337054486266432,
+    "momentum_21": -0.002142857142857446,
     "fip_252": -0.15079365079365079,
     "fip_126": -0.12698412698412698,
-    "fip_63": 0.07936507936507936,
-    "fip_21": -0.14285714285714285,
-    "atr14_percent": 6.3144988654330145,
-    "delta_momentum_21_63": 0.05539829386440098,
-    "delta_fip_21_63": -0.2222222222222222,
+    "fip_63": -0.1111111111111111,
+    "fip_21": 0.23809523809523808,
+    "atr14_percent": 6.898771832411417,
+    "delta_momentum_21_63": -0.0035765625914840893,
+    "delta_fip_21_63": 0.3492063492063492,
     "completed_month": "2026-11",
     "completed_month_momentum": 0.11578220155876817,
     "completed_month_fip": -0.14285714285714285,
@@ -1879,6 +1879,24 @@
       "close": 14.630000114440918,
       "volume": 818369.0,
       "return": -0.011486478753992113
+    },
+    {
+      "date": "2026-12-14",
+      "close": 14.640000343322754,
+      "volume": 6259861.0,
+      "return": 0.0006835426386611054
+    },
+    {
+      "date": "2026-12-15",
+      "close": 13.930000305175781,
+      "volume": 8673803.0,
+      "return": -0.048497269227920525
+    },
+    {
+      "date": "2026-12-16",
+      "close": 13.97,
+      "volume": 11331040.0,
+      "return": 0.0028714783882206607
     }
   ],
   "monthly_history": [
@@ -2041,14 +2059,14 @@
     {
       "month": "2026-12",
       "is_current": true,
-      "momentum": -0.09635576810124058,
-      "fip": -0.1111111111111111,
-      "positive": 4,
-      "negative": 5,
+      "momentum": -0.13712168004941327,
+      "fip": 0.0,
+      "positive": 6,
+      "negative": 6,
       "flat": 0,
-      "classified_returns": 9,
-      "sessions": 9,
-      "expected_sessions": 9,
+      "classified_returns": 12,
+      "sessions": 12,
+      "expected_sessions": 12,
       "session_gap": 0
     }
   ],

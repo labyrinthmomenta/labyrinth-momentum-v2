@@ -7,25 +7,25 @@
     "industry": "TOPTAN TİCARET",
     "is_viop": false,
     "viop_source": "BIST_VIOP_UNDERLYINGS",
-    "viop_as_of": "2026-12-12",
+    "viop_as_of": "2026-12-16",
     "first_trade_date": "2000-10-05"
   },
   "snapshot": {
-    "as_of": "2026-12-11",
+    "as_of": "2026-12-16",
     "observations": 252,
-    "momentum_12_1": 0.006673083891884479,
-    "fip_12_1": 0.012987012987012988,
-    "momentum_252": -0.09723541719206785,
-    "momentum_126": -0.1445347309759647,
-    "momentum_63": -0.08502416251273204,
-    "momentum_21": -0.10321970731772578,
-    "fip_252": -0.011904761904761904,
+    "momentum_12_1": 0.022900808038818443,
+    "fip_12_1": 0.004329004329004329,
+    "momentum_252": -0.10543889222351499,
+    "momentum_126": -0.170353996304641,
+    "momentum_63": -0.07178221327594003,
+    "momentum_21": -0.1254664179104482,
+    "fip_252": -0.003968253968253968,
     "fip_126": -0.031746031746031744,
-    "fip_63": 0.0,
+    "fip_63": 0.031746031746031744,
     "fip_21": 0.0,
-    "atr14_percent": 4.465448099863091,
-    "delta_momentum_21_63": -0.018195544804993746,
-    "delta_fip_21_63": 0.0,
+    "atr14_percent": 4.076843302742173,
+    "delta_momentum_21_63": -0.05368420463450818,
+    "delta_fip_21_63": -0.031746031746031744,
     "completed_month": "2026-11",
     "completed_month_momentum": -0.07128904174169215,
     "completed_month_fip": -0.09523809523809523,
@@ -1879,6 +1879,24 @@
       "close": 18.940000534057617,
       "volume": 5790.0,
       "return": 0.003177994388644967
+    },
+    {
+      "date": "2026-12-14",
+      "close": 19.020000457763672,
+      "volume": 116883.0,
+      "return": 0.004223860689032133
+    },
+    {
+      "date": "2026-12-15",
+      "close": 19.260000228881836,
+      "volume": 76135.0,
+      "return": 0.012618284192532636
+    },
+    {
+      "date": "2026-12-16",
+      "close": 18.75,
+      "volume": 179316.0,
+      "return": -0.02647976234792826
     }
   ],
   "monthly_history": [
@@ -2041,14 +2059,14 @@
     {
       "month": "2026-12",
       "is_current": true,
-      "momentum": -0.0042060707645842355,
+      "momentum": -0.0141955835962152,
       "fip": 0.3333333333333333,
-      "positive": 6,
-      "negative": 3,
+      "positive": 8,
+      "negative": 4,
       "flat": 0,
-      "classified_returns": 9,
-      "sessions": 9,
-      "expected_sessions": 9,
+      "classified_returns": 12,
+      "sessions": 12,
+      "expected_sessions": 12,
       "session_gap": 0
     }
   ],

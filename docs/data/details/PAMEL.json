@@ -7,25 +7,25 @@
     "industry": "ELEKTRİK GAZ VE BUHAR",
     "is_viop": false,
     "viop_source": "BIST_VIOP_UNDERLYINGS",
-    "viop_as_of": "2026-12-12",
+    "viop_as_of": "2026-12-16",
     "first_trade_date": "2014-06-13"
   },
   "snapshot": {
-    "as_of": "2026-12-11",
+    "as_of": "2026-12-16",
     "observations": 252,
-    "momentum_12_1": -0.5295611732528933,
+    "momentum_12_1": -0.5278840579710145,
     "fip_12_1": -0.22943722943722944,
-    "momentum_252": -0.5260969787685228,
-    "momentum_126": -0.5227906870287524,
-    "momentum_63": -0.39469027922907607,
-    "momentum_21": 0.007363751219949144,
+    "momentum_252": -0.5297391304347826,
+    "momentum_126": -0.5171428571428576,
+    "momentum_63": -0.3240000000000006,
+    "momentum_21": -0.003929273084479323,
     "fip_252": -0.23015873015873015,
     "fip_126": -0.42063492063492064,
-    "fip_63": -0.42857142857142855,
-    "fip_21": 0.23809523809523808,
-    "atr14_percent": 6.44451084172258,
-    "delta_momentum_21_63": 0.4020540304490252,
-    "delta_fip_21_63": 0.6666666666666666,
+    "fip_63": -0.3968253968253968,
+    "fip_21": -0.23809523809523808,
+    "atr14_percent": 7.341808439475267,
+    "delta_momentum_21_63": 0.3200707269155213,
+    "delta_fip_21_63": 0.15873015873015872,
     "completed_month": "2026-11",
     "completed_month_momentum": 0.07728896128195606,
     "completed_month_fip": 0.23809523809523808,
@@ -1879,6 +1879,24 @@
       "close": 41.040000915527344,
       "volume": 212122.0,
       "return": 0.09967848112345501
+    },
+    {
+      "date": "2026-12-14",
+      "close": 40.439998626708984,
+      "volume": 476688.0,
+      "return": -0.014619938485219475
+    },
+    {
+      "date": "2026-12-15",
+      "close": 41.720001220703125,
+      "volume": 162812.0,
+      "return": 0.03165189509053912
+    },
+    {
+      "date": "2026-12-16",
+      "close": 40.56,
+      "volume": 537323.0,
+      "return": -0.027804438800626996
     }
   ],
   "monthly_history": [
@@ -2041,14 +2059,14 @@
     {
       "month": "2026-12",
       "is_current": true,
-      "momentum": 0.1324503563887236,
-      "fip": -0.1111111111111111,
-      "positive": 5,
-      "negative": 4,
+      "momentum": 0.11920529801324475,
+      "fip": 0.0,
+      "positive": 6,
+      "negative": 6,
       "flat": 0,
-      "classified_returns": 9,
-      "sessions": 9,
-      "expected_sessions": 9,
+      "classified_returns": 12,
+      "sessions": 12,
+      "expected_sessions": 12,
       "session_gap": 0
     }
   ],

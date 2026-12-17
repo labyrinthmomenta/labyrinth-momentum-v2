@@ -7,25 +7,25 @@
     "industry": "İNSAN SAĞLIĞI VE SOSYAL HİZMETLER",
     "is_viop": false,
     "viop_source": "BIST_VIOP_UNDERLYINGS",
-    "viop_as_of": "2026-12-12",
+    "viop_as_of": "2026-12-16",
     "first_trade_date": "2021-09-01"
   },
   "snapshot": {
-    "as_of": "2026-12-11",
+    "as_of": "2026-12-16",
     "observations": 252,
-    "momentum_12_1": -0.3526171265714938,
-    "fip_12_1": -0.004329004329004329,
-    "momentum_252": -0.541322339018861,
-    "momentum_126": -0.8236228775567993,
-    "momentum_63": -0.6709486204186762,
-    "momentum_21": -0.2914893491821835,
+    "momentum_12_1": -0.3083219573300352,
+    "fip_12_1": 0.004329004329004329,
+    "momentum_252": -0.5429740743699443,
+    "momentum_126": -0.8229386899317498,
+    "momentum_63": -0.5743329035941888,
+    "momentum_21": -0.3392504930966471,
     "fip_252": -0.023809523809523808,
     "fip_126": -0.2777777777777778,
-    "fip_63": -0.4126984126984127,
-    "fip_21": -0.23809523809523808,
-    "atr14_percent": 9.537510698589134,
-    "delta_momentum_21_63": 0.3794592712364927,
-    "delta_fip_21_63": 0.1746031746031746,
+    "fip_63": -0.38095238095238093,
+    "fip_21": -0.3333333333333333,
+    "atr14_percent": 9.441552013460505,
+    "delta_momentum_21_63": 0.23508241049754164,
+    "delta_fip_21_63": 0.047619047619047616,
     "completed_month": "2026-11",
     "completed_month_momentum": 0.07486630741959233,
     "completed_month_fip": 0.09523809523809523,
@@ -1879,6 +1879,24 @@
       "close": 3.3299999237060547,
       "volume": 1223235.0,
       "return": -0.02631581178185538
+    },
+    {
+      "date": "2026-12-14",
+      "close": 3.680000066757202,
+      "volume": 7239054.0,
+      "return": 0.10510515047148172
+    },
+    {
+      "date": "2026-12-15",
+      "close": 3.559999942779541,
+      "volume": 2969383.0,
+      "return": -0.0326087287502157
+    },
+    {
+      "date": "2026-12-16",
+      "close": 3.35,
+      "volume": 1464745.0,
+      "return": -0.0589887489199169
     }
   ],
   "monthly_history": [
@@ -2041,14 +2059,14 @@
     {
       "month": "2026-12",
       "is_current": true,
-      "momentum": -0.1716418100233692,
+      "momentum": -0.1666666666666664,
       "fip": -0.3333333333333333,
-      "positive": 3,
-      "negative": 6,
+      "positive": 4,
+      "negative": 8,
       "flat": 0,
-      "classified_returns": 9,
-      "sessions": 9,
-      "expected_sessions": 9,
+      "classified_returns": 12,
+      "sessions": 12,
+      "expected_sessions": 12,
       "session_gap": 0
     }
   ],

@@ -7,25 +7,25 @@
     "industry": "YİYECEK VE İÇECEK HİZMETLERİ",
     "is_viop": false,
     "viop_source": "BIST_VIOP_UNDERLYINGS",
-    "viop_as_of": "2026-12-12",
+    "viop_as_of": "2026-12-16",
     "first_trade_date": "2012-07-16"
   },
   "snapshot": {
-    "as_of": "2026-12-11",
+    "as_of": "2026-12-16",
     "observations": 252,
-    "momentum_12_1": 0.5182480701727956,
-    "fip_12_1": -0.047619047619047616,
-    "momentum_252": 0.557177588190221,
-    "momentum_126": 0.09589039865545024,
-    "momentum_63": -0.01234566720224961,
-    "momentum_21": 0.025641078544558882,
-    "fip_252": -0.027777777777777776,
+    "momentum_12_1": 0.5075757430531711,
+    "fip_12_1": -0.03896103896103896,
+    "momentum_252": 0.6868686706189586,
+    "momentum_126": 0.18650086398148424,
+    "momentum_63": 0.16173913043478239,
+    "momentum_21": 0.11892797319933002,
+    "fip_252": -0.03571428571428571,
     "fip_126": -0.03968253968253968,
     "fip_63": -0.031746031746031744,
-    "fip_21": 0.19047619047619047,
-    "atr14_percent": 6.397083338010103,
-    "delta_momentum_21_63": 0.03798674574680849,
-    "delta_fip_21_63": 0.2222222222222222,
+    "fip_21": 0.0,
+    "atr14_percent": 6.592724427119514,
+    "delta_momentum_21_63": -0.04281115723545237,
+    "delta_fip_21_63": 0.031746031746031744,
     "completed_month": "2026-11",
     "completed_month_momentum": -0.06249998403446977,
     "completed_month_fip": -0.09523809523809523,
@@ -1879,6 +1879,24 @@
       "close": 6.400000095367432,
       "volume": 3712356.0,
       "return": -0.021406713246570064
+    },
+    {
+      "date": "2026-12-14",
+      "close": 6.559999942779541,
+      "volume": 7269760.0,
+      "return": 0.024999975785613415
+    },
+    {
+      "date": "2026-12-15",
+      "close": 6.079999923706055,
+      "volume": 3147208.0,
+      "return": -0.07317073525310203
+    },
+    {
+      "date": "2026-12-16",
+      "close": 6.68,
+      "volume": 5121070.0,
+      "return": 0.09868422431298574
     }
   ],
   "monthly_history": [
@@ -2041,14 +2059,14 @@
     {
       "month": "2026-12",
       "is_current": true,
-      "momentum": 0.21904763721284404,
-      "fip": -0.1111111111111111,
-      "positive": 5,
-      "negative": 4,
+      "momentum": 0.27238095238095217,
+      "fip": -0.16666666666666666,
+      "positive": 7,
+      "negative": 5,
       "flat": 0,
-      "classified_returns": 9,
-      "sessions": 9,
-      "expected_sessions": 9,
+      "classified_returns": 12,
+      "sessions": 12,
+      "expected_sessions": 12,
       "session_gap": 0
     }
   ],

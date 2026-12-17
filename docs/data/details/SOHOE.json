@@ -7,25 +7,25 @@
     "industry": "TEKSTİL, GİYİM EŞYASI VE DERİ",
     "is_viop": false,
     "viop_source": "BIST_VIOP_UNDERLYINGS",
-    "viop_as_of": "2026-12-12",
+    "viop_as_of": "2026-12-16",
     "first_trade_date": "2026-07-06"
   },
   "snapshot": {
-    "as_of": "2026-12-11",
-    "observations": 112,
+    "as_of": "2026-12-16",
+    "observations": 115,
     "momentum_12_1": null,
     "fip_12_1": null,
     "momentum_252": null,
     "momentum_126": null,
-    "momentum_63": -0.6968403124891835,
-    "momentum_21": -0.5291777227749697,
+    "momentum_63": -0.5701030843302752,
+    "momentum_21": -0.4598445595854922,
     "fip_252": null,
     "fip_126": null,
-    "fip_63": -0.2698412698412698,
-    "fip_21": -0.5238095238095238,
-    "atr14_percent": 10.350404389011539,
-    "delta_momentum_21_63": 0.16766258971421388,
-    "delta_fip_21_63": -0.253968253968254,
+    "fip_63": -0.1746031746031746,
+    "fip_21": -0.42857142857142855,
+    "atr14_percent": 9.186420144208887,
+    "delta_momentum_21_63": 0.11025852474478304,
+    "delta_fip_21_63": -0.25396825396825395,
     "completed_month": "2026-11",
     "completed_month_momentum": -0.31982632361993246,
     "completed_month_fip": -0.14285714285714285,
@@ -709,6 +709,24 @@
       "close": 3.549999952316284,
       "volume": 4383493.0,
       "return": -0.03532609991405322
+    },
+    {
+      "date": "2026-12-14",
+      "close": 3.759999990463257,
+      "volume": 9324472.0,
+      "return": 0.05915494111766195
+    },
+    {
+      "date": "2026-12-15",
+      "close": 4.130000114440918,
+      "volume": 38560963.0,
+      "return": 0.09840428854152061
+    },
+    {
+      "date": "2026-12-16",
+      "close": 4.17,
+      "volume": 55028284.0,
+      "return": 0.009685202046173957
     }
   ],
   "monthly_history": [
@@ -780,14 +798,14 @@
     {
       "month": "2026-12",
       "is_current": true,
-      "momentum": -0.24468086120930133,
-      "fip": -0.5555555555555556,
-      "positive": 2,
+      "momentum": -0.11276595744680862,
+      "fip": -0.16666666666666666,
+      "positive": 5,
       "negative": 7,
       "flat": 0,
-      "classified_returns": 9,
-      "sessions": 9,
-      "expected_sessions": 9,
+      "classified_returns": 12,
+      "sessions": 12,
+      "expected_sessions": 12,
       "session_gap": 0
     }
   ],

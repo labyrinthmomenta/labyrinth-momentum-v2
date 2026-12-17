@@ -7,25 +7,25 @@
     "industry": "ANA METAL SANAYİ",
     "is_viop": false,
     "viop_source": "BIST_VIOP_UNDERLYINGS",
-    "viop_as_of": "2026-12-12",
+    "viop_as_of": "2026-12-16",
     "first_trade_date": "2024-08-21"
   },
   "snapshot": {
-    "as_of": "2026-12-11",
+    "as_of": "2026-12-16",
     "observations": 252,
-    "momentum_12_1": 1.2491039734037606,
-    "fip_12_1": -0.0735930735930736,
-    "momentum_252": 0.9551971320039034,
-    "momentum_126": -0.23492290459704734,
-    "momentum_63": -0.21510792464661088,
-    "momentum_21": -0.1306773029950512,
-    "fip_252": -0.031746031746031744,
+    "momentum_12_1": 1.3259259259259215,
+    "fip_12_1": -0.07792207792207792,
+    "momentum_252": 0.866666666666662,
+    "momentum_126": -0.2825622775800716,
+    "momentum_63": -0.1384615384615384,
+    "momentum_21": -0.197452229299363,
+    "fip_252": -0.03571428571428571,
     "fip_126": -0.09523809523809523,
-    "fip_63": -0.23809523809523808,
+    "fip_63": -0.20634920634920634,
     "fip_21": -0.42857142857142855,
-    "atr14_percent": 5.723952540479614,
-    "delta_momentum_21_63": 0.08443062165155968,
-    "delta_fip_21_63": -0.19047619047619047,
+    "atr14_percent": 6.303795966901875,
+    "delta_momentum_21_63": -0.0589906908378246,
+    "delta_fip_21_63": -0.2222222222222222,
     "completed_month": "2026-11",
     "completed_month_momentum": 0.12511848341232246,
     "completed_month_fip": 0.14285714285714285,
@@ -1879,6 +1879,24 @@
       "close": 109.0999984741211,
       "volume": 452250.0,
       "return": -0.025892870766775933
+    },
+    {
+      "date": "2026-12-14",
+      "close": 112.0,
+      "volume": 1357688.0,
+      "return": 0.02658113259796968
+    },
+    {
+      "date": "2026-12-15",
+      "close": 107.69999694824219,
+      "volume": 1711901.0,
+      "return": -0.03839288439069477
+    },
+    {
+      "date": "2026-12-16",
+      "close": 100.8,
+      "volume": 2595619.0,
+      "return": -0.06406682584734102
     }
   ],
   "monthly_history": [
@@ -2041,14 +2059,14 @@
     {
       "month": "2026-12",
       "is_current": true,
-      "momentum": -0.08087617123739599,
+      "momentum": -0.1508003369839933,
       "fip": -0.3333333333333333,
-      "positive": 3,
-      "negative": 6,
+      "positive": 4,
+      "negative": 8,
       "flat": 0,
-      "classified_returns": 9,
-      "sessions": 9,
-      "expected_sessions": 9,
+      "classified_returns": 12,
+      "sessions": 12,
+      "expected_sessions": 12,
       "session_gap": 0
     }
   ],

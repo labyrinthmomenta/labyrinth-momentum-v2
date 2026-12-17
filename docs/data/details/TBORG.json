@@ -7,24 +7,24 @@
     "industry": "GIDA, İÇECEK VE TÜTÜN",
     "is_viop": false,
     "viop_source": "BIST_VIOP_UNDERLYINGS",
-    "viop_as_of": "2026-12-12",
+    "viop_as_of": "2026-12-16",
     "first_trade_date": "1989-09-08"
   },
   "snapshot": {
-    "as_of": "2026-12-11",
+    "as_of": "2026-12-16",
     "observations": 252,
-    "momentum_12_1": -0.24644839654531225,
-    "fip_12_1": -0.17316017316017315,
-    "momentum_252": -0.33600985761164825,
-    "momentum_126": -0.2095588235294118,
-    "momentum_63": -0.1812642993037561,
-    "momentum_21": -0.11885245901639363,
-    "fip_252": -0.1865079365079365,
+    "momentum_12_1": -0.25555555555555665,
+    "fip_12_1": -0.18181818181818182,
+    "momentum_252": -0.3604938271604947,
+    "momentum_126": -0.2382352941176471,
+    "momentum_63": -0.21929161731324198,
+    "momentum_21": -0.14096185737976785,
+    "fip_252": -0.19444444444444445,
     "fip_126": -0.25396825396825395,
     "fip_63": -0.31746031746031744,
     "fip_21": -0.3333333333333333,
-    "atr14_percent": 3.0491615556342375,
-    "delta_momentum_21_63": 0.06241184028736246,
+    "atr14_percent": 3.0196925959441963,
+    "delta_momentum_21_63": 0.07832975993347413,
     "delta_fip_21_63": -0.015873015873015872,
     "completed_month": "2026-11",
     "completed_month_momentum": 0.03116408408278204,
@@ -1879,6 +1879,24 @@
       "close": 107.5,
       "volume": 61748.0,
       "return": -0.017367458866544894
+    },
+    {
+      "date": "2026-12-14",
+      "close": 104.4000015258789,
+      "volume": 184177.0,
+      "return": -0.02883719510810323
+    },
+    {
+      "date": "2026-12-15",
+      "close": 105.0,
+      "volume": 107827.0,
+      "return": 0.005747111737085309
+    },
+    {
+      "date": "2026-12-16",
+      "close": 103.6,
+      "volume": 48122.0,
+      "return": -0.01333333333333342
     }
   ],
   "monthly_history": [
@@ -2041,14 +2059,14 @@
     {
       "month": "2026-12",
       "is_current": true,
-      "momentum": -0.04444444444444462,
+      "momentum": -0.07911111111111135,
       "fip": -0.3333333333333333,
-      "positive": 3,
-      "negative": 6,
+      "positive": 4,
+      "negative": 8,
       "flat": 0,
-      "classified_returns": 9,
-      "sessions": 9,
-      "expected_sessions": 9,
+      "classified_returns": 12,
+      "sessions": 12,
+      "expected_sessions": 12,
       "session_gap": 0
     }
   ],

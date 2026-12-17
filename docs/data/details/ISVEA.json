@@ -7,25 +7,25 @@
     "industry": "TAŞ VE TOPRAĞA DAYALI",
     "is_viop": false,
     "viop_source": "BIST_VIOP_UNDERLYINGS",
-    "viop_as_of": "2026-12-12",
+    "viop_as_of": "2026-12-16",
     "first_trade_date": "2026-07-10"
   },
   "snapshot": {
-    "as_of": "2026-12-11",
-    "observations": 108,
+    "as_of": "2026-12-16",
+    "observations": 111,
     "momentum_12_1": null,
     "fip_12_1": null,
     "momentum_252": null,
     "momentum_126": null,
-    "momentum_63": -0.7948186607558492,
-    "momentum_21": -0.07303377007091472,
+    "momentum_63": -0.7598475129239233,
+    "momentum_21": -0.334507042253521,
     "fip_252": null,
     "fip_126": null,
     "fip_63": -0.2698412698412698,
-    "fip_21": -0.14285714285714285,
-    "atr14_percent": 12.406912672350417,
-    "delta_momentum_21_63": 0.7217848906849345,
-    "delta_fip_21_63": 0.12698412698412698,
+    "fip_21": -0.3333333333333333,
+    "atr14_percent": 12.13184921614928,
+    "delta_momentum_21_63": 0.42534047067040226,
+    "delta_fip_21_63": -0.06349206349206349,
     "completed_month": "2026-11",
     "completed_month_momentum": 0.5433186620131278,
     "completed_month_fip": -0.14285714285714285,
@@ -685,6 +685,24 @@
       "close": 19.799999237060547,
       "volume": 1918027.0,
       "return": -0.02173916812941956
+    },
+    {
+      "date": "2026-12-14",
+      "close": 20.459999084472656,
+      "volume": 9956287.0,
+      "return": 0.03333332691128388
+    },
+    {
+      "date": "2026-12-15",
+      "close": 19.100000381469727,
+      "volume": 5987609.0,
+      "return": -0.06647110282791013
+    },
+    {
+      "date": "2026-12-16",
+      "close": 18.9,
+      "volume": 9344235.0,
+      "return": -0.010471223951584951
     }
   ],
   "monthly_history": [
@@ -756,14 +774,14 @@
     {
       "month": "2026-12",
       "is_current": true,
-      "momentum": -0.05803999823689088,
-      "fip": -0.1111111111111111,
-      "positive": 4,
-      "negative": 5,
+      "momentum": -0.10085632730732597,
+      "fip": -0.16666666666666666,
+      "positive": 5,
+      "negative": 7,
       "flat": 0,
-      "classified_returns": 9,
-      "sessions": 9,
-      "expected_sessions": 9,
+      "classified_returns": 12,
+      "sessions": 12,
+      "expected_sessions": 12,
       "session_gap": 0
     }
   ],

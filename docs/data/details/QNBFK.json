@@ -7,25 +7,25 @@
     "industry": "FİNANSAL KİRALAMA VE FAKTORİNG ŞİRKETLERİ",
     "is_viop": false,
     "viop_source": "BIST_VIOP_UNDERLYINGS",
-    "viop_as_of": "2026-12-12",
+    "viop_as_of": "2026-12-16",
     "first_trade_date": "1993-10-05"
   },
   "snapshot": {
-    "as_of": "2026-12-11",
+    "as_of": "2026-12-16",
     "observations": 252,
-    "momentum_12_1": -0.43087721707528115,
-    "fip_12_1": -0.30735930735930733,
-    "momentum_252": -0.4470175358287075,
-    "momentum_126": -0.15268817711515903,
-    "momentum_63": -0.23121950103015454,
-    "momentum_21": -0.02835999407804668,
-    "fip_252": -0.3055555555555556,
+    "momentum_12_1": -0.41557522123893775,
+    "fip_12_1": -0.2987012987012987,
+    "momentum_252": -0.43362831858407047,
+    "momentum_126": -0.15299097316181676,
+    "momentum_63": -0.17948717948717974,
+    "momentum_21": -0.030890369473046797,
+    "fip_252": -0.2976190476190476,
     "fip_126": -0.29365079365079366,
-    "fip_63": -0.3968253968253968,
+    "fip_63": -0.3492063492063492,
     "fip_21": -0.2857142857142857,
-    "atr14_percent": 2.9863827571330077,
-    "delta_momentum_21_63": 0.20285950695210786,
-    "delta_fip_21_63": 0.1111111111111111,
+    "atr14_percent": 3.478217787848739,
+    "delta_momentum_21_63": 0.14859681001413294,
+    "delta_fip_21_63": 0.06349206349206349,
     "completed_month": "2026-11",
     "completed_month_momentum": -0.05238090934666695,
     "completed_month_fip": -0.38095238095238093,
@@ -1879,6 +1879,24 @@
       "close": 31.520000457763672,
       "volume": 544.0,
       "return": -0.014999985694885254
+    },
+    {
+      "date": "2026-12-14",
+      "close": 32.70000076293945,
+      "volume": 27665.0,
+      "return": 0.037436557361633316
+    },
+    {
+      "date": "2026-12-15",
+      "close": 31.719999313354492,
+      "volume": 14102.0,
+      "return": -0.029969462590828
+    },
+    {
+      "date": "2026-12-16",
+      "close": 32.0,
+      "volume": 29001.0,
+      "return": 0.00882726017360369
     }
   ],
   "monthly_history": [
@@ -2041,14 +2059,14 @@
     {
       "month": "2026-12",
       "is_current": true,
-      "momentum": -0.010050236879281749,
-      "fip": -0.3333333333333333,
-      "positive": 3,
-      "negative": 6,
+      "momentum": 0.005025125628140614,
+      "fip": 0.16666666666666666,
+      "positive": 5,
+      "negative": 7,
       "flat": 0,
-      "classified_returns": 9,
-      "sessions": 9,
-      "expected_sessions": 9,
+      "classified_returns": 12,
+      "sessions": 12,
+      "expected_sessions": 12,
       "session_gap": 0
     }
   ],

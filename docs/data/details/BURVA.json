@@ -7,25 +7,25 @@
     "industry": "ANA METAL SANAYİ",
     "is_viop": false,
     "viop_source": "BIST_VIOP_UNDERLYINGS",
-    "viop_as_of": "2026-12-12",
+    "viop_as_of": "2026-12-16",
     "first_trade_date": "2004-05-17"
   },
   "snapshot": {
-    "as_of": "2026-12-11",
+    "as_of": "2026-12-16",
     "observations": 252,
-    "momentum_12_1": -0.40760157273918896,
+    "momentum_12_1": -0.450454545454545,
     "fip_12_1": -0.14285714285714285,
-    "momentum_252": -0.520314547837485,
-    "momentum_126": -0.8299256505576208,
-    "momentum_63": -0.6877133105802049,
-    "momentum_21": -0.1902654867256638,
+    "momentum_252": -0.5452272727272724,
+    "momentum_126": -0.8045898437500002,
+    "momentum_63": -0.6706172839506176,
+    "momentum_21": -0.17245657568238226,
     "fip_252": -0.15079365079365079,
-    "fip_126": -0.3253968253968254,
-    "fip_63": -0.2698412698412698,
+    "fip_126": -0.30952380952380953,
+    "fip_63": -0.23809523809523808,
     "fip_21": -0.23809523809523808,
-    "atr14_percent": 9.118834256667101,
-    "delta_momentum_21_63": 0.4974478238545411,
-    "delta_fip_21_63": 0.031746031746031744,
+    "atr14_percent": 8.077660230075779,
+    "delta_momentum_21_63": 0.49816070826823533,
+    "delta_fip_21_63": 0.0,
     "completed_month": "2026-11",
     "completed_month_momentum": -0.003402999312724475,
     "completed_month_fip": 0.047619047619047616,
@@ -1879,6 +1879,24 @@
       "close": 183.0,
       "volume": 7109.0,
       "return": -0.018766756032171594
+    },
+    {
+      "date": "2026-12-14",
+      "close": 196.5,
+      "volume": 44780.0,
+      "return": 0.07377049180327866
+    },
+    {
+      "date": "2026-12-15",
+      "close": 203.5,
+      "volume": 40076.0,
+      "return": 0.03562340966921118
+    },
+    {
+      "date": "2026-12-16",
+      "close": 200.1,
+      "volume": 19139.0,
+      "return": -0.01670761670761678
     }
   ],
   "monthly_history": [
@@ -2041,14 +2059,14 @@
     {
       "month": "2026-12",
       "is_current": true,
-      "momentum": -0.1073170731707318,
-      "fip": -0.5555555555555556,
-      "positive": 2,
-      "negative": 7,
+      "momentum": -0.023902439024390376,
+      "fip": -0.3333333333333333,
+      "positive": 4,
+      "negative": 8,
       "flat": 0,
-      "classified_returns": 9,
-      "sessions": 9,
-      "expected_sessions": 9,
+      "classified_returns": 12,
+      "sessions": 12,
+      "expected_sessions": 12,
       "session_gap": 0
     }
   ],

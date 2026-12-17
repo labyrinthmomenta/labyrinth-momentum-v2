@@ -7,25 +7,25 @@
     "industry": "ANA METAL SANAYİ",
     "is_viop": false,
     "viop_source": "BIST_VIOP_UNDERLYINGS",
-    "viop_as_of": "2026-12-12",
+    "viop_as_of": "2026-12-16",
     "first_trade_date": "2026-07-31"
   },
   "snapshot": {
-    "as_of": "2026-12-11",
-    "observations": 94,
+    "as_of": "2026-12-16",
+    "observations": 97,
     "momentum_12_1": null,
     "fip_12_1": null,
     "momentum_252": null,
     "momentum_126": null,
-    "momentum_63": -0.8147465402629519,
-    "momentum_21": -0.2055335578023907,
+    "momentum_63": -0.7985169524093086,
+    "momentum_21": -0.4347696879643387,
     "fip_252": null,
     "fip_126": null,
     "fip_63": -0.30158730158730157,
-    "fip_21": -0.14285714285714285,
-    "atr14_percent": 12.934546371916419,
-    "delta_momentum_21_63": 0.6092129824605612,
-    "delta_fip_21_63": 0.15873015873015872,
+    "fip_21": -0.3333333333333333,
+    "atr14_percent": 12.782610399857672,
+    "delta_momentum_21_63": 0.36374726444496996,
+    "delta_fip_21_63": -0.031746031746031744,
     "completed_month": "2026-11",
     "completed_month_momentum": 0.72013089530896,
     "completed_month_fip": -0.23809523809523808,
@@ -601,6 +601,24 @@
       "close": 40.20000076293945,
       "volume": 2709074.0,
       "return": -0.042857124691917825
+    },
+    {
+      "date": "2026-12-14",
+      "close": 42.70000076293945,
+      "volume": 10576128.0,
+      "return": 0.062189053546107376
+    },
+    {
+      "date": "2026-12-15",
+      "close": 40.119998931884766,
+      "volume": 6810940.0,
+      "return": -0.06042158746971138
+    },
+    {
+      "date": "2026-12-16",
+      "close": 38.04,
+      "volume": 7570749.0,
+      "return": -0.051844441357442816
     }
   ],
   "monthly_history": [
@@ -672,14 +690,14 @@
     {
       "month": "2026-12",
       "is_current": true,
-      "momentum": -0.04376782200429452,
-      "fip": -0.1111111111111111,
-      "positive": 4,
-      "negative": 5,
+      "momentum": -0.09514747859181727,
+      "fip": -0.16666666666666666,
+      "positive": 5,
+      "negative": 7,
       "flat": 0,
-      "classified_returns": 9,
-      "sessions": 9,
-      "expected_sessions": 9,
+      "classified_returns": 12,
+      "sessions": 12,
+      "expected_sessions": 12,
       "session_gap": 0
     }
   ],

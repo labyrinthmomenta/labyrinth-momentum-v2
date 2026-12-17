@@ -7,25 +7,25 @@
     "industry": "SPOR FAALİYETLERİ EĞLENCE VE OYUN FAALİYETLERİ",
     "is_viop": false,
     "viop_source": "BIST_VIOP_UNDERLYINGS",
-    "viop_as_of": "2026-12-12",
+    "viop_as_of": "2026-12-16",
     "first_trade_date": "2004-02-20"
   },
   "snapshot": {
-    "as_of": "2026-12-11",
+    "as_of": "2026-12-16",
     "observations": 252,
-    "momentum_12_1": -0.7884615495991238,
-    "fip_12_1": -0.1038961038961039,
-    "momentum_252": -0.8329959557645703,
-    "momentum_126": -0.49230769964364907,
-    "momentum_63": -0.429065772918769,
-    "momentum_21": -0.21052629477549567,
+    "momentum_12_1": -0.7817258967781692,
+    "fip_12_1": -0.08658008658008658,
+    "momentum_252": -0.8284264025837702,
+    "momentum_126": -0.4863221824938444,
+    "momentum_63": -0.3574144766304478,
+    "momentum_21": -0.21395348837209316,
     "fip_252": -0.11507936507936507,
-    "fip_126": -0.15873015873015872,
+    "fip_126": -0.18253968253968253,
     "fip_63": -0.25396825396825395,
-    "fip_21": -0.23809523809523808,
-    "atr14_percent": 4.072488846135661,
-    "delta_momentum_21_63": 0.21853947814327335,
-    "delta_fip_21_63": 0.015873015873015872,
+    "fip_21": -0.42857142857142855,
+    "atr14_percent": 3.828897659157077,
+    "delta_momentum_21_63": 0.14346098825835463,
+    "delta_fip_21_63": -0.1746031746031746,
     "completed_month": "2026-11",
     "completed_month_momentum": -0.04477611487078392,
     "completed_month_fip": -0.047619047619047616,
@@ -1879,6 +1879,24 @@
       "close": 1.649999976158142,
       "volume": 5595582.0,
       "return": -0.017857157048724925
+    },
+    {
+      "date": "2026-12-14",
+      "close": 1.7100000381469727,
+      "volume": 27150876.0,
+      "return": 0.03636367445806554
+    },
+    {
+      "date": "2026-12-15",
+      "close": 1.7000000476837158,
+      "volume": 14498436.0,
+      "return": -0.005847947508874518
+    },
+    {
+      "date": "2026-12-16",
+      "close": 1.69,
+      "volume": 22933229.0,
+      "return": -0.0058823808254248044
     }
   ],
   "monthly_history": [
@@ -2041,14 +2059,14 @@
     {
       "month": "2026-12",
       "is_current": true,
-      "momentum": -0.14062501241763448,
-      "fip": -0.5555555555555556,
-      "positive": 2,
-      "negative": 7,
+      "momentum": -0.11979166666666696,
+      "fip": -0.5,
+      "positive": 3,
+      "negative": 9,
       "flat": 0,
-      "classified_returns": 9,
-      "sessions": 9,
-      "expected_sessions": 9,
+      "classified_returns": 12,
+      "sessions": 12,
+      "expected_sessions": 12,
       "session_gap": 0
     }
   ],

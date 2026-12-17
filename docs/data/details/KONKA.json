@@ -7,25 +7,25 @@
     "industry": "KAĞIT VE KAĞIT ÜRÜNLERİ BASIM",
     "is_viop": false,
     "viop_source": "BIST_VIOP_UNDERLYINGS",
-    "viop_as_of": "2026-12-12",
+    "viop_as_of": "2026-12-16",
     "first_trade_date": "2021-11-26"
   },
   "snapshot": {
-    "as_of": "2026-12-11",
+    "as_of": "2026-12-16",
     "observations": 252,
-    "momentum_12_1": -0.5149147755173915,
+    "momentum_12_1": -0.5358108167930442,
     "fip_12_1": -0.08225108225108226,
-    "momentum_252": -0.5518465925446776,
-    "momentum_126": -0.5998731921613173,
-    "momentum_63": -0.30429987264714753,
-    "momentum_21": -0.07613469791143956,
+    "momentum_252": -0.5743243298102152,
+    "momentum_126": -0.5808383159063044,
+    "momentum_63": -0.24369747206467018,
+    "momentum_21": -0.08296943231441034,
     "fip_252": -0.08333333333333333,
-    "fip_126": -0.2222222222222222,
-    "fip_63": -0.23809523809523808,
+    "fip_126": -0.20634920634920634,
+    "fip_63": -0.1746031746031746,
     "fip_21": -0.09523809523809523,
-    "atr14_percent": 5.345435273347978,
-    "delta_momentum_21_63": 0.22816517473570797,
-    "delta_fip_21_63": 0.14285714285714285,
+    "atr14_percent": 5.2795215142480325,
+    "delta_momentum_21_63": 0.16072803975025984,
+    "delta_fip_21_63": 0.07936507936507936,
     "completed_month": "2026-11",
     "completed_month_momentum": -0.025236616520045607,
     "completed_month_fip": -0.047619047619047616,
@@ -1879,6 +1879,24 @@
       "close": 6.309999942779541,
       "volume": 373118.0,
       "return": 0.01938609737957031
+    },
+    {
+      "date": "2026-12-14",
+      "close": 6.369999885559082,
+      "volume": 648177.0,
+      "return": 0.009508707341304934
+    },
+    {
+      "date": "2026-12-15",
+      "close": 6.460000038146973,
+      "volume": 715974.0,
+      "return": 0.014128752622417196
+    },
+    {
+      "date": "2026-12-16",
+      "close": 6.3,
+      "volume": 455733.0,
+      "return": -0.024767807616432824
     }
   ],
   "monthly_history": [
@@ -2041,14 +2059,14 @@
     {
       "month": "2026-12",
       "is_current": true,
-      "momentum": 0.021035589446527725,
-      "fip": 0.0,
-      "positive": 4,
-      "negative": 4,
+      "momentum": 0.01941747572815533,
+      "fip": -0.08333333333333333,
+      "positive": 6,
+      "negative": 5,
       "flat": 1,
-      "classified_returns": 9,
-      "sessions": 9,
-      "expected_sessions": 9,
+      "classified_returns": 12,
+      "sessions": 12,
+      "expected_sessions": 12,
       "session_gap": 0
     }
   ],

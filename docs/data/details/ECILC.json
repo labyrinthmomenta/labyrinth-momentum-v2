@@ -7,25 +7,25 @@
     "industry": "HOLDİNGLER VE YATIRIM ŞİRKETLERİ",
     "is_viop": false,
     "viop_source": "BIST_VIOP_UNDERLYINGS",
-    "viop_as_of": "2026-12-12",
+    "viop_as_of": "2026-12-16",
     "first_trade_date": "1990-06-25"
   },
   "snapshot": {
-    "as_of": "2026-12-11",
+    "as_of": "2026-12-16",
     "observations": 252,
-    "momentum_12_1": -0.4259366082183219,
+    "momentum_12_1": -0.43285714285714216,
     "fip_12_1": -0.1471861471861472,
-    "momentum_252": -0.4697406340057634,
-    "momentum_126": -0.4581861110334795,
-    "momentum_63": -0.33765295865625944,
-    "momentum_21": -0.07630520673246588,
-    "fip_252": -0.15476190476190477,
+    "momentum_252": -0.47142857142857064,
+    "momentum_126": -0.4608378770771572,
+    "momentum_63": -0.30948681348800955,
+    "momentum_21": -0.06801007556675043,
+    "fip_252": -0.14682539682539683,
     "fip_126": -0.24603174603174602,
     "fip_63": -0.23809523809523808,
-    "fip_21": -0.23809523809523808,
-    "atr14_percent": 3.832395938516902,
-    "delta_momentum_21_63": 0.26134775192379356,
-    "delta_fip_21_63": 0.0,
+    "fip_21": -0.14285714285714285,
+    "atr14_percent": 3.8108172315964723,
+    "delta_momentum_21_63": 0.24147673792125912,
+    "delta_fip_21_63": 0.09523809523809523,
     "completed_month": "2026-11",
     "completed_month_momentum": 0.060889910787008006,
     "completed_month_fip": 0.047619047619047616,
@@ -1879,6 +1879,24 @@
       "close": 46.0,
       "volume": 532619.0,
       "return": -0.010752688172043001
+    },
+    {
+      "date": "2026-12-14",
+      "close": 46.599998474121094,
+      "volume": 2734064.0,
+      "return": 0.0130434450895891
+    },
+    {
+      "date": "2026-12-15",
+      "close": 45.880001068115234,
+      "volume": 2744953.0,
+      "return": -0.0154505886176306
+    },
+    {
+      "date": "2026-12-16",
+      "close": 44.4,
+      "volume": 2961745.0,
+      "return": -0.032258087045769046
     }
   ],
   "monthly_history": [
@@ -2041,14 +2059,14 @@
     {
       "month": "2026-12",
       "is_current": true,
-      "momentum": 0.015452538631346435,
-      "fip": -0.1111111111111111,
-      "positive": 5,
-      "negative": 4,
+      "momentum": -0.019867549668874274,
+      "fip": 0.0,
+      "positive": 6,
+      "negative": 6,
       "flat": 0,
-      "classified_returns": 9,
-      "sessions": 9,
-      "expected_sessions": 9,
+      "classified_returns": 12,
+      "sessions": 12,
+      "expected_sessions": 12,
       "session_gap": 0
     }
   ],

@@ -7,25 +7,25 @@
     "industry": "TEKSTİL, GİYİM EŞYASI VE DERİ",
     "is_viop": false,
     "viop_source": "BIST_VIOP_UNDERLYINGS",
-    "viop_as_of": "2026-12-12",
+    "viop_as_of": "2026-12-16",
     "first_trade_date": "1996-05-02"
   },
   "snapshot": {
-    "as_of": "2026-12-11",
+    "as_of": "2026-12-16",
     "observations": 252,
-    "momentum_12_1": 0.021419091952898484,
-    "fip_12_1": 0.1471861471861472,
-    "momentum_252": -0.28380184490410554,
-    "momentum_126": -0.5485232067510549,
-    "momentum_63": -0.4256575510078049,
-    "momentum_21": -0.2988204736543919,
-    "fip_252": -0.19047619047619047,
+    "momentum_12_1": -0.019385066745980062,
+    "fip_12_1": -0.16017316017316016,
+    "momentum_252": -0.28208559078744533,
+    "momentum_126": -0.5837209302325582,
+    "momentum_63": -0.3659976158816801,
+    "momentum_21": -0.26789366053169716,
+    "fip_252": -0.1865079365079365,
     "fip_126": -0.30158730158730157,
-    "fip_63": -0.4126984126984127,
-    "fip_21": -0.6666666666666666,
-    "atr14_percent": 5.151698008642704,
-    "delta_momentum_21_63": 0.12683707735341299,
-    "delta_fip_21_63": -0.25396825396825395,
+    "fip_63": -0.3492063492063492,
+    "fip_21": -0.47619047619047616,
+    "atr14_percent": 4.848689613905907,
+    "delta_momentum_21_63": 0.09810395534998295,
+    "delta_fip_21_63": -0.12698412698412698,
     "completed_month": "2026-11",
     "completed_month_momentum": -0.22591148909284753,
     "completed_month_fip": -0.7142857142857143,
@@ -1879,6 +1879,24 @@
       "close": 53.5,
       "volume": 445.0,
       "return": -0.0092592592592593
+    },
+    {
+      "date": "2026-12-14",
+      "close": 53.0,
+      "volume": 5651.0,
+      "return": -0.009345794392523366
+    },
+    {
+      "date": "2026-12-15",
+      "close": 53.45000076293945,
+      "volume": 7356.0,
+      "return": 0.008490580432819916
+    },
+    {
+      "date": "2026-12-16",
+      "close": 53.7,
+      "volume": 2998.0,
+      "return": 0.004677254134557218
     }
   ],
   "monthly_history": [
@@ -2041,14 +2059,14 @@
     {
       "month": "2026-12",
       "is_current": true,
-      "momentum": -0.10008410428931869,
-      "fip": -0.2222222222222222,
-      "positive": 3,
-      "negative": 5,
+      "momentum": -0.09671993271656842,
+      "fip": -0.08333333333333333,
+      "positive": 5,
+      "negative": 6,
       "flat": 1,
-      "classified_returns": 9,
-      "sessions": 9,
-      "expected_sessions": 9,
+      "classified_returns": 12,
+      "sessions": 12,
+      "expected_sessions": 12,
       "session_gap": 0
     }
   ],
