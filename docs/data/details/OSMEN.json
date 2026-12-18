@@ -7,24 +7,24 @@
     "industry": "ARACI KURUMLAR",
     "is_viop": false,
     "viop_source": "BIST_VIOP_UNDERLYINGS",
-    "viop_as_of": "2026-12-17",
+    "viop_as_of": "2026-12-18",
     "first_trade_date": "2012-02-27"
   },
   "snapshot": {
-    "as_of": "2026-12-17",
+    "as_of": "2026-12-18",
     "observations": 252,
-    "momentum_12_1": -0.42427882962149177,
+    "momentum_12_1": -0.42162812956993045,
     "fip_12_1": -0.09956709956709957,
-    "momentum_252": -0.540865375798129,
-    "momentum_126": -0.5026041642413475,
-    "momentum_63": -0.34024180338332066,
-    "momentum_21": -0.20250522679231575,
+    "momentum_252": -0.5431348481653062,
+    "momentum_126": -0.5282308545239189,
+    "momentum_63": -0.31636363809759027,
+    "momentum_21": -0.21008407359961168,
     "fip_252": -0.1111111111111111,
-    "fip_126": -0.18253968253968253,
+    "fip_126": -0.1984126984126984,
     "fip_63": -0.20634920634920634,
     "fip_21": -0.23809523809523808,
-    "atr14_percent": 6.301467047601084,
-    "delta_momentum_21_63": 0.1377365765910049,
+    "atr14_percent": 6.457652870494719,
+    "delta_momentum_21_63": 0.1062795644979786,
     "delta_fip_21_63": -0.031746031746031744,
     "completed_month": "2026-11",
     "completed_month_momentum": -0.0337837962358859,
@@ -1903,6 +1903,12 @@
       "close": 3.819999933242798,
       "volume": 1176755.0,
       "return": -0.007792225131740826
+    },
+    {
+      "date": "2026-12-18",
+      "close": 3.759999990463257,
+      "volume": 1027741.0,
+      "return": -0.01570679157803201
     }
   ],
   "monthly_history": [
@@ -2065,14 +2071,14 @@
     {
       "month": "2026-12",
       "is_current": true,
-      "momentum": -0.10955712511822924,
-      "fip": -0.07692307692307693,
+      "momentum": -0.1235431257661408,
+      "fip": -0.14285714285714285,
       "positive": 6,
-      "negative": 7,
+      "negative": 8,
       "flat": 0,
-      "classified_returns": 13,
-      "sessions": 13,
-      "expected_sessions": 13,
+      "classified_returns": 14,
+      "sessions": 14,
+      "expected_sessions": 14,
       "session_gap": 0
     }
   ],

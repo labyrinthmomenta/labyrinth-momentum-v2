@@ -7,25 +7,25 @@
     "industry": "TEKSTİL, GİYİM EŞYASI VE DERİ",
     "is_viop": false,
     "viop_source": "BIST_VIOP_UNDERLYINGS",
-    "viop_as_of": "2026-12-17",
+    "viop_as_of": "2026-12-18",
     "first_trade_date": "2026-07-06"
   },
   "snapshot": {
-    "as_of": "2026-12-17",
-    "observations": 116,
+    "as_of": "2026-12-18",
+    "observations": 117,
     "momentum_12_1": null,
     "fip_12_1": null,
     "momentum_252": null,
     "momentum_126": null,
-    "momentum_63": -0.5739710766166477,
-    "momentum_21": -0.4852150679771743,
+    "momentum_63": -0.5660818765633148,
+    "momentum_21": -0.5079575521330368,
     "fip_252": null,
     "fip_126": null,
     "fip_63": -0.1746031746031746,
-    "fip_21": -0.42857142857142855,
-    "atr14_percent": 10.126741429397986,
-    "delta_momentum_21_63": 0.08875600863947342,
-    "delta_fip_21_63": -0.25396825396825395,
+    "fip_21": -0.5238095238095238,
+    "atr14_percent": 10.362157401821484,
+    "delta_momentum_21_63": 0.05812432443027793,
+    "delta_fip_21_63": -0.34920634920634924,
     "completed_month": "2026-11",
     "completed_month_momentum": -0.31982632361993246,
     "completed_month_fip": -0.14285714285714285,
@@ -733,6 +733,12 @@
       "close": 3.8299999237060547,
       "volume": 18239190.0,
       "return": -0.08153479047816437
+    },
+    {
+      "date": "2026-12-18",
+      "close": 3.7100000381469727,
+      "volume": 18554309.0,
+      "return": -0.03133156343328736
     }
   ],
   "monthly_history": [
@@ -804,14 +810,14 @@
     {
       "month": "2026-12",
       "is_current": true,
-      "momentum": -0.18510639921147787,
-      "fip": -0.23076923076923078,
+      "momentum": -0.21063828975596344,
+      "fip": -0.2857142857142857,
       "positive": 5,
-      "negative": 8,
+      "negative": 9,
       "flat": 0,
-      "classified_returns": 13,
-      "sessions": 13,
-      "expected_sessions": 13,
+      "classified_returns": 14,
+      "sessions": 14,
+      "expected_sessions": 14,
       "session_gap": 0
     }
   ],

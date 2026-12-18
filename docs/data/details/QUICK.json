@@ -7,24 +7,24 @@
     "industry": "SİGORTA ŞİRKETLERİ",
     "is_viop": false,
     "viop_source": "BIST_VIOP_UNDERLYINGS",
-    "viop_as_of": "2026-12-17",
+    "viop_as_of": "2026-12-18",
     "first_trade_date": "2026-08-06"
   },
   "snapshot": {
-    "as_of": "2026-12-17",
-    "observations": 94,
+    "as_of": "2026-12-18",
+    "observations": 95,
     "momentum_12_1": null,
     "fip_12_1": null,
     "momentum_252": null,
     "momentum_126": null,
-    "momentum_63": -0.07270933254598966,
-    "momentum_21": 0.029759312639978663,
+    "momentum_63": -0.07193674900030078,
+    "momentum_21": 0.039858264905723306,
     "fip_252": null,
     "fip_126": null,
     "fip_63": -0.015873015873015872,
     "fip_21": 0.047619047619047616,
-    "atr14_percent": 5.291510681180247,
-    "delta_momentum_21_63": 0.10246864518596832,
+    "atr14_percent": 5.0365671869720945,
+    "delta_momentum_21_63": 0.11179501390602409,
     "delta_fip_21_63": 0.06349206349206349,
     "completed_month": "2026-11",
     "completed_month_momentum": 0.21926226648903846,
@@ -601,6 +601,12 @@
       "close": 47.060001373291016,
       "volume": 657956.0,
       "return": -0.016304319120171162
+    },
+    {
+      "date": "2026-12-18",
+      "close": 46.959999084472656,
+      "volume": 487734.0,
+      "return": -0.002124995450491385
     }
   ],
   "monthly_history": [
@@ -659,14 +665,14 @@
     {
       "month": "2026-12",
       "is_current": true,
-      "momentum": -0.011344508964474143,
-      "fip": -0.23076923076923078,
+      "momentum": -0.013445397385027924,
+      "fip": -0.2857142857142857,
       "positive": 5,
-      "negative": 8,
+      "negative": 9,
       "flat": 0,
-      "classified_returns": 13,
-      "sessions": 13,
-      "expected_sessions": 13,
+      "classified_returns": 14,
+      "sessions": 14,
+      "expected_sessions": 14,
       "session_gap": 0
     }
   ],

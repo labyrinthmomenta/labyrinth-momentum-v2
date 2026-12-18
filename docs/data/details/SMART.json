@@ -7,24 +7,24 @@
     "industry": "BİLİŞİM",
     "is_viop": false,
     "viop_source": "BIST_VIOP_UNDERLYINGS",
-    "viop_as_of": "2026-12-17",
+    "viop_as_of": "2026-12-18",
     "first_trade_date": "2019-05-16"
   },
   "snapshot": {
-    "as_of": "2026-12-17",
+    "as_of": "2026-12-18",
     "observations": 252,
-    "momentum_12_1": -0.33254720181689956,
+    "momentum_12_1": -0.2942685803133721,
     "fip_12_1": -0.09956709956709957,
-    "momentum_252": -0.20047170889961796,
-    "momentum_126": -0.3858695408046501,
-    "momentum_63": 0.08076516909730325,
-    "momentum_21": 0.19787989993720823,
+    "momentum_252": -0.14670652356493474,
+    "momentum_126": -0.3895348660758795,
+    "momentum_63": 0.09796371376838064,
+    "momentum_21": 0.2090909553296647,
     "fip_252": -0.07936507936507936,
     "fip_126": -0.1111111111111111,
     "fip_63": 0.047619047619047616,
     "fip_21": -0.14285714285714285,
-    "atr14_percent": 8.216577318312618,
-    "delta_momentum_21_63": 0.11711473083990498,
+    "atr14_percent": 8.63812121487881,
+    "delta_momentum_21_63": 0.11112724156128406,
     "delta_fip_21_63": -0.19047619047619047,
     "completed_month": "2026-11",
     "completed_month_momentum": 0.7042254240564834,
@@ -1903,6 +1903,12 @@
       "close": 20.34000015258789,
       "volume": 971143.0,
       "return": 0.09945946770745362
+    },
+    {
+      "date": "2026-12-18",
+      "close": 19.950000762939453,
+      "volume": 999593.0,
+      "return": -0.019174011146642855
     }
   ],
   "monthly_history": [
@@ -2065,14 +2071,14 @@
     {
       "month": "2026-12",
       "is_current": true,
-      "momentum": 0.20070839153411435,
-      "fip": -0.07692307692307693,
+      "momentum": 0.17768599545097152,
+      "fip": 0.0,
       "positive": 7,
-      "negative": 6,
+      "negative": 7,
       "flat": 0,
-      "classified_returns": 13,
-      "sessions": 13,
-      "expected_sessions": 13,
+      "classified_returns": 14,
+      "sessions": 14,
+      "expected_sessions": 14,
       "session_gap": 0
     }
   ],
