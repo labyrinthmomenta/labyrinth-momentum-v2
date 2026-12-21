@@ -7,24 +7,24 @@
     "industry": "KONAKLAMA",
     "is_viop": false,
     "viop_source": "BIST_VIOP_UNDERLYINGS",
-    "viop_as_of": "2026-12-18",
+    "viop_as_of": "2026-12-21",
     "first_trade_date": "2000-08-10"
   },
   "snapshot": {
-    "as_of": "2026-12-18",
+    "as_of": "2026-12-21",
     "observations": 252,
-    "momentum_12_1": -0.6984000015258787,
+    "momentum_12_1": -0.702746367852825,
     "fip_12_1": -0.1645021645021645,
-    "momentum_252": -0.7512000083923338,
-    "momentum_126": -0.702392349104308,
-    "momentum_63": -0.4165103302790706,
-    "momentum_21": -0.17506633664981797,
+    "momentum_252": -0.7536349011209982,
+    "momentum_126": -0.6953047070352577,
+    "momentum_63": -0.41346152611738085,
+    "momentum_21": -0.17119566513144469,
     "fip_252": -0.1865079365079365,
     "fip_126": -0.23015873015873015,
     "fip_63": -0.2698412698412698,
     "fip_21": -0.42857142857142855,
-    "atr14_percent": 5.5547381807284975,
-    "delta_momentum_21_63": 0.24144399362925262,
+    "atr14_percent": 5.446793372837674,
+    "delta_momentum_21_63": 0.24226586098593617,
     "delta_fip_21_63": -0.15873015873015872,
     "completed_month": "2026-11",
     "completed_month_momentum": 0.13680784230948229,
@@ -1909,6 +1909,12 @@
       "close": 3.109999895095825,
       "volume": 2866613.0,
       "return": 0.0
+    },
+    {
+      "date": "2026-12-21",
+      "close": 3.049999952316284,
+      "volume": 1932705.0,
+      "return": -0.01929258675350931
     }
   ],
   "monthly_history": [
@@ -2071,14 +2077,14 @@
     {
       "month": "2026-12",
       "is_current": true,
-      "momentum": -0.10888255154847426,
-      "fip": -0.35714285714285715,
+      "momentum": -0.1260745122302912,
+      "fip": -0.4,
       "positive": 4,
-      "negative": 9,
+      "negative": 10,
       "flat": 1,
-      "classified_returns": 14,
-      "sessions": 14,
-      "expected_sessions": 14,
+      "classified_returns": 15,
+      "sessions": 15,
+      "expected_sessions": 15,
       "session_gap": 0
     }
   ],

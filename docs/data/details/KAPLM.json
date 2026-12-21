@@ -7,24 +7,24 @@
     "industry": "KAĞIT VE KAĞIT ÜRÜNLERİ BASIM",
     "is_viop": false,
     "viop_source": "BIST_VIOP_UNDERLYINGS",
-    "viop_as_of": "2026-12-18",
+    "viop_as_of": "2026-12-21",
     "first_trade_date": "1995-09-04"
   },
   "snapshot": {
-    "as_of": "2026-12-18",
+    "as_of": "2026-12-21",
     "observations": 252,
-    "momentum_12_1": -0.6324921135646684,
+    "momentum_12_1": -0.6324412003244118,
     "fip_12_1": -0.12987012987012986,
-    "momentum_252": -0.7064668673446122,
-    "momentum_126": -0.835309729111933,
-    "momentum_63": -0.5770454406738282,
-    "momentum_21": -0.2012875274527226,
+    "momentum_252": -0.7283049472830494,
+    "momentum_126": -0.8540940766550522,
+    "momentum_63": -0.577020202020202,
+    "momentum_21": -0.26081200353045,
     "fip_252": -0.1388888888888889,
-    "fip_126": -0.19047619047619047,
+    "fip_126": -0.20634920634920634,
     "fip_63": -0.1111111111111111,
     "fip_21": -0.23809523809523808,
-    "atr14_percent": 8.945912562631268,
-    "delta_momentum_21_63": 0.37575791322110563,
+    "atr14_percent": 10.146203394928186,
+    "delta_momentum_21_63": 0.316208198489752,
     "delta_fip_21_63": -0.12698412698412698,
     "completed_month": "2026-11",
     "completed_month_momentum": 0.14767928794895346,
@@ -1909,6 +1909,12 @@
       "close": 93.05000305175781,
       "volume": 198893.0,
       "return": -0.004812801585477922
+    },
+    {
+      "date": "2026-12-21",
+      "close": 83.75,
+      "volume": 568524.0,
+      "return": -0.09994629496771545
     }
   ],
   "monthly_history": [
@@ -2071,14 +2077,14 @@
     {
       "month": "2026-12",
       "is_current": true,
-      "momentum": -0.14476100136252035,
-      "fip": -0.14285714285714285,
+      "momentum": -0.2302389705882355,
+      "fip": -0.2,
       "positive": 6,
-      "negative": 8,
+      "negative": 9,
       "flat": 0,
-      "classified_returns": 14,
-      "sessions": 14,
-      "expected_sessions": 14,
+      "classified_returns": 15,
+      "sessions": 15,
+      "expected_sessions": 15,
       "session_gap": 0
     }
   ],

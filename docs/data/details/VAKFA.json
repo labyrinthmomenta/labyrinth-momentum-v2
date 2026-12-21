@@ -7,24 +7,24 @@
     "industry": "FİNANSAL KİRALAMA VE FAKTORİNG ŞİRKETLERİ",
     "is_viop": false,
     "viop_source": "BIST_VIOP_UNDERLYINGS",
-    "viop_as_of": "2026-12-18",
+    "viop_as_of": "2026-12-21",
     "first_trade_date": "2025-11-20"
   },
   "snapshot": {
-    "as_of": "2026-12-18",
+    "as_of": "2026-12-21",
     "observations": 252,
-    "momentum_12_1": -0.31887370050083774,
+    "momentum_12_1": -0.3376524332469759,
     "fip_12_1": -0.14285714285714285,
-    "momentum_252": -0.41704721101437114,
-    "momentum_126": -0.37672905848755023,
-    "momentum_63": -0.24083253403643667,
-    "momentum_21": -0.1441340770217232,
+    "momentum_252": -0.41692071935247166,
+    "momentum_126": -0.36567165595417284,
+    "momentum_63": -0.23652697146933954,
+    "momentum_21": -0.11967777958947845,
     "fip_252": -0.15079365079365079,
     "fip_126": -0.15873015873015872,
     "fip_63": -0.20634920634920634,
     "fip_21": -0.23809523809523808,
-    "atr14_percent": 3.430556907361562,
-    "delta_momentum_21_63": 0.09669845701471347,
+    "atr14_percent": 3.36708544841621,
+    "delta_momentum_21_63": 0.11684919187986109,
     "delta_fip_21_63": -0.031746031746031744,
     "completed_month": "2026-11",
     "completed_month_momentum": -0.03012050421564194,
@@ -1663,6 +1663,12 @@
       "close": 7.659999847412109,
       "volume": 1905044.0,
       "return": 0.0
+    },
+    {
+      "date": "2026-12-21",
+      "close": 7.650000095367432,
+      "volume": 4313637.0,
+      "return": -0.0013054506845787683
     }
   ],
   "monthly_history": [
@@ -1825,14 +1831,14 @@
     {
       "month": "2026-12",
       "is_current": true,
-      "momentum": -0.0484472239239615,
-      "fip": -0.14285714285714285,
+      "momentum": -0.049689429146902775,
+      "fip": -0.2,
       "positive": 5,
-      "negative": 7,
+      "negative": 8,
       "flat": 2,
-      "classified_returns": 14,
-      "sessions": 14,
-      "expected_sessions": 14,
+      "classified_returns": 15,
+      "sessions": 15,
+      "expected_sessions": 15,
       "session_gap": 0
     }
   ],
