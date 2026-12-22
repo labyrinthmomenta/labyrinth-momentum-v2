@@ -7,24 +7,24 @@
     "industry": "TOPTAN TİCARET",
     "is_viop": false,
     "viop_source": "BIST_VIOP_UNDERLYINGS",
-    "viop_as_of": "2026-12-21",
+    "viop_as_of": "2026-12-22",
     "first_trade_date": "2012-06-07"
   },
   "snapshot": {
-    "as_of": "2026-12-21",
+    "as_of": "2026-12-22",
     "observations": 252,
-    "momentum_12_1": -0.31407497176842614,
+    "momentum_12_1": -0.3596986939990239,
     "fip_12_1": -0.05627705627705628,
-    "momentum_252": -0.42224952819204375,
-    "momentum_126": -0.4563331213517682,
-    "momentum_63": -0.19658119658119722,
-    "momentum_21": -0.1577060931899643,
+    "momentum_252": -0.4180791263505297,
+    "momentum_126": -0.4604191193156457,
+    "momentum_63": -0.1572727550159806,
+    "momentum_21": -0.09117650050742987,
     "fip_252": -0.07539682539682539,
     "fip_126": -0.07142857142857142,
     "fip_63": -0.06349206349206349,
     "fip_21": -0.2857142857142857,
-    "atr14_percent": 8.073123033944533,
-    "delta_momentum_21_63": 0.0388751033912329,
+    "atr14_percent": 8.009983232119408,
+    "delta_momentum_21_63": 0.06609625450855072,
     "delta_fip_21_63": -0.2222222222222222,
     "completed_month": "2026-11",
     "completed_month_momentum": 0.043809523809523965,
@@ -1915,6 +1915,12 @@
       "close": 94.0,
       "volume": 602352.0,
       "return": -0.017763814027722535
+    },
+    {
+      "date": "2026-12-22",
+      "close": 92.69999694824219,
+      "volume": 339180.0,
+      "return": -0.013829819699551216
     }
   ],
   "monthly_history": [
@@ -2077,14 +2083,14 @@
     {
       "month": "2026-12",
       "is_current": true,
-      "momentum": -0.14233576642335788,
-      "fip": -0.4,
+      "momentum": -0.15419710813647658,
+      "fip": -0.4375,
       "positive": 4,
-      "negative": 10,
+      "negative": 11,
       "flat": 1,
-      "classified_returns": 15,
-      "sessions": 15,
-      "expected_sessions": 15,
+      "classified_returns": 16,
+      "sessions": 16,
+      "expected_sessions": 16,
       "session_gap": 0
     }
   ],

@@ -7,24 +7,24 @@
     "industry": "BİLİŞİM",
     "is_viop": false,
     "viop_source": "BIST_VIOP_UNDERLYINGS",
-    "viop_as_of": "2026-12-21",
+    "viop_as_of": "2026-12-22",
     "first_trade_date": "2026-09-01"
   },
   "snapshot": {
-    "as_of": "2026-12-21",
-    "observations": 78,
+    "as_of": "2026-12-22",
+    "observations": 79,
     "momentum_12_1": null,
     "fip_12_1": null,
     "momentum_252": null,
     "momentum_126": null,
-    "momentum_63": -0.3602272866021835,
-    "momentum_21": -0.1347336378253875,
+    "momentum_63": -0.37713739396442336,
+    "momentum_21": -0.150864381618395,
     "fip_252": null,
     "fip_126": null,
     "fip_63": -0.15873015873015872,
     "fip_21": -0.09523809523809523,
-    "atr14_percent": 6.193345086721774,
-    "delta_momentum_21_63": 0.225493648776796,
+    "atr14_percent": 6.763342353070184,
+    "delta_momentum_21_63": 0.22627301234602837,
     "delta_fip_21_63": 0.06349206349206349,
     "completed_month": "2026-11",
     "completed_month_momentum": -0.17850288509359435,
@@ -505,6 +505,12 @@
       "close": 33.779998779296875,
       "volume": 4185585.0,
       "return": 0.08338673664764218
+    },
+    {
+      "date": "2026-12-22",
+      "close": 32.41999816894531,
+      "volume": 4411598.0,
+      "return": -0.0402605287003468
     }
   ],
   "monthly_history": [
@@ -550,14 +556,14 @@
     {
       "month": "2026-12",
       "is_current": true,
-      "momentum": -0.01343461509062871,
-      "fip": 0.0,
+      "momentum": -0.05315425908454119,
+      "fip": -0.0625,
       "positive": 7,
-      "negative": 7,
+      "negative": 8,
       "flat": 1,
-      "classified_returns": 15,
-      "sessions": 15,
-      "expected_sessions": 15,
+      "classified_returns": 16,
+      "sessions": 16,
+      "expected_sessions": 16,
       "session_gap": 0
     }
   ],

@@ -7,24 +7,24 @@
     "industry": "ARACI KURUMLAR",
     "is_viop": false,
     "viop_source": "BIST_VIOP_UNDERLYINGS",
-    "viop_as_of": "2026-12-21",
+    "viop_as_of": "2026-12-22",
     "first_trade_date": "2007-05-18"
   },
   "snapshot": {
-    "as_of": "2026-12-21",
+    "as_of": "2026-12-22",
     "observations": 252,
-    "momentum_12_1": -0.36106985345346776,
+    "momentum_12_1": -0.3605171921249165,
     "fip_12_1": -0.1645021645021645,
-    "momentum_252": -0.3699851445980894,
-    "momentum_126": -0.3153928784036494,
-    "momentum_63": -0.24059699898335418,
-    "momentum_21": -0.013953467672185416,
+    "momentum_252": -0.38339138527189176,
+    "momentum_126": -0.32461877961272856,
+    "momentum_63": -0.2539110112883587,
+    "momentum_21": -0.03576983284817792,
     "fip_252": -0.14682539682539683,
     "fip_126": -0.23015873015873015,
     "fip_63": -0.06349206349206349,
     "fip_21": 0.047619047619047616,
-    "atr14_percent": 2.858504347396008,
-    "delta_momentum_21_63": 0.22664353131116877,
+    "atr14_percent": 2.9244374587060347,
+    "delta_momentum_21_63": 0.21814117844018077,
     "delta_fip_21_63": 0.1111111111111111,
     "completed_month": "2026-11",
     "completed_month_momentum": -0.015067380003982445,
@@ -1915,6 +1915,12 @@
       "close": 25.440000534057617,
       "volume": 3924948.0,
       "return": 0.007125902753158719
+    },
+    {
+      "date": "2026-12-22",
+      "close": 24.799999237060547,
+      "volume": 2129467.0,
+      "return": -0.025157283158869115
     }
   ],
   "monthly_history": [
@@ -2077,14 +2083,14 @@
     {
       "month": "2026-12",
       "is_current": true,
-      "momentum": 0.024154610871885307,
-      "fip": -0.2,
+      "momentum": -0.001610336672280166,
+      "fip": 0.125,
       "positive": 9,
-      "negative": 6,
+      "negative": 7,
       "flat": 0,
-      "classified_returns": 15,
-      "sessions": 15,
-      "expected_sessions": 15,
+      "classified_returns": 16,
+      "sessions": 16,
+      "expected_sessions": 16,
       "session_gap": 0
     }
   ],

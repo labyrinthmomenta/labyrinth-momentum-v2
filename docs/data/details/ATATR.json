@@ -7,24 +7,24 @@
     "industry": "KONAKLAMA",
     "is_viop": false,
     "viop_source": "BIST_VIOP_UNDERLYINGS",
-    "viop_as_of": "2026-12-21",
+    "viop_as_of": "2026-12-22",
     "first_trade_date": "2026-02-19"
   },
   "snapshot": {
-    "as_of": "2026-12-21",
-    "observations": 208,
+    "as_of": "2026-12-22",
+    "observations": 209,
     "momentum_12_1": null,
     "fip_12_1": null,
     "momentum_252": null,
-    "momentum_126": -0.7765060292323005,
-    "momentum_63": -0.5059920257083159,
-    "momentum_21": -0.24130879345603262,
+    "momentum_126": -0.7857142753175217,
+    "momentum_63": -0.4807692497602414,
+    "momentum_21": -0.22687224230049763,
     "fip_252": null,
     "fip_126": -0.18253968253968253,
     "fip_63": -0.1746031746031746,
     "fip_21": -0.42857142857142855,
-    "atr14_percent": 7.090647513349372,
-    "delta_momentum_21_63": 0.2646832322522833,
+    "atr14_percent": 7.529139758100648,
+    "delta_momentum_21_63": 0.25389700745974375,
     "delta_fip_21_63": -0.25396825396825395,
     "completed_month": "2026-11",
     "completed_month_momentum": 0.1592689525966584,
@@ -1285,6 +1285,12 @@
       "close": 3.71,
       "volume": 8087408.0,
       "return": -0.036363612493629294
+    },
+    {
+      "date": "2026-12-22",
+      "close": 3.509999990463257,
+      "volume": 8411724.0,
+      "return": -0.05390835836569896
     }
   ],
   "monthly_history": [
@@ -1421,14 +1427,14 @@
     {
       "month": "2026-12",
       "is_current": true,
-      "momentum": -0.1644144144144143,
-      "fip": -0.4,
+      "momentum": -0.2094594616073745,
+      "fip": -0.4375,
       "positive": 4,
-      "negative": 10,
+      "negative": 11,
       "flat": 1,
-      "classified_returns": 15,
-      "sessions": 15,
-      "expected_sessions": 15,
+      "classified_returns": 16,
+      "sessions": 16,
+      "expected_sessions": 16,
       "session_gap": 0
     }
   ],
