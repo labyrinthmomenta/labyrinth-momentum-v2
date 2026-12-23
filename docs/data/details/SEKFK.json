@@ -7,24 +7,24 @@
     "industry": "FİNANSAL KİRALAMA VE FAKTORİNG ŞİRKETLERİ",
     "is_viop": false,
     "viop_source": "BIST_VIOP_UNDERLYINGS",
-    "viop_as_of": "2026-12-22",
+    "viop_as_of": "2026-12-23",
     "first_trade_date": "2004-07-23"
   },
   "snapshot": {
-    "as_of": "2026-12-22",
+    "as_of": "2026-12-23",
     "observations": 252,
-    "momentum_12_1": -0.639759043273948,
+    "momentum_12_1": -0.6474201763500738,
     "fip_12_1": -0.07792207792207792,
-    "momentum_252": -0.724096396478483,
-    "momentum_126": -0.7741617471087165,
-    "momentum_63": -0.4508393477325192,
-    "momentum_21": -0.23411372757559645,
+    "momentum_252": -0.7260442352557452,
+    "momentum_126": -0.783495147788499,
+    "momentum_63": -0.45343135765358744,
+    "momentum_21": -0.22299647805070288,
     "fip_252": -0.11507936507936507,
-    "fip_126": -0.2777777777777778,
+    "fip_126": -0.29365079365079366,
     "fip_63": -0.2222222222222222,
     "fip_21": -0.5238095238095238,
-    "atr14_percent": 6.616529348520615,
-    "delta_momentum_21_63": 0.21672562015692276,
+    "atr14_percent": 6.565472956419717,
+    "delta_momentum_21_63": 0.23043487960288456,
     "delta_fip_21_63": -0.3015873015873016,
     "completed_month": "2026-11",
     "completed_month_momentum": 0.17499995330969687,
@@ -1921,6 +1921,12 @@
       "close": 2.2899999618530273,
       "volume": 1787878.0,
       "return": -0.053719053860528665
+    },
+    {
+      "date": "2026-12-23",
+      "close": 2.2300000190734863,
+      "volume": 2080701.0,
+      "return": -0.02620084881180096
     }
   ],
   "monthly_history": [
@@ -2083,14 +2089,14 @@
     {
       "month": "2026-12",
       "is_current": true,
-      "momentum": -0.1879432759386428,
-      "fip": -0.5,
+      "momentum": -0.20921985139238075,
+      "fip": -0.5294117647058824,
       "positive": 4,
-      "negative": 12,
+      "negative": 13,
       "flat": 0,
-      "classified_returns": 16,
-      "sessions": 16,
-      "expected_sessions": 16,
+      "classified_returns": 17,
+      "sessions": 17,
+      "expected_sessions": 17,
       "session_gap": 0
     }
   ],

@@ -7,24 +7,24 @@
     "industry": "ELEKTRİK GAZ VE BUHAR",
     "is_viop": false,
     "viop_source": "BIST_VIOP_UNDERLYINGS",
-    "viop_as_of": "2026-12-22",
+    "viop_as_of": "2026-12-23",
     "first_trade_date": "2022-02-21"
   },
   "snapshot": {
-    "as_of": "2026-12-22",
+    "as_of": "2026-12-23",
     "observations": 252,
-    "momentum_12_1": 0.027777751205062096,
+    "momentum_12_1": 0.04088046329977035,
     "fip_12_1": 0.06060606060606061,
-    "momentum_252": 0.12345681919446139,
-    "momentum_126": -0.0666666625911363,
-    "momentum_63": -0.1143552343898192,
-    "momentum_21": 0.09309314963980886,
+    "momentum_252": 0.09748425668923333,
+    "momentum_126": -0.11868687476835404,
+    "momentum_63": -0.14460782480441448,
+    "momentum_21": 0.05438068576099475,
     "fip_252": 0.04365079365079365,
-    "fip_126": -0.16666666666666666,
+    "fip_126": -0.18253968253968253,
     "fip_63": -0.047619047619047616,
     "fip_21": -0.14285714285714285,
-    "atr14_percent": 5.573186110610575,
-    "delta_momentum_21_63": 0.20744838402962806,
+    "atr14_percent": 5.827326592987898,
+    "delta_momentum_21_63": 0.19898851056540923,
     "delta_fip_21_63": -0.09523809523809523,
     "completed_month": "2026-11",
     "completed_month_momentum": 0.03957784687513133,
@@ -1921,6 +1921,12 @@
       "close": 3.640000104904175,
       "volume": 25251976.0,
       "return": 0.025352155999091686
+    },
+    {
+      "date": "2026-12-23",
+      "close": 3.490000009536743,
+      "volume": 17346565.0,
+      "return": -0.04120881622100403
     }
   ],
   "monthly_history": [
@@ -2083,14 +2089,14 @@
     {
       "month": "2026-12",
       "is_current": true,
-      "momentum": -0.07614210535427002,
-      "fip": 0.0,
+      "momentum": -0.11421319554904963,
+      "fip": -0.058823529411764705,
       "positive": 8,
-      "negative": 8,
+      "negative": 9,
       "flat": 0,
-      "classified_returns": 16,
-      "sessions": 16,
-      "expected_sessions": 16,
+      "classified_returns": 17,
+      "sessions": 17,
+      "expected_sessions": 17,
       "session_gap": 0
     }
   ],

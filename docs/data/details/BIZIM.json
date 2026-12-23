@@ -7,24 +7,24 @@
     "industry": "PERAKENDE TİCARET",
     "is_viop": false,
     "viop_source": "BIST_VIOP_UNDERLYINGS",
-    "viop_as_of": "2026-12-22",
+    "viop_as_of": "2026-12-23",
     "first_trade_date": "2011-02-03"
   },
   "snapshot": {
-    "as_of": "2026-12-22",
+    "as_of": "2026-12-23",
     "observations": 252,
-    "momentum_12_1": -0.47001498569774613,
+    "momentum_12_1": -0.463573626838795,
     "fip_12_1": -0.18614718614718614,
-    "momentum_252": -0.5539730328930427,
-    "momentum_126": -0.5401854712356265,
-    "momentum_63": -0.43601898562139363,
-    "momentum_21": -0.15841588899608916,
+    "momentum_252": -0.554831300205487,
+    "momentum_126": -0.5499999999999996,
+    "momentum_63": -0.43640779409301556,
+    "momentum_21": -0.17012152633156863,
     "fip_252": -0.1865079365079365,
     "fip_126": -0.31746031746031744,
     "fip_63": -0.3968253968253968,
     "fip_21": -0.19047619047619047,
-    "atr14_percent": 3.7847301167844924,
-    "delta_momentum_21_63": 0.27760309662530447,
+    "atr14_percent": 3.903640490573739,
+    "delta_momentum_21_63": 0.2662862677614469,
     "delta_fip_21_63": 0.20634920634920634,
     "completed_month": "2026-11",
     "completed_month_momentum": -0.10812627979855893,
@@ -1921,6 +1921,12 @@
       "close": 11.899999618530273,
       "volume": 305623.0,
       "return": -0.06299214194879221
+    },
+    {
+      "date": "2026-12-23",
+      "close": 11.609999656677246,
+      "volume": 148789.0,
+      "return": -0.02436974547473514
     }
   ],
   "monthly_history": [
@@ -2083,14 +2089,14 @@
     {
       "month": "2026-12",
       "is_current": true,
-      "momentum": -0.10391569137573242,
-      "fip": -0.1875,
+      "momentum": -0.12575303790080983,
+      "fip": -0.23529411764705882,
       "positive": 6,
-      "negative": 9,
+      "negative": 10,
       "flat": 1,
-      "classified_returns": 16,
-      "sessions": 16,
-      "expected_sessions": 16,
+      "classified_returns": 17,
+      "sessions": 17,
+      "expected_sessions": 17,
       "session_gap": 0
     }
   ],

@@ -7,24 +7,24 @@
     "industry": "PERAKENDE TİCARET",
     "is_viop": false,
     "viop_source": "BIST_VIOP_UNDERLYINGS",
-    "viop_as_of": "2026-12-22",
+    "viop_as_of": "2026-12-23",
     "first_trade_date": "2011-06-01"
   },
   "snapshot": {
-    "as_of": "2026-12-22",
+    "as_of": "2026-12-23",
     "observations": 252,
-    "momentum_12_1": -0.3614907149441463,
+    "momentum_12_1": -0.3605527477142053,
     "fip_12_1": 0.030303030303030304,
-    "momentum_252": -0.44596274130773206,
-    "momentum_126": -0.4541003676256865,
-    "momentum_63": -0.2688524413320267,
-    "momentum_21": -0.13229568988365825,
+    "momentum_252": -0.4673367147237837,
+    "momentum_126": -0.4928229730569883,
+    "momentum_63": -0.2442068324048322,
+    "momentum_21": -0.166994176029163,
     "fip_252": 0.0,
-    "fip_126": -0.0873015873015873,
+    "fip_126": -0.10317460317460317,
     "fip_63": -0.1746031746031746,
     "fip_21": -0.3333333333333333,
-    "atr14_percent": 5.662854117606095,
-    "delta_momentum_21_63": 0.13655675144836843,
+    "atr14_percent": 5.952363612943923,
+    "delta_momentum_21_63": 0.07721265637566921,
     "delta_fip_21_63": -0.15873015873015872,
     "completed_month": "2026-11",
     "completed_month_momentum": -0.04727272727272691,
@@ -1921,6 +1921,12 @@
       "close": 4.460000038146973,
       "volume": 1275290.0,
       "return": -0.040860226521231
+    },
+    {
+      "date": "2026-12-23",
+      "close": 4.239999771118164,
+      "volume": 2217038.0,
+      "return": -0.04932741371011595
     }
   ],
   "monthly_history": [
@@ -2083,14 +2089,14 @@
     {
       "month": "2026-12",
       "is_current": true,
-      "momentum": -0.14885495455210473,
-      "fip": -0.375,
+      "momentum": -0.19083973833622847,
+      "fip": -0.4117647058823529,
       "positive": 5,
-      "negative": 11,
+      "negative": 12,
       "flat": 0,
-      "classified_returns": 16,
-      "sessions": 16,
-      "expected_sessions": 16,
+      "classified_returns": 17,
+      "sessions": 17,
+      "expected_sessions": 17,
       "session_gap": 0
     }
   ],

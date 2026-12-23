@@ -7,24 +7,24 @@
     "industry": "BİLİŞİM",
     "is_viop": false,
     "viop_source": "BIST_VIOP_UNDERLYINGS",
-    "viop_as_of": "2026-12-22",
+    "viop_as_of": "2026-12-23",
     "first_trade_date": "2023-06-14"
   },
   "snapshot": {
-    "as_of": "2026-12-22",
+    "as_of": "2026-12-23",
     "observations": 252,
-    "momentum_12_1": 0.05918622863216427,
+    "momentum_12_1": 0.024691358024690357,
     "fip_12_1": 0.04329004329004329,
-    "momentum_252": -0.03884095666024334,
-    "momentum_126": -0.1703033583791863,
-    "momentum_63": -0.21579481135171008,
-    "momentum_21": -0.09254952778134251,
+    "momentum_252": -0.050000037676023124,
+    "momentum_126": -0.17963758587745338,
+    "momentum_63": -0.18485174041923047,
+    "momentum_21": -0.07289160303322617,
     "fip_252": -0.04365079365079365,
     "fip_126": -0.047619047619047616,
     "fip_63": -0.1111111111111111,
     "fip_21": -0.047619047619047616,
-    "atr14_percent": 4.367590976250609,
-    "delta_momentum_21_63": 0.12324528357036757,
+    "atr14_percent": 4.280050289660203,
+    "delta_momentum_21_63": 0.1119601373860043,
     "delta_fip_21_63": 0.06349206349206349,
     "completed_month": "2026-11",
     "completed_month_momentum": 0.12876712328767148,
@@ -1921,6 +1921,12 @@
       "close": 77.94999694824219,
       "volume": 305835.0,
       "return": -0.0256250381469727
+    },
+    {
+      "date": "2026-12-23",
+      "close": 76.94999694824219,
+      "volume": 284782.0,
+      "return": -0.012828736871715152
     }
   ],
   "monthly_history": [
@@ -2083,14 +2089,14 @@
     {
       "month": "2026-12",
       "is_current": true,
-      "momentum": -0.05400489140482745,
-      "fip": 0.0,
+      "momentum": -0.06614081373492453,
+      "fip": -0.058823529411764705,
       "positive": 7,
-      "negative": 7,
+      "negative": 8,
       "flat": 2,
-      "classified_returns": 16,
-      "sessions": 16,
-      "expected_sessions": 16,
+      "classified_returns": 17,
+      "sessions": 17,
+      "expected_sessions": 17,
       "session_gap": 0
     }
   ],

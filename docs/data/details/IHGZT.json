@@ -7,24 +7,24 @@
     "industry": "YAYIMCILIK",
     "is_viop": false,
     "viop_source": "BIST_VIOP_UNDERLYINGS",
-    "viop_as_of": "2026-12-22",
+    "viop_as_of": "2026-12-23",
     "first_trade_date": "2010-06-14"
   },
   "snapshot": {
-    "as_of": "2026-12-22",
+    "as_of": "2026-12-23",
     "observations": 252,
-    "momentum_12_1": -0.4850299183202198,
+    "momentum_12_1": -0.49693251825383133,
     "fip_12_1": -0.14285714285714285,
-    "momentum_252": -0.5748503013246866,
-    "momentum_126": -0.47407409925683197,
-    "momentum_63": -0.3425926385838287,
-    "momentum_21": -0.17441864333454415,
+    "momentum_252": -0.5705521532964186,
+    "momentum_126": -0.4852941318263643,
+    "momentum_63": -0.30693069832802455,
+    "momentum_21": -0.14634147050620383,
     "fip_252": -0.15873015873015872,
-    "fip_126": -0.21428571428571427,
+    "fip_126": -0.23015873015873015,
     "fip_63": -0.23809523809523808,
     "fip_21": -0.3333333333333333,
-    "atr14_percent": 4.931512099242141,
-    "delta_momentum_21_63": 0.16817399524928456,
+    "atr14_percent": 4.950801955623031,
+    "delta_momentum_21_63": 0.16058922782182072,
     "delta_fip_21_63": -0.09523809523809523,
     "completed_month": "2026-11",
     "completed_month_momentum": 0.1232876418835458,
@@ -1921,6 +1921,12 @@
       "close": 0.7099999785423279,
       "volume": 8903637.0,
       "return": -0.05333336194356286
+    },
+    {
+      "date": "2026-12-23",
+      "close": 0.699999988079071,
+      "volume": 5566493.0,
+      "return": -0.014084494035883521
     }
   ],
   "monthly_history": [
@@ -2083,14 +2089,14 @@
     {
       "month": "2026-12",
       "is_current": true,
-      "momentum": -0.13414636763130727,
-      "fip": -0.5,
+      "momentum": -0.1463414779523522,
+      "fip": -0.5294117647058824,
       "positive": 3,
-      "negative": 11,
+      "negative": 12,
       "flat": 2,
-      "classified_returns": 16,
-      "sessions": 16,
-      "expected_sessions": 16,
+      "classified_returns": 17,
+      "sessions": 17,
+      "expected_sessions": 17,
       "session_gap": 0
     }
   ],

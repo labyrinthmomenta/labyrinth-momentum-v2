@@ -7,24 +7,24 @@
     "industry": "PERAKENDE TİCARET",
     "is_viop": true,
     "viop_source": "BIST_VIOP_UNDERLYINGS",
-    "viop_as_of": "2026-12-22",
+    "viop_as_of": "2026-12-23",
     "first_trade_date": "2005-07-15"
   },
   "snapshot": {
-    "as_of": "2026-12-22",
+    "as_of": "2026-12-23",
     "observations": 252,
-    "momentum_12_1": 0.3463636363636342,
+    "momentum_12_1": 0.3629629629629618,
     "fip_12_1": -0.03896103896103896,
-    "momentum_252": 0.4236363636363609,
-    "momentum_126": 0.04260985352862812,
-    "momentum_63": -0.09740634005763771,
-    "momentum_21": 0.05739365293720389,
+    "momentum_252": 0.44537037037036886,
+    "momentum_126": 0.04205607476635498,
+    "momentum_63": -0.07687758722649396,
+    "momentum_21": 0.060461956521739246,
     "fip_252": -0.04365079365079365,
     "fip_126": -0.007936507936507936,
     "fip_63": -0.07936507936507936,
     "fip_21": -0.09523809523809523,
-    "atr14_percent": 2.6415188941191583,
-    "delta_momentum_21_63": 0.1547999929948416,
+    "atr14_percent": 2.565939491651012,
+    "delta_momentum_21_63": 0.1373395437482332,
     "delta_fip_21_63": -0.015873015873015872,
     "completed_month": "2026-11",
     "completed_month_momentum": 0.06690647482014356,
@@ -1921,6 +1921,12 @@
       "close": 391.5,
       "volume": 7789165.0,
       "return": -0.015713387806411072
+    },
+    {
+      "date": "2026-12-23",
+      "close": 390.25,
+      "volume": 6618691.0,
+      "return": -0.0031928480204341803
     }
   ],
   "monthly_history": [
@@ -2083,14 +2089,14 @@
     {
       "month": "2026-12",
       "is_current": true,
-      "momentum": 0.055967633175994624,
-      "fip": -0.125,
+      "momentum": 0.052596089008766,
+      "fip": -0.058823529411764705,
       "positive": 9,
-      "negative": 7,
+      "negative": 8,
       "flat": 0,
-      "classified_returns": 16,
-      "sessions": 16,
-      "expected_sessions": 16,
+      "classified_returns": 17,
+      "sessions": 17,
+      "expected_sessions": 17,
       "session_gap": 0
     }
   ],

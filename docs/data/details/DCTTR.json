@@ -7,24 +7,24 @@
     "industry": "TOPTAN TİCARET",
     "is_viop": false,
     "viop_source": "BIST_VIOP_UNDERLYINGS",
-    "viop_as_of": "2026-12-22",
+    "viop_as_of": "2026-12-23",
     "first_trade_date": "2024-07-31"
   },
   "snapshot": {
-    "as_of": "2026-12-22",
+    "as_of": "2026-12-23",
     "observations": 252,
-    "momentum_12_1": -0.6284194227385682,
+    "momentum_12_1": -0.6261574200549969,
     "fip_12_1": -0.03896103896103896,
-    "momentum_252": -0.6398175891183719,
-    "momentum_126": -0.7441295556094039,
-    "momentum_63": -0.18134710577440505,
-    "momentum_21": -0.030674817461689097,
+    "momentum_252": -0.649305572802269,
+    "momentum_126": -0.7562349238134694,
+    "momentum_63": -0.14887639885071557,
+    "momentum_21": -0.061919519041082616,
     "fip_252": -0.03968253968253968,
-    "fip_126": -0.2222222222222222,
+    "fip_126": -0.23809523809523808,
     "fip_63": -0.14285714285714285,
     "fip_21": -0.047619047619047616,
-    "atr14_percent": 5.964408089248476,
-    "delta_momentum_21_63": 0.15067228831271595,
+    "atr14_percent": 6.082458868954242,
+    "delta_momentum_21_63": 0.08695687980963296,
     "delta_fip_21_63": 0.09523809523809523,
     "completed_month": "2026-11",
     "completed_month_momentum": -0.20052081546358058,
@@ -1921,6 +1921,12 @@
       "close": 3.1600000858306885,
       "volume": 7985827.0,
       "return": -0.006289302046118661
+    },
+    {
+      "date": "2026-12-23",
+      "close": 3.0299999713897705,
+      "volume": 4209173.0,
+      "return": -0.04113927560440056
     }
   ],
   "monthly_history": [
@@ -2083,14 +2089,14 @@
     {
       "month": "2026-12",
       "is_current": true,
-      "momentum": 0.02931598886993103,
-      "fip": -0.125,
+      "momentum": -0.013029325280205173,
+      "fip": 0.058823529411764705,
       "positive": 9,
-      "negative": 7,
+      "negative": 8,
       "flat": 0,
-      "classified_returns": 16,
-      "sessions": 16,
-      "expected_sessions": 16,
+      "classified_returns": 17,
+      "sessions": 17,
+      "expected_sessions": 17,
       "session_gap": 0
     }
   ],
