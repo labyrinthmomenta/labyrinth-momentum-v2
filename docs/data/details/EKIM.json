@@ -7,24 +7,24 @@
     "industry": "KİRALAMA VE LEASING FAALİYETLERİ",
     "is_viop": false,
     "viop_source": "BIST_VIOP_UNDERLYINGS",
-    "viop_as_of": "2026-12-23",
+    "viop_as_of": "2026-12-24",
     "first_trade_date": "2026-07-09"
   },
   "snapshot": {
-    "as_of": "2026-12-23",
-    "observations": 117,
+    "as_of": "2026-12-24",
+    "observations": 118,
     "momentum_12_1": null,
     "fip_12_1": null,
     "momentum_252": null,
     "momentum_126": null,
-    "momentum_63": -0.011627877749298632,
-    "momentum_21": -0.14025623293369893,
+    "momentum_63": 0.011538432194636794,
+    "momentum_21": -0.09869777374897426,
     "fip_252": null,
     "fip_126": null,
-    "fip_63": -0.047619047619047616,
-    "fip_21": -0.23809523809523808,
-    "atr14_percent": 5.432290515511149,
-    "delta_momentum_21_63": -0.1286283551844003,
+    "fip_63": 0.047619047619047616,
+    "fip_21": -0.14285714285714285,
+    "atr14_percent": 5.129832364913437,
+    "delta_momentum_21_63": -0.11023620594361105,
     "delta_fip_21_63": -0.19047619047619047,
     "completed_month": "2026-11",
     "completed_month_momentum": 0.08187132089466931,
@@ -739,6 +739,12 @@
       "close": 12.75,
       "volume": 2416113.0,
       "return": -0.02148885178122284
+    },
+    {
+      "date": "2026-12-24",
+      "close": 13.149999618530273,
+      "volume": 2157983.0,
+      "return": 0.0313725191004135
     }
   ],
   "monthly_history": [
@@ -810,14 +816,14 @@
     {
       "month": "2026-12",
       "is_current": true,
-      "momentum": -0.1385135135135135,
-      "fip": -0.29411764705882354,
-      "positive": 6,
+      "momentum": -0.11148651226146811,
+      "fip": -0.2222222222222222,
+      "positive": 7,
       "negative": 11,
       "flat": 0,
-      "classified_returns": 17,
-      "sessions": 17,
-      "expected_sessions": 17,
+      "classified_returns": 18,
+      "sessions": 18,
+      "expected_sessions": 18,
       "session_gap": 0
     }
   ],
