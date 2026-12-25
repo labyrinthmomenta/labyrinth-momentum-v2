@@ -7,25 +7,25 @@
     "industry": "KİRALAMA VE LEASING FAALİYETLERİ",
     "is_viop": false,
     "viop_source": "BIST_VIOP_UNDERLYINGS",
-    "viop_as_of": "2026-12-24",
+    "viop_as_of": "2026-12-25",
     "first_trade_date": "2026-07-09"
   },
   "snapshot": {
-    "as_of": "2026-12-24",
-    "observations": 118,
+    "as_of": "2026-12-25",
+    "observations": 119,
     "momentum_12_1": null,
     "fip_12_1": null,
     "momentum_252": null,
     "momentum_126": null,
-    "momentum_63": 0.011538432194636794,
-    "momentum_21": -0.09869777374897426,
+    "momentum_63": 0.08173482190310732,
+    "momentum_21": -0.11948400067229814,
     "fip_252": null,
     "fip_126": null,
     "fip_63": 0.047619047619047616,
-    "fip_21": -0.14285714285714285,
-    "atr14_percent": 5.129832364913437,
-    "delta_momentum_21_63": -0.11023620594361105,
-    "delta_fip_21_63": -0.19047619047619047,
+    "fip_21": -0.23809523809523808,
+    "atr14_percent": 5.049811959933872,
+    "delta_momentum_21_63": -0.20121882257540546,
+    "delta_fip_21_63": -0.2857142857142857,
     "completed_month": "2026-11",
     "completed_month_momentum": 0.08187132089466931,
     "completed_month_fip": -0.14285714285714285,
@@ -745,6 +745,12 @@
       "close": 13.149999618530273,
       "volume": 2157983.0,
       "return": 0.0313725191004135
+    },
+    {
+      "date": "2026-12-25",
+      "close": 12.970000267028809,
+      "volume": 1452812.0,
+      "return": -0.013688164009360126
     }
   ],
   "monthly_history": [
@@ -816,14 +822,14 @@
     {
       "month": "2026-12",
       "is_current": true,
-      "momentum": -0.11148651226146811,
-      "fip": -0.2222222222222222,
+      "momentum": -0.12364863060616171,
+      "fip": -0.2631578947368421,
       "positive": 7,
-      "negative": 11,
+      "negative": 12,
       "flat": 0,
-      "classified_returns": 18,
-      "sessions": 18,
-      "expected_sessions": 18,
+      "classified_returns": 19,
+      "sessions": 19,
+      "expected_sessions": 19,
       "session_gap": 0
     }
   ],

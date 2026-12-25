@@ -7,24 +7,24 @@
     "industry": "TOPTAN TİCARET",
     "is_viop": false,
     "viop_source": "BIST_VIOP_UNDERLYINGS",
-    "viop_as_of": "2026-12-24",
+    "viop_as_of": "2026-12-25",
     "first_trade_date": "1998-08-20"
   },
   "snapshot": {
-    "as_of": "2026-12-24",
+    "as_of": "2026-12-25",
     "observations": 252,
-    "momentum_12_1": -0.66025641025641,
+    "momentum_12_1": -0.6603896153437623,
     "fip_12_1": -0.22077922077922077,
-    "momentum_252": -0.5769230769230766,
-    "momentum_126": -0.514348764060486,
-    "momentum_63": -0.41018767560305813,
-    "momentum_21": 0.24528301886792447,
+    "momentum_252": -0.5905844205385675,
+    "momentum_126": -0.5593990457872414,
+    "momentum_63": -0.3745039947599387,
+    "momentum_21": 0.205544936076832,
     "fip_252": -0.21428571428571427,
-    "fip_126": -0.20634920634920634,
+    "fip_126": -0.2222222222222222,
     "fip_63": -0.2698412698412698,
     "fip_21": 0.14285714285714285,
-    "atr14_percent": 8.253192254462956,
-    "delta_momentum_21_63": 0.6554706944709826,
+    "atr14_percent": 8.373443856092942,
+    "delta_momentum_21_63": 0.5800489308367707,
     "delta_fip_21_63": 0.4126984126984127,
     "completed_month": "2026-11",
     "completed_month_momentum": -0.33234101513892755,
@@ -1933,6 +1933,12 @@
       "close": 66.0,
       "volume": 41757.0,
       "return": 0.01694912863264686
+    },
+    {
+      "date": "2026-12-25",
+      "close": 63.04999923706055,
+      "volume": 45030.0,
+      "return": -0.04469698125665833
     }
   ],
   "monthly_history": [
@@ -2095,14 +2101,14 @@
     {
       "month": "2026-12",
       "is_current": true,
-      "momentum": 0.33765707336846384,
-      "fip": 0.0,
+      "momentum": 0.2778678402322772,
+      "fip": 0.05263157894736842,
       "positive": 9,
-      "negative": 9,
+      "negative": 10,
       "flat": 0,
-      "classified_returns": 18,
-      "sessions": 18,
-      "expected_sessions": 18,
+      "classified_returns": 19,
+      "sessions": 19,
+      "expected_sessions": 19,
       "session_gap": 0
     }
   ],

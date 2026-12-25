@@ -7,24 +7,24 @@
     "industry": "PERAKENDE TİCARET",
     "is_viop": false,
     "viop_source": "BIST_VIOP_UNDERLYINGS",
-    "viop_as_of": "2026-12-24",
+    "viop_as_of": "2026-12-25",
     "first_trade_date": "2021-11-12"
   },
   "snapshot": {
-    "as_of": "2026-12-24",
+    "as_of": "2026-12-25",
     "observations": 252,
-    "momentum_12_1": 1.0080758726968804,
+    "momentum_12_1": 0.994709188199445,
     "fip_12_1": -0.04329004329004329,
-    "momentum_252": 1.024846663388776,
-    "momentum_126": 0.026398216667462338,
-    "momentum_63": -0.07499995000900561,
-    "momentum_21": 0.008351671826708262,
+    "momentum_252": 1.0347457918335903,
+    "momentum_126": 0.008822265649157668,
+    "momentum_63": -0.0078090413789572155,
+    "momentum_21": 0.020071398813921837,
     "fip_252": -0.03571428571428571,
-    "fip_126": 0.047619047619047616,
+    "fip_126": 0.06349206349206349,
     "fip_63": -0.07936507936507936,
     "fip_21": 0.047619047619047616,
-    "atr14_percent": 3.888875100354923,
-    "delta_momentum_21_63": 0.08335162183571387,
+    "atr14_percent": 3.7658199273951256,
+    "delta_momentum_21_63": 0.027880440192879052,
     "delta_fip_21_63": 0.12698412698412698,
     "completed_month": "2026-11",
     "completed_month_momentum": -0.19854943287246563,
@@ -1933,6 +1933,12 @@
       "close": 45.880001068115234,
       "volume": 1064957.0,
       "return": 0.014595308040592059
+    },
+    {
+      "date": "2026-12-25",
+      "close": 45.7400016784668,
+      "volume": 636215.0,
+      "return": -0.0030514251610541665
     }
   ],
   "monthly_history": [
@@ -2095,14 +2101,14 @@
     {
       "month": "2026-12",
       "is_current": true,
-      "momentum": 0.0380090739392589,
-      "fip": -0.1111111111111111,
+      "momentum": 0.034841666933638216,
+      "fip": -0.05263157894736842,
       "positive": 10,
-      "negative": 8,
+      "negative": 9,
       "flat": 0,
-      "classified_returns": 18,
-      "sessions": 18,
-      "expected_sessions": 18,
+      "classified_returns": 19,
+      "sessions": 19,
+      "expected_sessions": 19,
       "session_gap": 0
     }
   ],
