@@ -7,25 +7,25 @@
     "industry": "GAYRİMENKUL YATIRIM ORTAKLIKLARI",
     "is_viop": false,
     "viop_source": "BIST_VIOP_UNDERLYINGS",
-    "viop_as_of": "2026-12-25",
+    "viop_as_of": "2026-12-29",
     "first_trade_date": "2005-04-15"
   },
   "snapshot": {
-    "as_of": "2026-12-25",
+    "as_of": "2026-12-29",
     "observations": 252,
-    "momentum_12_1": -0.08169438577373123,
+    "momentum_12_1": -0.09504551446765419,
     "fip_12_1": -0.08658008658008658,
-    "momentum_252": -0.1235501745988653,
-    "momentum_126": -0.2827073839754254,
-    "momentum_63": -0.1983394806029336,
-    "momentum_21": -0.04557936723538414,
-    "fip_252": -0.07539682539682539,
+    "momentum_252": -0.08948434165153385,
+    "momentum_126": -0.2737903225806452,
+    "momentum_63": -0.1378649819911223,
+    "momentum_21": 0.0061452513966480105,
+    "fip_252": -0.06746031746031746,
     "fip_126": -0.12698412698412698,
-    "fip_63": -0.031746031746031744,
-    "fip_21": 0.047619047619047616,
-    "atr14_percent": 2.848655304267711,
-    "delta_momentum_21_63": 0.15276011336754947,
-    "delta_fip_21_63": 0.07936507936507936,
+    "fip_63": 0.015873015873015872,
+    "fip_21": -0.14285714285714285,
+    "atr14_percent": 3.07684163253299,
+    "delta_momentum_21_63": 0.1440102333877703,
+    "delta_fip_21_63": -0.15873015873015872,
     "completed_month": "2026-11",
     "completed_month_momentum": 0.014739264135356311,
     "completed_month_fip": -0.047619047619047616,
@@ -1939,6 +1939,18 @@
       "close": 173.8000030517578,
       "volume": 5199.0,
       "return": 0.005205374129812146
+    },
+    {
+      "date": "2026-12-28",
+      "close": 178.5,
+      "volume": 28181.0,
+      "return": 0.027042559641627495
+    },
+    {
+      "date": "2026-12-29",
+      "close": 180.1,
+      "volume": 15747.0,
+      "return": 0.008963585434173638
     }
   ],
   "monthly_history": [
@@ -2101,14 +2113,14 @@
     {
       "month": "2026-12",
       "is_current": true,
-      "momentum": -0.029050262280682748,
-      "fip": 0.05263157894736842,
-      "positive": 10,
+      "momentum": 0.0061452513966480105,
+      "fip": -0.14285714285714285,
+      "positive": 12,
       "negative": 9,
       "flat": 0,
-      "classified_returns": 19,
-      "sessions": 19,
-      "expected_sessions": 19,
+      "classified_returns": 21,
+      "sessions": 21,
+      "expected_sessions": 21,
       "session_gap": 0
     }
   ],

@@ -7,25 +7,25 @@
     "industry": "METAL EŞYA MAKİNE ELEKTRİKLİ CİHAZLAR VE ULAŞIM ARAÇLARI",
     "is_viop": false,
     "viop_source": "BIST_VIOP_UNDERLYINGS",
-    "viop_as_of": "2026-12-25",
+    "viop_as_of": "2026-12-29",
     "first_trade_date": "2014-11-21"
   },
   "snapshot": {
-    "as_of": "2026-12-25",
+    "as_of": "2026-12-29",
     "observations": 252,
-    "momentum_12_1": -0.22012578616352174,
+    "momentum_12_1": -0.24574667736736977,
     "fip_12_1": -0.09956709956709957,
-    "momentum_252": -0.32830186759900726,
-    "momentum_126": -0.6428093543419471,
-    "momentum_63": -0.3140654775525765,
-    "momentum_21": -0.13870965280840475,
-    "fip_252": -0.09523809523809523,
+    "momentum_252": -0.360428469112682,
+    "momentum_126": -0.6435469710272164,
+    "momentum_63": -0.24981524234576613,
+    "momentum_21": -0.1520467836257312,
+    "fip_252": -0.10317460317460317,
     "fip_126": -0.23015873015873015,
     "fip_63": -0.23809523809523808,
-    "fip_21": -0.047619047619047616,
-    "atr14_percent": 7.141135433803923,
-    "delta_momentum_21_63": 0.17535582474417177,
-    "delta_fip_21_63": 0.19047619047619047,
+    "fip_21": -0.14285714285714285,
+    "atr14_percent": 7.53904611818396,
+    "delta_momentum_21_63": 0.09776845872003492,
+    "delta_fip_21_63": 0.09523809523809523,
     "completed_month": "2026-11",
     "completed_month_momentum": -0.09180578734134115,
     "completed_month_fip": -0.14285714285714285,
@@ -1939,6 +1939,18 @@
       "close": 106.80000305175781,
       "volume": 76173.0,
       "return": -0.02018345824075396
+    },
+    {
+      "date": "2026-12-28",
+      "close": 104.4000015258789,
+      "volume": 249597.0,
+      "return": -0.022471923757490964
+    },
+    {
+      "date": "2026-12-29",
+      "close": 101.5,
+      "volume": 537647.0,
+      "return": -0.027777791987484313
     }
   ],
   "monthly_history": [
@@ -2101,14 +2113,14 @@
     {
       "month": "2026-12",
       "is_current": true,
-      "momentum": -0.10776939806384467,
-      "fip": -0.05263157894736842,
+      "momentum": -0.1520467836257312,
+      "fip": -0.14285714285714285,
       "positive": 9,
-      "negative": 10,
+      "negative": 12,
       "flat": 0,
-      "classified_returns": 19,
-      "sessions": 19,
-      "expected_sessions": 19,
+      "classified_returns": 21,
+      "sessions": 21,
+      "expected_sessions": 21,
       "session_gap": 0
     }
   ],

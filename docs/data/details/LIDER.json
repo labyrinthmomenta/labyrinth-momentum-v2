@@ -7,25 +7,25 @@
     "industry": "KİRALAMA VE LEASING FAALİYETLERİ",
     "is_viop": false,
     "viop_source": "BIST_VIOP_UNDERLYINGS",
-    "viop_as_of": "2026-12-25",
+    "viop_as_of": "2026-12-29",
     "first_trade_date": "2022-04-04"
   },
   "snapshot": {
-    "as_of": "2026-12-25",
+    "as_of": "2026-12-29",
     "observations": 252,
-    "momentum_12_1": -0.9146810156746813,
+    "momentum_12_1": -0.9161585346351842,
     "fip_12_1": 0.004329004329004329,
-    "momentum_252": -0.9325134564099462,
-    "momentum_126": -0.9501136378808456,
-    "momentum_63": -0.4780023845260274,
-    "momentum_21": -0.20900906024936117,
+    "momentum_252": -0.9384146327138444,
+    "momentum_126": -0.9570669493569539,
+    "momentum_63": -0.437325891839915,
+    "momentum_21": -0.26545454545454594,
     "fip_252": 0.0,
-    "fip_126": -0.15873015873015872,
-    "fip_63": -0.1111111111111111,
+    "fip_126": -0.1746031746031746,
+    "fip_63": -0.07936507936507936,
     "fip_21": -0.047619047619047616,
-    "atr14_percent": 13.00796257921251,
-    "delta_momentum_21_63": 0.2689933242766662,
-    "delta_fip_21_63": 0.06349206349206349,
+    "atr14_percent": 13.372319022790247,
+    "delta_momentum_21_63": 0.17187134638536905,
+    "delta_fip_21_63": 0.031746031746031744,
     "completed_month": "2026-11",
     "completed_month_momentum": -0.269588333764471,
     "completed_month_fip": -0.14285714285714285,
@@ -1939,6 +1939,18 @@
       "close": 4.389999866485596,
       "volume": 12712962.0,
       "return": -0.03090515161999896
+    },
+    {
+      "date": "2026-12-28",
+      "close": 4.0,
+      "volume": 24647459.0,
+      "return": -0.08883824108127114
+    },
+    {
+      "date": "2026-12-29",
+      "close": 4.04,
+      "volume": 11876679.0,
+      "return": 0.010000000000000009
     }
   ],
   "monthly_history": [
@@ -2101,14 +2113,14 @@
     {
       "month": "2026-12",
       "is_current": true,
-      "momentum": -0.20181820609352874,
-      "fip": -0.05263157894736842,
-      "positive": 9,
-      "negative": 10,
+      "momentum": -0.26545454545454594,
+      "fip": -0.047619047619047616,
+      "positive": 10,
+      "negative": 11,
       "flat": 0,
-      "classified_returns": 19,
-      "sessions": 19,
-      "expected_sessions": 19,
+      "classified_returns": 21,
+      "sessions": 21,
+      "expected_sessions": 21,
       "session_gap": 0
     }
   ],

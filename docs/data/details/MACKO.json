@@ -7,25 +7,25 @@
     "industry": "SPOR EĞLENCE BOŞ ZAMANLARI DEĞERLENDİRME HİZMETLERİ",
     "is_viop": false,
     "viop_source": "BIST_VIOP_UNDERLYINGS",
-    "viop_as_of": "2026-12-25",
+    "viop_as_of": "2026-12-29",
     "first_trade_date": "2023-01-26"
   },
   "snapshot": {
-    "as_of": "2026-12-25",
+    "as_of": "2026-12-29",
     "observations": 252,
-    "momentum_12_1": -0.38447545425029317,
+    "momentum_12_1": -0.40318551758900634,
     "fip_12_1": -0.09523809523809523,
-    "momentum_252": -0.36567615625638683,
-    "momentum_126": -0.3652912421909231,
-    "momentum_63": -0.1652034907372959,
-    "momentum_21": 0.030541914410592508,
-    "fip_252": -0.08333333333333333,
-    "fip_126": -0.1111111111111111,
+    "momentum_252": -0.3429106902183514,
+    "momentum_126": -0.3631961435536123,
+    "momentum_63": -0.17683879344227293,
+    "momentum_21": 0.10099424385138644,
+    "fip_252": -0.06746031746031746,
+    "fip_126": -0.10317460317460317,
     "fip_63": -0.07936507936507936,
-    "fip_21": -0.047619047619047616,
-    "atr14_percent": 4.779150819346525,
-    "delta_momentum_21_63": 0.1957454051478884,
-    "delta_fip_21_63": 0.031746031746031744,
+    "fip_21": -0.23809523809523808,
+    "atr14_percent": 4.468794385714264,
+    "delta_momentum_21_63": 0.2778330372936594,
+    "delta_fip_21_63": -0.15873015873015872,
     "completed_month": "2026-11",
     "completed_month_momentum": -0.2116336559223293,
     "completed_month_fip": -0.3333333333333333,
@@ -1939,6 +1939,18 @@
       "close": 20.920000076293945,
       "volume": 57873.0,
       "return": -0.00946973271743079
+    },
+    {
+      "date": "2026-12-28",
+      "close": 21.0,
+      "volume": 151403.0,
+      "return": 0.0038240881173183805
+    },
+    {
+      "date": "2026-12-29",
+      "close": 21.04,
+      "volume": 1189681.0,
+      "return": 0.0019047619047618536
     }
   ],
   "monthly_history": [
@@ -2101,14 +2113,14 @@
     {
       "month": "2026-12",
       "is_current": true,
-      "momentum": 0.09471481299288032,
-      "fip": -0.15789473684210525,
-      "positive": 11,
+      "momentum": 0.10099424385138644,
+      "fip": -0.23809523809523808,
+      "positive": 13,
       "negative": 8,
       "flat": 0,
-      "classified_returns": 19,
-      "sessions": 19,
-      "expected_sessions": 19,
+      "classified_returns": 21,
+      "sessions": 21,
+      "expected_sessions": 21,
       "session_gap": 0
     }
   ],

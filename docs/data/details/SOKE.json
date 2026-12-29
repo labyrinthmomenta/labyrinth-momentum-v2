@@ -7,25 +7,25 @@
     "industry": "GIDA, İÇECEK VE TÜTÜN",
     "is_viop": false,
     "viop_source": "BIST_VIOP_UNDERLYINGS",
-    "viop_as_of": "2026-12-25",
+    "viop_as_of": "2026-12-29",
     "first_trade_date": "2023-01-12"
   },
   "snapshot": {
-    "as_of": "2026-12-25",
+    "as_of": "2026-12-29",
     "observations": 252,
-    "momentum_12_1": -0.38601531560820634,
+    "momentum_12_1": -0.3861671379766134,
     "fip_12_1": 0.03463203463203463,
-    "momentum_252": -0.33908042407085137,
-    "momentum_126": -0.5472440814307717,
-    "momentum_63": -0.01988634477900486,
-    "momentum_21": 0.07644309822458872,
+    "momentum_252": -0.3707973010558402,
+    "momentum_126": -0.5774193548387097,
+    "momentum_63": 0.09166666666666723,
+    "momentum_21": 0.025039123630673066,
     "fip_252": 0.04365079365079365,
-    "fip_126": -0.023809523809523808,
-    "fip_63": 0.015873015873015872,
+    "fip_126": -0.03968253968253968,
+    "fip_63": -0.047619047619047616,
     "fip_21": -0.14285714285714285,
-    "atr14_percent": 4.592153192272832,
-    "delta_momentum_21_63": 0.09632944300359358,
-    "delta_fip_21_63": -0.15873015873015872,
+    "atr14_percent": 4.8449210705916315,
+    "delta_momentum_21_63": -0.06662754303599416,
+    "delta_fip_21_63": -0.09523809523809523,
     "completed_month": "2026-11",
     "completed_month_momentum": -0.0644216586560813,
     "completed_month_fip": -0.047619047619047616,
@@ -1939,6 +1939,18 @@
       "close": 6.900000095367432,
       "volume": 4071048.0,
       "return": 0.025260040982488574
+    },
+    {
+      "date": "2026-12-28",
+      "close": 6.460000038146973,
+      "volume": 3390873.0,
+      "return": -0.06376812335348647
+    },
+    {
+      "date": "2026-12-29",
+      "close": 6.55,
+      "volume": 1689272.0,
+      "return": 0.013931882557518316
     }
   ],
   "monthly_history": [
@@ -2101,14 +2113,14 @@
     {
       "month": "2026-12",
       "is_current": true,
-      "momentum": 0.07981222149725076,
-      "fip": -0.15789473684210525,
-      "positive": 10,
-      "negative": 7,
+      "momentum": 0.025039123630673066,
+      "fip": -0.14285714285714285,
+      "positive": 11,
+      "negative": 8,
       "flat": 2,
-      "classified_returns": 19,
-      "sessions": 19,
-      "expected_sessions": 19,
+      "classified_returns": 21,
+      "sessions": 21,
+      "expected_sessions": 21,
       "session_gap": 0
     }
   ],

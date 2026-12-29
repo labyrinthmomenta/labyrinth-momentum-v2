@@ -7,25 +7,25 @@
     "industry": "KİMYA İLAÇ PETROL LASTİK VE PLASTİK ÜRÜNLER",
     "is_viop": true,
     "viop_source": "BIST_VIOP_UNDERLYINGS",
-    "viop_as_of": "2026-12-25",
+    "viop_as_of": "2026-12-29",
     "first_trade_date": "1991-05-30"
   },
   "snapshot": {
-    "as_of": "2026-12-25",
+    "as_of": "2026-12-29",
     "observations": 252,
-    "momentum_12_1": 0.7194148936170195,
-    "fip_12_1": -0.08225108225108226,
-    "momentum_252": 0.8364361702127643,
-    "momentum_126": 0.5175824175824173,
-    "momentum_63": -0.1330822347771493,
-    "momentum_21": 0.06805877803557636,
-    "fip_252": -0.07936507936507936,
+    "momentum_12_1": 0.7936250083877989,
+    "fip_12_1": -0.09090909090909091,
+    "momentum_252": 0.9556995573385036,
+    "momentum_126": 0.5095913068936313,
+    "momentum_63": -0.0378737541528239,
+    "momentum_21": 0.09036144578313254,
+    "fip_252": -0.0873015873015873,
     "fip_126": -0.09523809523809523,
-    "fip_63": -0.07936507936507936,
+    "fip_63": -0.015873015873015872,
     "fip_21": -0.047619047619047616,
-    "atr14_percent": 3.02192946817065,
-    "delta_momentum_21_63": 0.20114101281272567,
-    "delta_fip_21_63": 0.031746031746031744,
+    "atr14_percent": 2.9988058730380907,
+    "delta_momentum_21_63": 0.12823519993595645,
+    "delta_fip_21_63": -0.031746031746031744,
     "completed_month": "2026-11",
     "completed_month_momentum": -0.03347889374090207,
     "completed_month_fip": 0.047619047619047616,
@@ -1939,6 +1939,18 @@
       "close": 345.25,
       "volume": 4480801.0,
       "return": -0.008614501076812608
+    },
+    {
+      "date": "2026-12-28",
+      "close": 351.0,
+      "volume": 13711908.0,
+      "return": 0.016654598117306296
+    },
+    {
+      "date": "2026-12-29",
+      "close": 362.0,
+      "volume": 23486798.0,
+      "return": 0.031339031339031376
     }
   ],
   "monthly_history": [
@@ -2101,14 +2113,14 @@
     {
       "month": "2026-12",
       "is_current": true,
-      "momentum": 0.03990963855421681,
-      "fip": 0.05263157894736842,
-      "positive": 9,
+      "momentum": 0.09036144578313254,
+      "fip": -0.047619047619047616,
+      "positive": 11,
       "negative": 10,
       "flat": 0,
-      "classified_returns": 19,
-      "sessions": 19,
-      "expected_sessions": 19,
+      "classified_returns": 21,
+      "sessions": 21,
+      "expected_sessions": 21,
       "session_gap": 0
     }
   ],

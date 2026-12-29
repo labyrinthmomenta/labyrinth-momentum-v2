@@ -7,24 +7,24 @@
     "industry": "ELEKTRİK GAZ VE BUHAR",
     "is_viop": false,
     "viop_source": "BIST_VIOP_UNDERLYINGS",
-    "viop_as_of": "2026-12-25",
+    "viop_as_of": "2026-12-29",
     "first_trade_date": "2021-11-11"
   },
   "snapshot": {
-    "as_of": "2026-12-25",
+    "as_of": "2026-12-29",
     "observations": 252,
-    "momentum_12_1": -0.2220588010900153,
+    "momentum_12_1": -0.2459016557471534,
     "fip_12_1": -0.03463203463203463,
-    "momentum_252": -0.3455882352941171,
-    "momentum_126": -0.6160483225700071,
-    "momentum_63": -0.548452576134078,
-    "momentum_21": -0.15879019439667863,
-    "fip_252": -0.06746031746031746,
-    "fip_126": -0.25396825396825395,
-    "fip_63": -0.3333333333333333,
-    "fip_21": -0.42857142857142855,
-    "atr14_percent": 4.80957758662846,
-    "delta_momentum_21_63": 0.3896623817373994,
+    "momentum_252": -0.3445474126891138,
+    "momentum_126": -0.6136134453781515,
+    "momentum_63": -0.5271979434447303,
+    "momentum_21": -0.13081285444234425,
+    "fip_252": -0.06349206349206349,
+    "fip_126": -0.24603174603174602,
+    "fip_63": -0.2857142857142857,
+    "fip_21": -0.38095238095238093,
+    "atr14_percent": 4.417673416951291,
+    "delta_momentum_21_63": 0.396385089002386,
     "delta_fip_21_63": -0.09523809523809523,
     "completed_month": "2026-11",
     "completed_month_momentum": -0.24428571428571488,
@@ -1939,6 +1939,18 @@
       "close": 44.5,
       "volume": 553783.0,
       "return": -0.001794567693331861
+    },
+    {
+      "date": "2026-12-28",
+      "close": 44.5,
+      "volume": 753728.0,
+      "return": 0.0
+    },
+    {
+      "date": "2026-12-29",
+      "close": 45.98,
+      "volume": 608507.0,
+      "return": 0.03325842696629211
     }
   ],
   "monthly_history": [
@@ -2101,14 +2113,14 @@
     {
       "month": "2026-12",
       "is_current": true,
-      "momentum": -0.15879017013232533,
-      "fip": -0.47368421052631576,
-      "positive": 5,
+      "momentum": -0.13081285444234425,
+      "fip": -0.38095238095238093,
+      "positive": 6,
       "negative": 14,
-      "flat": 0,
-      "classified_returns": 19,
-      "sessions": 19,
-      "expected_sessions": 19,
+      "flat": 1,
+      "classified_returns": 21,
+      "sessions": 21,
+      "expected_sessions": 21,
       "session_gap": 0
     }
   ],

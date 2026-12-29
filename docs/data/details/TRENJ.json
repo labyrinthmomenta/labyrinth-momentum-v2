@@ -7,25 +7,25 @@
     "industry": "HAM PETROL VE DOĞAL GAZ ÇIKARTILMASI",
     "is_viop": false,
     "viop_source": "BIST_VIOP_UNDERLYINGS",
-    "viop_as_of": "2026-12-25",
+    "viop_as_of": "2026-12-29",
     "first_trade_date": "2000-06-30"
   },
   "snapshot": {
-    "as_of": "2026-12-25",
+    "as_of": "2026-12-29",
     "observations": 252,
-    "momentum_12_1": -0.3105819944351438,
+    "momentum_12_1": -0.26436170212765897,
     "fip_12_1": -0.021645021645021644,
-    "momentum_252": -0.28465610080295145,
-    "momentum_126": -0.21804510282870915,
-    "momentum_63": -0.30808597148746053,
-    "momentum_21": 0.03760547798711844,
-    "fip_252": -0.031746031746031744,
+    "momentum_252": -0.2659574468085102,
+    "momentum_126": -0.23205340932895446,
+    "momentum_63": -0.28012518415814536,
+    "momentum_21": -0.002169197396963529,
+    "fip_252": -0.023809523809523808,
     "fip_126": -0.12698412698412698,
-    "fip_63": -0.1746031746031746,
-    "fip_21": 0.14285714285714285,
-    "atr14_percent": 4.467722763785593,
-    "delta_momentum_21_63": 0.34569144947457897,
-    "delta_fip_21_63": 0.31746031746031744,
+    "fip_63": -0.1111111111111111,
+    "fip_21": -0.047619047619047616,
+    "atr14_percent": 4.269894472703792,
+    "delta_momentum_21_63": 0.27795598676118183,
+    "delta_fip_21_63": 0.06349206349206349,
     "completed_month": "2026-11",
     "completed_month_momentum": 0.013186813186813362,
     "completed_month_fip": -0.047619047619047616,
@@ -1939,6 +1939,18 @@
       "close": 67.5999984741211,
       "volume": 450957.0,
       "return": -0.0029499198913610636
+    },
+    {
+      "date": "2026-12-28",
+      "close": 67.8499984741211,
+      "volume": 628800.0,
+      "return": 0.0036982249355479446
+    },
+    {
+      "date": "2026-12-29",
+      "close": 69.0,
+      "volume": 1030754.0,
+      "return": 0.016949175412546813
     }
   ],
   "monthly_history": [
@@ -2101,14 +2113,14 @@
     {
       "month": "2026-12",
       "is_current": true,
-      "momentum": -0.022415061834836436,
-      "fip": -0.15789473684210525,
-      "positive": 8,
+      "momentum": -0.002169197396963529,
+      "fip": -0.047619047619047616,
+      "positive": 10,
       "negative": 11,
       "flat": 0,
-      "classified_returns": 19,
-      "sessions": 19,
-      "expected_sessions": 19,
+      "classified_returns": 21,
+      "sessions": 21,
+      "expected_sessions": 21,
       "session_gap": 0
     }
   ],

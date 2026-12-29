@@ -7,24 +7,24 @@
     "industry": "BİLİŞİM",
     "is_viop": false,
     "viop_source": "BIST_VIOP_UNDERLYINGS",
-    "viop_as_of": "2026-12-25",
+    "viop_as_of": "2026-12-29",
     "first_trade_date": "2023-06-14"
   },
   "snapshot": {
-    "as_of": "2026-12-25",
+    "as_of": "2026-12-29",
     "observations": 252,
-    "momentum_12_1": 0.039900307972602134,
+    "momentum_12_1": 0.007334925743981424,
     "fip_12_1": 0.04329004329004329,
-    "momentum_252": 0.04364089941622673,
-    "momentum_126": -0.08823535767148794,
-    "momentum_63": -0.09021742447562842,
-    "momentum_21": 0.003597067348616756,
+    "momentum_252": 0.056845926341835495,
+    "momentum_126": -0.10414507772020687,
+    "momentum_63": -0.05673760435683728,
+    "momentum_21": 0.04915048543689382,
     "fip_252": 0.03571428571428571,
-    "fip_126": -0.031746031746031744,
+    "fip_126": -0.047619047619047616,
     "fip_63": -0.07936507936507936,
     "fip_21": -0.047619047619047616,
-    "atr14_percent": 4.212696722736132,
-    "delta_momentum_21_63": 0.09381449182424517,
+    "atr14_percent": 4.341595511715225,
+    "delta_momentum_21_63": 0.1058880897937311,
     "delta_fip_21_63": 0.031746031746031744,
     "completed_month": "2026-11",
     "completed_month_momentum": 0.12876712328767148,
@@ -1939,6 +1939,18 @@
       "close": 83.69999694824219,
       "volume": 932033.0,
       "return": 0.05615138105037465
+    },
+    {
+      "date": "2026-12-28",
+      "close": 82.30000305175781,
+      "volume": 659948.0,
+      "return": -0.016726331511697556
+    },
+    {
+      "date": "2026-12-29",
+      "close": 86.45,
+      "volume": 641109.0,
+      "return": 0.05042523443932678
     }
   ],
   "monthly_history": [
@@ -2101,14 +2113,14 @@
     {
       "month": "2026-12",
       "is_current": true,
-      "momentum": 0.01577666199323091,
-      "fip": -0.05263157894736842,
-      "positive": 9,
-      "negative": 8,
+      "momentum": 0.04915048543689382,
+      "fip": -0.047619047619047616,
+      "positive": 10,
+      "negative": 9,
       "flat": 2,
-      "classified_returns": 19,
-      "sessions": 19,
-      "expected_sessions": 19,
+      "classified_returns": 21,
+      "sessions": 21,
+      "expected_sessions": 21,
       "session_gap": 0
     }
   ],

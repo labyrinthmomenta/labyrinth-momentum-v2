@@ -7,25 +7,25 @@
     "industry": "HOLDİNGLER VE YATIRIM ŞİRKETLERİ",
     "is_viop": false,
     "viop_source": "BIST_VIOP_UNDERLYINGS",
-    "viop_as_of": "2026-12-25",
+    "viop_as_of": "2026-12-29",
     "first_trade_date": "2005-05-09"
   },
   "snapshot": {
-    "as_of": "2026-12-25",
+    "as_of": "2026-12-29",
     "observations": 252,
-    "momentum_12_1": 0.2576178239571023,
-    "fip_12_1": -0.004329004329004329,
-    "momentum_252": 0.5096953546707006,
-    "momentum_126": -0.3944444444444445,
-    "momentum_63": -0.08786610878661172,
-    "momentum_21": 0.20044048828795513,
+    "momentum_12_1": 0.2881943932561961,
+    "fip_12_1": -0.012987012987012988,
+    "momentum_252": 0.3165508736108922,
+    "momentum_126": -0.46969698855893205,
+    "momentum_63": -0.06030562328311073,
+    "momentum_21": 0.022012578616352307,
     "fip_252": -0.03968253968253968,
     "fip_126": -0.007936507936507936,
     "fip_63": 0.20634920634920634,
-    "fip_21": -0.42857142857142855,
-    "atr14_percent": 5.827971811477822,
-    "delta_momentum_21_63": 0.28830659707456685,
-    "delta_fip_21_63": -0.6349206349206349,
+    "fip_21": -0.3333333333333333,
+    "atr14_percent": 7.588981006690693,
+    "delta_momentum_21_63": 0.08231820189946304,
+    "delta_fip_21_63": -0.5396825396825397,
     "completed_month": "2026-11",
     "completed_month_momentum": -0.39013698630137017,
     "completed_month_fip": -0.047619047619047616,
@@ -1939,6 +1939,18 @@
       "close": 54.5,
       "volume": 1148206.0,
       "return": 0.040076305591021155
+    },
+    {
+      "date": "2026-12-28",
+      "close": 49.060001373291016,
+      "volume": 1779526.0,
+      "return": -0.09981648856346759
+    },
+    {
+      "date": "2026-12-29",
+      "close": 45.5,
+      "volume": 1420132.0,
+      "return": -0.07256423305420312
     }
   ],
   "monthly_history": [
@@ -2101,14 +2113,14 @@
     {
       "month": "2026-12",
       "is_current": true,
-      "momentum": 0.2241689128481581,
-      "fip": -0.47368421052631576,
+      "momentum": 0.022012578616352307,
+      "fip": -0.3333333333333333,
       "positive": 14,
-      "negative": 5,
+      "negative": 7,
       "flat": 0,
-      "classified_returns": 19,
-      "sessions": 19,
-      "expected_sessions": 19,
+      "classified_returns": 21,
+      "sessions": 21,
+      "expected_sessions": 21,
       "session_gap": 0
     }
   ],

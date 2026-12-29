@@ -7,24 +7,24 @@
     "industry": "PERAKENDE TİCARET",
     "is_viop": false,
     "viop_source": "BIST_VIOP_UNDERLYINGS",
-    "viop_as_of": "2026-12-25",
+    "viop_as_of": "2026-12-29",
     "first_trade_date": "2017-06-15"
   },
   "snapshot": {
-    "as_of": "2026-12-25",
+    "as_of": "2026-12-29",
     "observations": 252,
-    "momentum_12_1": -0.2515395673182921,
+    "momentum_12_1": -0.2716165648562614,
     "fip_12_1": -0.021645021645021644,
-    "momentum_252": -0.41070586353829064,
-    "momentum_126": -0.3390010742771433,
-    "momentum_63": -0.3333333503693169,
-    "momentum_21": -0.21265826391077336,
+    "momentum_252": -0.398496260010332,
+    "momentum_126": -0.3439261993933044,
+    "momentum_63": -0.30698427309928933,
+    "momentum_21": -0.17419354838709689,
     "fip_252": -0.031746031746031744,
-    "fip_126": -0.023809523809523808,
+    "fip_126": -0.03968253968253968,
     "fip_63": -0.19047619047619047,
     "fip_21": -0.14285714285714285,
-    "atr14_percent": 4.096340915086503,
-    "delta_momentum_21_63": 0.12067508645854352,
+    "atr14_percent": 3.81297171433447,
+    "delta_momentum_21_63": 0.13279072471219244,
     "delta_fip_21_63": 0.047619047619047616,
     "completed_month": "2026-11",
     "completed_month_momentum": -0.07352059628759067,
@@ -1939,6 +1939,18 @@
       "close": 24.8799991607666,
       "volume": 3188438.0,
       "return": -0.012698475892249372
+    },
+    {
+      "date": "2026-12-28",
+      "close": 24.739999771118164,
+      "volume": 5604089.0,
+      "return": -0.005626985304292287
+    },
+    {
+      "date": "2026-12-29",
+      "close": 25.6,
+      "volume": 4390185.0,
+      "return": 0.03476152937906707
     }
   ],
   "monthly_history": [
@@ -2101,14 +2113,14 @@
     {
       "month": "2026-12",
       "is_current": true,
-      "momentum": -0.19741938191075492,
-      "fip": -0.15789473684210525,
-      "positive": 8,
-      "negative": 11,
+      "momentum": -0.17419354838709689,
+      "fip": -0.14285714285714285,
+      "positive": 9,
+      "negative": 12,
       "flat": 0,
-      "classified_returns": 19,
-      "sessions": 19,
-      "expected_sessions": 19,
+      "classified_returns": 21,
+      "sessions": 21,
+      "expected_sessions": 21,
       "session_gap": 0
     }
   ],

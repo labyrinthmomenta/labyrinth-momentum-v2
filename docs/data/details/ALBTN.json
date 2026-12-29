@@ -7,24 +7,24 @@
     "industry": "TAŞ VE TOPRAĞA DAYALI",
     "is_viop": false,
     "viop_source": "BIST_VIOP_UNDERLYINGS",
-    "viop_as_of": "2026-12-25",
+    "viop_as_of": "2026-12-29",
     "first_trade_date": "2026-07-29"
   },
   "snapshot": {
-    "as_of": "2026-12-25",
-    "observations": 106,
+    "as_of": "2026-12-29",
+    "observations": 108,
     "momentum_12_1": null,
     "fip_12_1": null,
     "momentum_252": null,
     "momentum_126": null,
-    "momentum_63": -0.13777374303158585,
-    "momentum_21": -0.06896550104171262,
+    "momentum_63": -0.11875586215351885,
+    "momentum_21": -0.09399224806201512,
     "fip_252": null,
     "fip_126": null,
     "fip_63": -0.20634920634920634,
     "fip_21": -0.14285714285714285,
-    "atr14_percent": 4.566459295619751,
-    "delta_momentum_21_63": 0.06880824198987323,
+    "atr14_percent": 4.3156517099945155,
+    "delta_momentum_21_63": 0.02476361409150374,
     "delta_fip_21_63": 0.06349206349206349,
     "completed_month": "2026-11",
     "completed_month_momentum": 0.06391754669341965,
@@ -673,6 +673,18 @@
       "close": 18.899999618530273,
       "volume": 729403.0,
       "return": -0.010989062538675931
+    },
+    {
+      "date": "2026-12-28",
+      "close": 18.520000457763672,
+      "volume": 1128733.0,
+      "return": -0.020105776107743223
+    },
+    {
+      "date": "2026-12-29",
+      "close": 18.7,
+      "volume": 1597063.0,
+      "return": 0.009719197504710175
     }
   ],
   "monthly_history": [
@@ -744,14 +756,14 @@
     {
       "month": "2026-12",
       "is_current": true,
-      "momentum": -0.08430234406345527,
-      "fip": -0.15789473684210525,
-      "positive": 8,
-      "negative": 11,
+      "momentum": -0.09399224806201512,
+      "fip": -0.14285714285714285,
+      "positive": 9,
+      "negative": 12,
       "flat": 0,
-      "classified_returns": 19,
-      "sessions": 19,
-      "expected_sessions": 19,
+      "classified_returns": 21,
+      "sessions": 21,
+      "expected_sessions": 21,
       "session_gap": 0
     }
   ],

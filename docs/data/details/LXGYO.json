@@ -7,25 +7,25 @@
     "industry": "GAYRİMENKUL YATIRIM ORTAKLIKLARI",
     "is_viop": false,
     "viop_source": "BIST_VIOP_UNDERLYINGS",
-    "viop_as_of": "2026-12-25",
+    "viop_as_of": "2026-12-29",
     "first_trade_date": "2026-03-10"
   },
   "snapshot": {
-    "as_of": "2026-12-25",
-    "observations": 199,
+    "as_of": "2026-12-29",
+    "observations": 201,
     "momentum_12_1": null,
     "fip_12_1": null,
     "momentum_252": null,
-    "momentum_126": -0.5928571340104416,
-    "momentum_63": -0.04999998916279136,
-    "momentum_21": 0.287474358986912,
+    "momentum_126": -0.5936042700210926,
+    "momentum_63": -0.1384180698116545,
+    "momentum_21": 0.2577319587628868,
     "fip_252": null,
-    "fip_126": -0.047619047619047616,
-    "fip_63": 0.031746031746031744,
+    "fip_126": -0.031746031746031744,
+    "fip_63": 0.0,
     "fip_21": -0.2857142857142857,
-    "atr14_percent": 5.386527409552484,
-    "delta_momentum_21_63": 0.33747434814970334,
-    "delta_fip_21_63": -0.31746031746031744,
+    "atr14_percent": 5.831152930031039,
+    "delta_momentum_21_63": 0.3961500285745413,
+    "delta_fip_21_63": -0.2857142857142857,
     "completed_month": "2026-11",
     "completed_month_momentum": -0.04527557621265832,
     "completed_month_fip": -0.047619047619047616,
@@ -1231,6 +1231,18 @@
       "close": 6.269999980926514,
       "volume": 5868700.0,
       "return": 0.05378154317972972
+    },
+    {
+      "date": "2026-12-28",
+      "close": 6.079999923706055,
+      "volume": 7965790.0,
+      "return": -0.030303039521282882
+    },
+    {
+      "date": "2026-12-29",
+      "close": 6.1,
+      "volume": 3718402.0,
+      "return": 0.0032894862738344077
     }
   ],
   "monthly_history": [
@@ -1354,14 +1366,14 @@
     {
       "month": "2026-12",
       "is_current": true,
-      "momentum": 0.29278350122196195,
-      "fip": -0.3157894736842105,
-      "positive": 12,
-      "negative": 6,
+      "momentum": 0.2577319587628868,
+      "fip": -0.2857142857142857,
+      "positive": 13,
+      "negative": 7,
       "flat": 1,
-      "classified_returns": 19,
-      "sessions": 19,
-      "expected_sessions": 19,
+      "classified_returns": 21,
+      "sessions": 21,
+      "expected_sessions": 21,
       "session_gap": 0
     }
   ],

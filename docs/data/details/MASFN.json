@@ -7,25 +7,25 @@
     "industry": "ELEKTRİK GAZ VE BUHAR",
     "is_viop": false,
     "viop_source": "BIST_VIOP_UNDERLYINGS",
-    "viop_as_of": "2026-12-25",
+    "viop_as_of": "2026-12-29",
     "first_trade_date": "2026-07-30"
   },
   "snapshot": {
-    "as_of": "2026-12-25",
-    "observations": 105,
+    "as_of": "2026-12-29",
+    "observations": 107,
     "momentum_12_1": null,
     "fip_12_1": null,
     "momentum_252": null,
     "momentum_126": null,
-    "momentum_63": -0.2755318915806175,
-    "momentum_21": -0.10276682399570147,
+    "momentum_63": -0.22767362340735287,
+    "momentum_21": -0.06412825651302634,
     "fip_252": null,
     "fip_126": null,
-    "fip_63": -0.23809523809523808,
-    "fip_21": -0.3333333333333333,
-    "atr14_percent": 4.659306202045074,
-    "delta_momentum_21_63": 0.17276506758491605,
-    "delta_fip_21_63": -0.09523809523809523,
+    "fip_63": -0.20634920634920634,
+    "fip_21": -0.23809523809523808,
+    "atr14_percent": 4.5942757874352385,
+    "delta_momentum_21_63": 0.16354536689432653,
+    "delta_fip_21_63": -0.031746031746031744,
     "completed_month": "2026-11",
     "completed_month_momentum": -0.05193159998949093,
     "completed_month_fip": -0.23809523809523808,
@@ -667,6 +667,18 @@
       "close": 27.239999771118164,
       "volume": 867011.0,
       "return": -0.004385995488172534
+    },
+    {
+      "date": "2026-12-28",
+      "close": 27.299999237060547,
+      "volume": 1405667.0,
+      "return": 0.002202623584674157
+    },
+    {
+      "date": "2026-12-29",
+      "close": 28.02,
+      "volume": 2446589.0,
+      "return": 0.026373655057177814
     }
   ],
   "monthly_history": [
@@ -738,14 +750,14 @@
     {
       "month": "2026-12",
       "is_current": true,
-      "momentum": -0.09018036836612708,
-      "fip": -0.3684210526315789,
-      "positive": 6,
+      "momentum": -0.06412825651302634,
+      "fip": -0.23809523809523808,
+      "positive": 8,
       "negative": 13,
       "flat": 0,
-      "classified_returns": 19,
-      "sessions": 19,
-      "expected_sessions": 19,
+      "classified_returns": 21,
+      "sessions": 21,
+      "expected_sessions": 21,
       "session_gap": 0
     }
   ],

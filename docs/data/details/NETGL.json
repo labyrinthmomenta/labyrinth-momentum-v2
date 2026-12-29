@@ -7,25 +7,25 @@
     "industry": "KİMYA İLAÇ PETROL LASTİK VE PLASTİK ÜRÜNLER",
     "is_viop": false,
     "viop_source": "BIST_VIOP_UNDERLYINGS",
-    "viop_as_of": "2026-12-25",
+    "viop_as_of": "2026-12-29",
     "first_trade_date": "2026-09-17"
   },
   "snapshot": {
-    "as_of": "2026-12-25",
-    "observations": 70,
+    "as_of": "2026-12-29",
+    "observations": 72,
     "momentum_12_1": null,
     "fip_12_1": null,
     "momentum_252": null,
     "momentum_126": null,
-    "momentum_63": 0.13830839435504538,
-    "momentum_21": 0.6885607999039991,
+    "momentum_63": 0.20135045427445153,
+    "momentum_21": 0.5100308641975309,
     "fip_252": null,
     "fip_126": null,
     "fip_63": -0.07936507936507936,
-    "fip_21": -0.3333333333333333,
-    "atr14_percent": 7.282403888957685,
-    "delta_momentum_21_63": 0.5502524055489537,
-    "delta_fip_21_63": -0.25396825396825395,
+    "fip_21": -0.23809523809523808,
+    "atr14_percent": 8.825204874183912,
+    "delta_momentum_21_63": 0.3086804099230793,
+    "delta_fip_21_63": -0.15873015873015872,
     "completed_month": "2026-11",
     "completed_month_momentum": 0.5301062091402073,
     "completed_month_fip": -0.5238095238095238,
@@ -457,6 +457,18 @@
       "close": 22.8799991607666,
       "volume": 18091678.0,
       "return": 0.07822808205122866
+    },
+    {
+      "date": "2026-12-28",
+      "close": 20.600000381469727,
+      "volume": 24628239.0,
+      "return": -0.0996502999530916
+    },
+    {
+      "date": "2026-12-29",
+      "close": 19.57,
+      "volume": 25055097.0,
+      "return": -0.050000017592050194
     }
   ],
   "monthly_history": [
@@ -502,14 +514,14 @@
     {
       "month": "2026-12",
       "is_current": true,
-      "momentum": 0.7654320340097687,
-      "fip": -0.3684210526315789,
+      "momentum": 0.5100308641975309,
+      "fip": -0.23809523809523808,
       "positive": 13,
-      "negative": 6,
+      "negative": 8,
       "flat": 0,
-      "classified_returns": 19,
-      "sessions": 19,
-      "expected_sessions": 19,
+      "classified_returns": 21,
+      "sessions": 21,
+      "expected_sessions": 21,
       "session_gap": 0
     }
   ],

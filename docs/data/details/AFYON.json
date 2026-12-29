@@ -7,24 +7,24 @@
     "industry": "TAŞ VE TOPRAĞA DAYALI",
     "is_viop": false,
     "viop_source": "BIST_VIOP_UNDERLYINGS",
-    "viop_as_of": "2026-12-25",
+    "viop_as_of": "2026-12-29",
     "first_trade_date": "1991-03-27"
   },
   "snapshot": {
-    "as_of": "2026-12-25",
+    "as_of": "2026-12-29",
     "observations": 252,
-    "momentum_12_1": -0.1977272495750535,
+    "momentum_12_1": -0.20673815718728294,
     "fip_12_1": -0.06493506493506493,
-    "momentum_252": -0.26136362569062666,
-    "momentum_126": -0.2505764928154818,
-    "momentum_63": -0.09889091728311683,
-    "momentum_21": -0.07932012658022647,
+    "momentum_252": -0.24808578219875654,
+    "momentum_126": -0.24286817287401707,
+    "momentum_63": -0.08052437084285513,
+    "momentum_21": -0.05212355212355191,
     "fip_252": -0.047619047619047616,
     "fip_126": -0.09523809523809523,
     "fip_63": -0.031746031746031744,
     "fip_21": 0.14285714285714285,
-    "atr14_percent": 3.0658997416685976,
-    "delta_momentum_21_63": 0.01957079070289036,
+    "atr14_percent": 2.8995574640256816,
+    "delta_momentum_21_63": 0.028400818719303222,
     "delta_fip_21_63": 0.1746031746031746,
     "completed_month": "2026-11",
     "completed_month_momentum": -0.021718616550887027,
@@ -1939,6 +1939,18 @@
       "close": 9.75,
       "volume": 476022.0,
       "return": 0.0030863921961969965
+    },
+    {
+      "date": "2026-12-28",
+      "close": 9.630000114440918,
+      "volume": 861669.0,
+      "return": -0.012307680570162294
+    },
+    {
+      "date": "2026-12-29",
+      "close": 9.82,
+      "volume": 947898.0,
+      "return": 0.019729998265956672
     }
   ],
   "monthly_history": [
@@ -2101,14 +2113,14 @@
     {
       "month": "2026-12",
       "is_current": true,
-      "momentum": -0.058880308880308596,
-      "fip": 0.15789473684210525,
-      "positive": 11,
-      "negative": 8,
+      "momentum": -0.05212355212355191,
+      "fip": 0.14285714285714285,
+      "positive": 12,
+      "negative": 9,
       "flat": 0,
-      "classified_returns": 19,
-      "sessions": 19,
-      "expected_sessions": 19,
+      "classified_returns": 21,
+      "sessions": 21,
+      "expected_sessions": 21,
       "session_gap": 0
     }
   ],

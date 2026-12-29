@@ -7,24 +7,24 @@
     "industry": "TAŞ VE TOPRAĞA DAYALI",
     "is_viop": false,
     "viop_source": "BIST_VIOP_UNDERLYINGS",
-    "viop_as_of": "2026-12-25",
+    "viop_as_of": "2026-12-29",
     "first_trade_date": "2023-07-27"
   },
   "snapshot": {
-    "as_of": "2026-12-25",
+    "as_of": "2026-12-29",
     "observations": 252,
-    "momentum_12_1": -0.4395725725790448,
-    "fip_12_1": -0.1038961038961039,
-    "momentum_252": -0.48047160285318036,
-    "momentum_126": -0.4738805678034702,
-    "momentum_63": -0.25159234250149787,
-    "momentum_21": -0.07297828099233084,
-    "fip_252": -0.11507936507936507,
-    "fip_126": -0.18253968253968253,
+    "momentum_12_1": -0.44617669991735565,
+    "fip_12_1": -0.09523809523809523,
+    "momentum_252": -0.47772829543144746,
+    "momentum_126": -0.4706546260200958,
+    "momentum_63": -0.2353260711032632,
+    "momentum_21": -0.05697050938337844,
+    "fip_252": -0.10714285714285714,
+    "fip_126": -0.16666666666666666,
     "fip_63": -0.14285714285714285,
     "fip_21": -0.23809523809523808,
-    "atr14_percent": 5.296388897113701,
-    "delta_momentum_21_63": 0.17861406150916703,
+    "atr14_percent": 5.129514904151285,
+    "delta_momentum_21_63": 0.17835556171988476,
     "delta_fip_21_63": -0.09523809523809523,
     "completed_month": "2026-11",
     "completed_month_momentum": 0.23714755231113016,
@@ -1939,6 +1939,18 @@
       "close": 14.100000381469727,
       "volume": 200900.0,
       "return": -0.013986000461365
+    },
+    {
+      "date": "2026-12-28",
+      "close": 13.84000015258789,
+      "volume": 356815.0,
+      "return": -0.018439732045931634
+    },
+    {
+      "date": "2026-12-29",
+      "close": 14.07,
+      "volume": 532178.0,
+      "return": 0.01661848590146886
     }
   ],
   "monthly_history": [
@@ -2101,14 +2113,14 @@
     {
       "month": "2026-12",
       "is_current": true,
-      "momentum": -0.0549597599551126,
-      "fip": -0.2631578947368421,
-      "positive": 7,
-      "negative": 12,
+      "momentum": -0.05697050938337844,
+      "fip": -0.23809523809523808,
+      "positive": 8,
+      "negative": 13,
       "flat": 0,
-      "classified_returns": 19,
-      "sessions": 19,
-      "expected_sessions": 19,
+      "classified_returns": 21,
+      "sessions": 21,
+      "expected_sessions": 21,
       "session_gap": 0
     }
   ],

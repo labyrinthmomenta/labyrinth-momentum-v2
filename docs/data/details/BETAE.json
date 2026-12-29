@@ -7,24 +7,24 @@
     "industry": "METAL EŞYA MAKİNE ELEKTRİKLİ CİHAZLAR VE ULAŞIM ARAÇLARI",
     "is_viop": false,
     "viop_source": "BIST_VIOP_UNDERLYINGS",
-    "viop_as_of": "2026-12-25",
+    "viop_as_of": "2026-12-29",
     "first_trade_date": "2026-07-01"
   },
   "snapshot": {
-    "as_of": "2026-12-25",
-    "observations": 125,
+    "as_of": "2026-12-29",
+    "observations": 127,
     "momentum_12_1": null,
     "fip_12_1": null,
     "momentum_252": null,
-    "momentum_126": null,
-    "momentum_63": -0.21318301110556603,
-    "momentum_21": 0.06729413200827206,
+    "momentum_126": -0.04752069118529045,
+    "momentum_63": -0.1656108597285062,
+    "momentum_21": 0.10870610870610897,
     "fip_252": null,
-    "fip_126": null,
+    "fip_126": -0.11904761904761904,
     "fip_63": -0.12698412698412698,
     "fip_21": 0.047619047619047616,
-    "atr14_percent": 5.681566762653201,
-    "delta_momentum_21_63": 0.2804771431138381,
+    "atr14_percent": 5.522154987421665,
+    "delta_momentum_21_63": 0.27431696843461517,
     "delta_fip_21_63": 0.1746031746031746,
     "completed_month": "2026-11",
     "completed_month_momentum": -0.05500000000000016,
@@ -787,6 +787,18 @@
       "close": 45.36000061035156,
       "volume": 3097557.0,
       "return": -0.027444228045615415
+    },
+    {
+      "date": "2026-12-28",
+      "close": 44.220001220703125,
+      "volume": 5308483.0,
+      "return": -0.02513226133838009
+    },
+    {
+      "date": "2026-12-29",
+      "close": 46.1,
+      "volume": 5343770.0,
+      "return": 0.042514670452263426
     }
   ],
   "monthly_history": [
@@ -858,14 +870,14 @@
     {
       "month": "2026-12",
       "is_current": true,
-      "momentum": 0.09090910558806065,
-      "fip": 0.05263157894736842,
-      "positive": 9,
-      "negative": 10,
+      "momentum": 0.10870610870610897,
+      "fip": 0.047619047619047616,
+      "positive": 10,
+      "negative": 11,
       "flat": 0,
-      "classified_returns": 19,
-      "sessions": 19,
-      "expected_sessions": 19,
+      "classified_returns": 21,
+      "sessions": 21,
+      "expected_sessions": 21,
       "session_gap": 0
     }
   ],

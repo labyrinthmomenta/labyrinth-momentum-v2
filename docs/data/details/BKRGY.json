@@ -7,25 +7,25 @@
     "industry": "GAYRİMENKUL YATIRIM ORTAKLIKLARI",
     "is_viop": false,
     "viop_source": "BIST_VIOP_UNDERLYINGS",
-    "viop_as_of": "2026-12-25",
+    "viop_as_of": "2026-12-29",
     "first_trade_date": "2026-09-02"
   },
   "snapshot": {
-    "as_of": "2026-12-25",
-    "observations": 81,
+    "as_of": "2026-12-29",
+    "observations": 83,
     "momentum_12_1": null,
     "fip_12_1": null,
     "momentum_252": null,
     "momentum_126": null,
-    "momentum_63": -0.3151183702695409,
-    "momentum_21": 0.024523136866033468,
+    "momentum_63": -0.2437137442359888,
+    "momentum_21": 0.05962059620596194,
     "fip_252": null,
     "fip_126": null,
-    "fip_63": -0.25396825396825395,
-    "fip_21": 0.23809523809523808,
-    "atr14_percent": 5.3422492449712,
-    "delta_momentum_21_63": 0.3396415071355744,
-    "delta_fip_21_63": 0.49206349206349204,
+    "fip_63": -0.19047619047619047,
+    "fip_21": 0.14285714285714285,
+    "atr14_percent": 5.406961351330196,
+    "delta_momentum_21_63": 0.30333434044195073,
+    "delta_fip_21_63": 0.3333333333333333,
     "completed_month": "2026-11",
     "completed_month_momentum": -0.01861701878744748,
     "completed_month_fip": -0.047619047619047616,
@@ -523,6 +523,18 @@
       "close": 3.759999990463257,
       "volume": 6188674.0,
       "return": -0.005291000285156167
+    },
+    {
+      "date": "2026-12-28",
+      "close": 3.7699999809265137,
+      "volume": 6111512.0,
+      "return": 0.0026595719384630012
+    },
+    {
+      "date": "2026-12-29",
+      "close": 3.91,
+      "volume": 11212979.0,
+      "return": 0.03713528376174691
     }
   ],
   "monthly_history": [
@@ -568,14 +580,14 @@
     {
       "month": "2026-12",
       "is_current": true,
-      "momentum": 0.018970187117413495,
-      "fip": 0.2631578947368421,
-      "positive": 7,
+      "momentum": 0.05962059620596194,
+      "fip": 0.14285714285714285,
+      "positive": 9,
       "negative": 12,
       "flat": 0,
-      "classified_returns": 19,
-      "sessions": 19,
-      "expected_sessions": 19,
+      "classified_returns": 21,
+      "sessions": 21,
+      "expected_sessions": 21,
       "session_gap": 0
     }
   ],
