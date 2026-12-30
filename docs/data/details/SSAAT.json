@@ -7,24 +7,24 @@
     "industry": "PERAKENDE TİCARET",
     "is_viop": false,
     "viop_source": "BIST_VIOP_UNDERLYINGS",
-    "viop_as_of": "2026-12-29",
+    "viop_as_of": "2026-12-30",
     "first_trade_date": "2026-07-16"
   },
   "snapshot": {
-    "as_of": "2026-12-29",
-    "observations": 117,
+    "as_of": "2026-12-30",
+    "observations": 118,
     "momentum_12_1": null,
     "fip_12_1": null,
     "momentum_252": null,
     "momentum_126": null,
-    "momentum_63": -0.20108696362021283,
-    "momentum_21": 0.0436105476673434,
+    "momentum_63": -0.23753668485848412,
+    "momentum_21": 0.05156716456049959,
     "fip_252": null,
     "fip_126": null,
     "fip_63": -0.14285714285714285,
     "fip_21": 0.14285714285714285,
-    "atr14_percent": 5.044459439928986,
-    "delta_momentum_21_63": 0.24469751128755624,
+    "atr14_percent": 4.7788280811517385,
+    "delta_momentum_21_63": 0.2891038494189837,
     "delta_fip_21_63": 0.2857142857142857,
     "completed_month": "2026-11",
     "completed_month_momentum": -0.1084991296644352,
@@ -739,6 +739,12 @@
       "close": 20.58,
       "volume": 1497115.0,
       "return": 0.012795290801210335
+    },
+    {
+      "date": "2026-12-30",
+      "close": 20.799999237060547,
+      "volume": 1156776.0,
+      "return": 0.010689953209939151
     }
   ],
   "monthly_history": [
@@ -810,14 +816,14 @@
     {
       "month": "2026-12",
       "is_current": true,
-      "momentum": 0.0436105476673434,
-      "fip": 0.14285714285714285,
-      "positive": 9,
+      "momentum": 0.0547666955913062,
+      "fip": 0.09090909090909091,
+      "positive": 10,
       "negative": 12,
       "flat": 0,
-      "classified_returns": 21,
-      "sessions": 21,
-      "expected_sessions": 21,
+      "classified_returns": 22,
+      "sessions": 22,
+      "expected_sessions": 22,
       "session_gap": 0
     }
   ],

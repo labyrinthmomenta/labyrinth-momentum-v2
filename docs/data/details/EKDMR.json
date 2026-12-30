@@ -7,24 +7,24 @@
     "industry": "ANA METAL SANAYİ",
     "is_viop": false,
     "viop_source": "BIST_VIOP_UNDERLYINGS",
-    "viop_as_of": "2026-12-29",
+    "viop_as_of": "2026-12-30",
     "first_trade_date": "2026-05-22"
   },
   "snapshot": {
-    "as_of": "2026-12-29",
-    "observations": 152,
+    "as_of": "2026-12-30",
+    "observations": 153,
     "momentum_12_1": null,
     "fip_12_1": null,
     "momentum_252": null,
-    "momentum_126": -0.6806790543695216,
-    "momentum_63": -0.30162660818723297,
-    "momentum_21": -0.02805118110236271,
+    "momentum_126": -0.6701639206683049,
+    "momentum_63": -0.31564622995804825,
+    "momentum_21": -0.02801931895309273,
     "fip_252": null,
-    "fip_126": -0.1984126984126984,
+    "fip_126": -0.18253968253968253,
     "fip_63": -0.1111111111111111,
     "fip_21": 0.047619047619047616,
-    "atr14_percent": 4.142142732608873,
-    "delta_momentum_21_63": 0.27357542708487026,
+    "atr14_percent": 3.931749338994301,
+    "delta_momentum_21_63": 0.2876269110049555,
     "delta_fip_21_63": 0.15873015873015872,
     "completed_month": "2026-11",
     "completed_month_momentum": 0.0009852592951307138,
@@ -949,6 +949,12 @@
       "close": 19.75,
       "volume": 2259017.0,
       "return": 0.03838062695410471
+    },
+    {
+      "date": "2026-12-30",
+      "close": 20.1200008392334,
+      "volume": 1081833.0,
+      "return": 0.01873421970802025
     }
   ],
   "monthly_history": [
@@ -1046,14 +1052,14 @@
     {
       "month": "2026-12",
       "is_current": true,
-      "momentum": -0.02805118110236271,
-      "fip": 0.047619047619047616,
-      "positive": 11,
+      "momentum": -0.009842478384183617,
+      "fip": 0.09090909090909091,
+      "positive": 12,
       "negative": 10,
       "flat": 0,
-      "classified_returns": 21,
-      "sessions": 21,
-      "expected_sessions": 21,
+      "classified_returns": 22,
+      "sessions": 22,
+      "expected_sessions": 22,
       "session_gap": 0
     }
   ],
