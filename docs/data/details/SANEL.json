@@ -7,24 +7,24 @@
     "industry": "İNŞAAT VE BAYINDIRLIK İŞLERİ",
     "is_viop": false,
     "viop_source": "BIST_VIOP_UNDERLYINGS",
-    "viop_as_of": "2026-12-30",
+    "viop_as_of": "2026-12-31",
     "first_trade_date": "2013-12-02"
   },
   "snapshot": {
-    "as_of": "2026-12-30",
+    "as_of": "2026-12-31",
     "observations": 252,
-    "momentum_12_1": -0.24073046492864125,
+    "momentum_12_1": -0.233639476291558,
     "fip_12_1": -0.11688311688311688,
-    "momentum_252": -0.18372992534002042,
-    "momentum_126": -0.6481812696859537,
-    "momentum_63": -0.14789139225880932,
-    "momentum_21": 0.07507286537351199,
+    "momentum_252": -0.16245694094785124,
+    "momentum_126": -0.6135099297327711,
+    "momentum_63": -0.08065530826726253,
+    "momentum_21": 0.0928838753322685,
     "fip_252": -0.09126984126984126,
     "fip_126": -0.1349206349206349,
     "fip_63": -0.09523809523809523,
     "fip_21": -0.19047619047619047,
-    "atr14_percent": 7.417855288818971,
-    "delta_momentum_21_63": 0.2229642576323213,
+    "atr14_percent": 7.325828422565893,
+    "delta_momentum_21_63": 0.17353918359953102,
     "delta_fip_21_63": -0.09523809523809523,
     "completed_month": "2026-11",
     "completed_month_momentum": -0.1369862726712915,
@@ -1957,6 +1957,12 @@
       "close": 29.5,
       "volume": 90771.0,
       "return": 0.010966415352981596
+    },
+    {
+      "date": "2026-12-31",
+      "close": 29.18000030517578,
+      "volume": 80334.0,
+      "return": -0.010847447282176903
     }
   ],
   "monthly_history": [
@@ -2119,14 +2125,14 @@
     {
       "month": "2026-12",
       "is_current": true,
-      "momentum": 0.06421356421356461,
-      "fip": -0.13636363636363635,
+      "momentum": 0.052669563678780396,
+      "fip": -0.08695652173913043,
       "positive": 12,
-      "negative": 9,
+      "negative": 10,
       "flat": 1,
-      "classified_returns": 22,
-      "sessions": 22,
-      "expected_sessions": 22,
+      "classified_returns": 23,
+      "sessions": 23,
+      "expected_sessions": 23,
       "session_gap": 0
     }
   ],

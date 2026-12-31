@@ -7,24 +7,24 @@
     "industry": "METAL CEVHERİ MADENCİLİĞİ",
     "is_viop": true,
     "viop_source": "BIST_VIOP_UNDERLYINGS",
-    "viop_as_of": "2026-12-30",
+    "viop_as_of": "2026-12-31",
     "first_trade_date": "2003-02-20"
   },
   "snapshot": {
-    "as_of": "2026-12-30",
+    "as_of": "2026-12-31",
     "observations": 252,
-    "momentum_12_1": 2.220446049250313e-16,
+    "momentum_12_1": 0.029836366011495308,
     "fip_12_1": -0.10822510822510822,
-    "momentum_252": 0.002895782395525792,
-    "momentum_126": -0.11574466786486148,
-    "momentum_63": -0.18381774135209095,
-    "momentum_21": 0.00289578239552557,
+    "momentum_252": 0.030798815218930242,
+    "momentum_126": -0.11046514022592524,
+    "momentum_63": -0.16847829241833723,
+    "momentum_21": 0.0009345651787016074,
     "fip_252": -0.09523809523809523,
     "fip_126": 0.05555555555555555,
     "fip_63": -0.031746031746031744,
     "fip_21": 0.047619047619047616,
-    "atr14_percent": 4.084117568246144,
-    "delta_momentum_21_63": 0.18671352374761652,
+    "atr14_percent": 3.9058409492976613,
+    "delta_momentum_21_63": 0.16941285759703884,
     "delta_fip_21_63": 0.07936507936507936,
     "completed_month": "2026-11",
     "completed_month_momentum": 0.07814988527110733,
@@ -1957,6 +1957,12 @@
       "close": 103.9000015258789,
       "volume": 3576053.0,
       "return": -0.00953287391917157
+    },
+    {
+      "date": "2026-12-31",
+      "close": 107.0999984741211,
+      "volume": 7322778.0,
+      "return": 0.03079881521893091
     }
   ],
   "monthly_history": [
@@ -2119,14 +2125,14 @@
     {
       "month": "2026-12",
       "is_current": true,
-      "momentum": 0.02465484739525503,
-      "fip": 0.0,
-      "positive": 11,
+      "momentum": 0.05621300270336338,
+      "fip": -0.043478260869565216,
+      "positive": 12,
       "negative": 11,
       "flat": 0,
-      "classified_returns": 22,
-      "sessions": 22,
-      "expected_sessions": 22,
+      "classified_returns": 23,
+      "sessions": 23,
+      "expected_sessions": 23,
       "session_gap": 0
     }
   ],

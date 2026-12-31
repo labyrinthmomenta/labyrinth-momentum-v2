@@ -7,25 +7,25 @@
     "industry": "GIDA, İÇECEK VE TÜTÜN",
     "is_viop": false,
     "viop_source": "BIST_VIOP_UNDERLYINGS",
-    "viop_as_of": "2026-12-30",
+    "viop_as_of": "2026-12-31",
     "first_trade_date": "2026-07-08"
   },
   "snapshot": {
-    "as_of": "2026-12-30",
-    "observations": 123,
+    "as_of": "2026-12-31",
+    "observations": 124,
     "momentum_12_1": null,
     "fip_12_1": null,
     "momentum_252": null,
     "momentum_126": null,
-    "momentum_63": -0.31807230754071003,
-    "momentum_21": 0.08637232360274338,
+    "momentum_63": -0.37130342834944696,
+    "momentum_21": 0.1366335751133687,
     "fip_252": null,
     "fip_126": null,
     "fip_63": -0.2222222222222222,
-    "fip_21": 0.047619047619047616,
-    "atr14_percent": 5.868559243279556,
-    "delta_momentum_21_63": 0.4044446311434534,
-    "delta_fip_21_63": 0.2698412698412698,
+    "fip_21": -0.047619047619047616,
+    "atr14_percent": 5.597419436697745,
+    "delta_momentum_21_63": 0.5079370034628157,
+    "delta_fip_21_63": 0.1746031746031746,
     "completed_month": "2026-11",
     "completed_month_momentum": -0.03738316041078571,
     "completed_month_fip": -0.19047619047619047,
@@ -775,6 +775,12 @@
       "close": 5.659999847412109,
       "volume": 7104289.0,
       "return": 0.02350810983944096
+    },
+    {
+      "date": "2026-12-31",
+      "close": 5.739999771118164,
+      "volume": 7215859.0,
+      "return": 0.014134262519924334
     }
   ],
   "monthly_history": [
@@ -846,14 +852,14 @@
     {
       "month": "2026-12",
       "is_current": true,
-      "momentum": 0.09902909658487502,
-      "fip": 0.0,
-      "positive": 11,
+      "momentum": 0.11456306235304092,
+      "fip": -0.043478260869565216,
+      "positive": 12,
       "negative": 11,
       "flat": 0,
-      "classified_returns": 22,
-      "sessions": 22,
-      "expected_sessions": 22,
+      "classified_returns": 23,
+      "sessions": 23,
+      "expected_sessions": 23,
       "session_gap": 0
     }
   ],
